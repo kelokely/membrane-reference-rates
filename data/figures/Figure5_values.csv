@@ -1,0 +1,307 @@
+key,index,value,note
+const.B,,1.074,band top
+const.Binv,,0.9310986964618249,band bottom (exact 1/B)
+f2a.PHEN.env.dt1.lo,,1.54334618902304,model envelope
+f2a.PHEN.env.dt2.lo,,1.540315383752593,model envelope
+f2a.PHEN.env.dt5.lo,,1.54169500176752,model envelope
+f2a.PHEN.env.dt10.lo,,1.5370370437631906,model envelope
+f2a.PHEN.env.dt20.lo,,1.5392142452671567,model envelope
+f2a.PHEN.env.dt50.lo,,1.5349147911615029,model envelope
+f2a.PHEN.env.dt100.lo,,1.5334796863820208,model envelope
+f2a.PHEN.env.dt1.hi,,1.6987471114432944,model envelope
+f2a.PHEN.env.dt2.hi,,1.7009270640217058,model envelope
+f2a.PHEN.env.dt5.hi,,1.6945321097527908,model envelope
+f2a.PHEN.env.dt10.hi,,1.6866911897894232,model envelope
+f2a.PHEN.env.dt20.hi,,1.6744306311835015,model envelope
+f2a.PHEN.env.dt50.hi,,1.6854607275813465,model envelope
+f2a.PHEN.env.dt100.hi,,1.680110520598956,model envelope
+f2a.PRO2.env.dt1.lo,,1.4793281812391468,model envelope
+f2a.PRO2.env.dt2.lo,,1.4780800165122705,model envelope
+f2a.PRO2.env.dt5.lo,,1.4788786446323257,model envelope
+f2a.PRO2.env.dt10.lo,,1.4786188700221012,model envelope
+f2a.PRO2.env.dt20.lo,,1.4833507879719336,model envelope
+f2a.PRO2.env.dt50.lo,,1.489806367483674,model envelope
+f2a.PRO2.env.dt100.lo,,1.5093445971528698,model envelope
+f2a.PRO2.env.dt1.hi,,1.6557663479717686,model envelope
+f2a.PRO2.env.dt2.hi,,1.6601492663101747,model envelope
+f2a.PRO2.env.dt5.hi,,1.6574721508380732,model envelope
+f2a.PRO2.env.dt10.hi,,1.663438607477396,model envelope
+f2a.PRO2.env.dt20.hi,,1.6834416491094664,model envelope
+f2a.PRO2.env.dt50.hi,,1.7357168536160277,model envelope
+f2a.PRO2.env.dt100.hi,,1.7967438029921257,model envelope
+f2a.BENZ.env.dt1.lo,,1.2453907024361295,model envelope
+f2a.BENZ.env.dt2.lo,,1.244342306766885,model envelope
+f2a.BENZ.env.dt5.lo,,1.2419360444089749,model envelope
+f2a.BENZ.env.dt10.lo,,1.230569786502667,model envelope
+f2a.BENZ.env.dt20.lo,,1.2317243414473933,model envelope
+f2a.BENZ.env.dt50.lo,,1.2345024781479037,model envelope
+f2a.BENZ.env.dt100.lo,,1.2276581232207722,model envelope
+f2a.BENZ.env.dt1.hi,,1.4593644824554577,model envelope
+f2a.BENZ.env.dt2.hi,,1.4439930467809678,model envelope
+f2a.BENZ.env.dt5.hi,,1.440101690784573,model envelope
+f2a.BENZ.env.dt10.hi,,1.4172779350309064,model envelope
+f2a.BENZ.env.dt20.hi,,1.4065491904347505,model envelope
+f2a.BENZ.env.dt50.hi,,1.3865344328417593,model envelope
+f2a.BENZ.env.dt100.hi,,1.3756753948600942,model envelope
+f2a.ALA.dt1.x,,1.0,frame interval
+f2a.ALA.dt2.x,,2.0,frame interval
+f2a.ALA.dt5.x,,5.0,frame interval
+f2a.ALA.dt10.x,,10.0,frame interval
+f2a.ALA.dt20.x,,20.0,frame interval
+f2a.ALA.dt50.x,,50.0,frame interval
+f2a.ALA.dt100.x,,100.0,frame interval
+f2a.ALA.dt1.ratio,,1.068232066948929,"alanine D, recount"
+f2a.ALA.dt2.ratio,,1.0716276055693896,"alanine D, recount"
+f2a.ALA.dt5.ratio,,1.0901420662751449,"alanine D, recount"
+f2a.ALA.dt10.ratio,,1.1265103593460803,"alanine D, recount"
+f2a.ALA.dt20.ratio,,1.18181560415392,"alanine D, recount"
+f2a.ALA.dt50.ratio,,1.2597290258467422,"alanine D, recount"
+f2a.ALA.dt100.ratio,,1.303498168288421,"alanine D, recount"
+f2a.ALA.dt1.lo,,1.0660876793920182,"alanine D, recount, 95% interval"
+f2a.ALA.dt2.lo,,1.0688835610805014,"alanine D, recount, 95% interval"
+f2a.ALA.dt5.lo,,1.08748347947846,"alanine D, recount, 95% interval"
+f2a.ALA.dt10.lo,,1.123369870841345,"alanine D, recount, 95% interval"
+f2a.ALA.dt20.lo,,1.1781629998600844,"alanine D, recount, 95% interval"
+f2a.ALA.dt50.lo,,1.2529658522783094,"alanine D, recount, 95% interval"
+f2a.ALA.dt100.lo,,1.2945377525220292,"alanine D, recount, 95% interval"
+f2a.ALA.dt1.hi,,1.0703807678452424,"alanine D, recount, 95% interval"
+f2a.ALA.dt2.hi,,1.0743786945862612,"alanine D, recount, 95% interval"
+f2a.ALA.dt5.hi,,1.0928071525579266,"alanine D, recount, 95% interval"
+f2a.ALA.dt10.hi,,1.129659627388441,"alanine D, recount, 95% interval"
+f2a.ALA.dt20.hi,,1.1854795324480247,"alanine D, recount, 95% interval"
+f2a.ALA.dt50.hi,,1.266528705211908,"alanine D, recount, 95% interval"
+f2a.ALA.dt100.hi,,1.3125206054601757,"alanine D, recount, 95% interval"
+f2a.PHEN.dt1.x,,1.0,frame interval (drawn x 0.94 for legibility)
+f2a.PHEN.dt2.x,,2.0,frame interval (drawn x 0.94 for legibility)
+f2a.PHEN.dt5.x,,5.0,frame interval (drawn x 0.94 for legibility)
+f2a.PHEN.dt10.x,,10.0,frame interval (drawn x 0.94 for legibility)
+f2a.PHEN.dt20.x,,20.0,frame interval (drawn x 0.94 for legibility)
+f2a.PHEN.dt50.x,,50.0,frame interval (drawn x 0.94 for legibility)
+f2a.PHEN.dt100.x,,100.0,frame interval (drawn x 0.94 for legibility)
+f2a.PHEN.dt1.ratio,,1.7713453343296341,"D_in, phase 0"
+f2a.PHEN.dt2.ratio,,1.7149071454447782,"D_in, phase 0"
+f2a.PHEN.dt5.ratio,,1.6118669233581924,"D_in, phase 0"
+f2a.PHEN.dt10.ratio,,1.5651277616894095,"D_in, phase 0"
+f2a.PHEN.dt20.ratio,,1.4935185774351858,"D_in, phase 0"
+f2a.PHEN.dt50.ratio,,1.4147547357034218,"D_in, phase 0"
+f2a.PHEN.dt100.ratio,,1.4065222017307422,"D_in, phase 0"
+f2a.PHEN.dt1.lo,,1.6666910003359194,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt2.lo,,1.626453191463951,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt5.lo,,1.528957931713054,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt10.lo,,1.4896543145471564,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt20.lo,,1.4227922639225132,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt50.lo,,1.299313598684981,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt100.lo,,1.3031814769191736,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt1.hi,,1.8825710901534665,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt2.hi,,1.808171629489369,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt5.hi,,1.699271722738153,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt10.hi,,1.6444250766699309,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt20.hi,,1.5677606616966409,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt50.hi,,1.5404525621997516,"D_in, phase 0, 95% interval"
+f2a.PHEN.dt100.hi,,1.5180577218135167,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt1.x,,1.0,frame interval (drawn x 1.00 for legibility)
+f2a.PRO2.dt2.x,,2.0,frame interval (drawn x 1.00 for legibility)
+f2a.PRO2.dt5.x,,5.0,frame interval (drawn x 1.00 for legibility)
+f2a.PRO2.dt10.x,,10.0,frame interval (drawn x 1.00 for legibility)
+f2a.PRO2.dt20.x,,20.0,frame interval (drawn x 1.00 for legibility)
+f2a.PRO2.dt50.x,,50.0,frame interval (drawn x 1.00 for legibility)
+f2a.PRO2.dt100.x,,100.0,frame interval (drawn x 1.00 for legibility)
+f2a.PRO2.dt1.ratio,,1.6012511388760184,"D_in, phase 0"
+f2a.PRO2.dt2.ratio,,1.5826061282387665,"D_in, phase 0"
+f2a.PRO2.dt5.ratio,,1.543265255865188,"D_in, phase 0"
+f2a.PRO2.dt10.ratio,,1.5115001300570174,"D_in, phase 0"
+f2a.PRO2.dt20.ratio,,1.4845182499539982,"D_in, phase 0"
+f2a.PRO2.dt50.ratio,,1.451403409761491,"D_in, phase 0"
+f2a.PRO2.dt100.ratio,,1.4289875211092786,"D_in, phase 0"
+f2a.PRO2.dt1.lo,,1.5693624286970034,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt2.lo,,1.5415435381420604,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt5.lo,,1.5064315873874885,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt10.lo,,1.4829178666270257,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt20.lo,,1.450826839710651,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt50.lo,,1.4211422351990248,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt100.lo,,1.3982872843157315,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt1.hi,,1.6337878127237733,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt2.hi,,1.624762515729922,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt5.hi,,1.5809995421637593,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt10.hi,,1.5406332977556587,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt20.hi,,1.5189920493103093,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt50.hi,,1.482308952398608,"D_in, phase 0, 95% interval"
+f2a.PRO2.dt100.hi,,1.4603618000326166,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt1.x,,1.0,frame interval (drawn x 1.06 for legibility)
+f2a.BENZ.dt2.x,,2.0,frame interval (drawn x 1.06 for legibility)
+f2a.BENZ.dt5.x,,5.0,frame interval (drawn x 1.06 for legibility)
+f2a.BENZ.dt10.x,,10.0,frame interval (drawn x 1.06 for legibility)
+f2a.BENZ.dt20.x,,20.0,frame interval (drawn x 1.06 for legibility)
+f2a.BENZ.dt50.x,,50.0,frame interval (drawn x 1.06 for legibility)
+f2a.BENZ.dt100.x,,100.0,frame interval (drawn x 1.06 for legibility)
+f2a.BENZ.dt1.ratio,,1.4845508387863129,"D_in, phase 0"
+f2a.BENZ.dt2.ratio,,1.3651180001472345,"D_in, phase 0"
+f2a.BENZ.dt5.ratio,,1.3882384555568774,"D_in, phase 0"
+f2a.BENZ.dt10.ratio,,1.290392797268921,"D_in, phase 0"
+f2a.BENZ.dt20.ratio,,1.2050278077413392,"D_in, phase 0"
+f2a.BENZ.dt50.ratio,,1.1717250201355,"D_in, phase 0"
+f2a.BENZ.dt100.ratio,,1.1420038353924988,"D_in, phase 0"
+f2a.BENZ.dt1.lo,,1.2572621538539477,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt2.lo,,1.1766395353417707,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt5.lo,,1.196887822438563,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt10.lo,,1.1052907943584744,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt20.lo,,1.0295025702583482,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt50.lo,,1.066394871292085,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt100.lo,,1.0355041618497647,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt1.hi,,1.7529289227274112,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt2.hi,,1.5837876412887086,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt5.hi,,1.6101809821746005,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt10.hi,,1.5064936573636851,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt20.hi,,1.410479254136785,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt50.hi,,1.2874588576631392,"D_in, phase 0, 95% interval"
+f2a.BENZ.dt100.hi,,1.2594568019132621,"D_in, phase 0, 95% interval"
+f2b.BENZ.dt1.x,,1.0,frame interval (drawn x 0.94 for legibility)
+f2b.BENZ.dt2.x,,2.0,frame interval (drawn x 0.94 for legibility)
+f2b.BENZ.dt5.x,,5.0,frame interval (drawn x 0.94 for legibility)
+f2b.BENZ.dt10.x,,10.0,frame interval (drawn x 0.94 for legibility)
+f2b.BENZ.dt20.x,,20.0,frame interval (drawn x 0.94 for legibility)
+f2b.BENZ.dt50.x,,50.0,frame interval (drawn x 0.94 for legibility)
+f2b.BENZ.dt100.x,,100.0,frame interval (drawn x 0.94 for legibility)
+f2b.BENZ.dt1.ratio,,4.486007057056148,"D_leaf, phase 0"
+f2b.BENZ.dt2.ratio,,3.9854439843155594,"D_leaf, phase 0"
+f2b.BENZ.dt5.ratio,,3.386581548783735,"D_leaf, phase 0"
+f2b.BENZ.dt10.ratio,,2.997909337248685,"D_leaf, phase 0"
+f2b.BENZ.dt20.ratio,,2.6612647212801965,"D_leaf, phase 0"
+f2b.BENZ.dt50.ratio,,2.2951380660420324,"D_leaf, phase 0"
+f2b.BENZ.dt100.ratio,,2.0586410891683173,"D_leaf, phase 0"
+f2b.BENZ.dt1.lo,,4.45518817407074,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt2.lo,,3.966963585437509,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt5.lo,,3.376940637263456,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt10.lo,,2.980948204164015,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt20.lo,,2.632231344692709,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt50.lo,,2.2799143091500698,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt100.lo,,2.0360732326924587,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt1.hi,,4.517039130486351,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt2.hi,,4.004010475524769,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt5.hi,,3.3962499843812557,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt10.hi,,3.0149669765507765,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt20.hi,,2.6906183345208072,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt50.hi,,2.3104634770939674,"D_leaf, phase 0, 95% interval"
+f2b.BENZ.dt100.hi,,2.08145908799551,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt1.x,,1.0,frame interval (drawn x 1.00 for legibility)
+f2b.PHEN.dt2.x,,2.0,frame interval (drawn x 1.00 for legibility)
+f2b.PHEN.dt5.x,,5.0,frame interval (drawn x 1.00 for legibility)
+f2b.PHEN.dt10.x,,10.0,frame interval (drawn x 1.00 for legibility)
+f2b.PHEN.dt20.x,,20.0,frame interval (drawn x 1.00 for legibility)
+f2b.PHEN.dt50.x,,50.0,frame interval (drawn x 1.00 for legibility)
+f2b.PHEN.dt100.x,,100.0,frame interval (drawn x 1.00 for legibility)
+f2b.PHEN.dt1.ratio,,5.010964706269501,"D_leaf, phase 0"
+f2b.PHEN.dt2.ratio,,4.385682698153264,"D_leaf, phase 0"
+f2b.PHEN.dt5.ratio,,3.6023556369661,"D_leaf, phase 0"
+f2b.PHEN.dt10.ratio,,3.2758946117818146,"D_leaf, phase 0"
+f2b.PHEN.dt20.ratio,,2.9725639425740242,"D_leaf, phase 0"
+f2b.PHEN.dt50.ratio,,2.3430664999677053,"D_leaf, phase 0"
+f2b.PHEN.dt100.ratio,,2.1689231793486248,"D_leaf, phase 0"
+f2b.PHEN.dt1.lo,,4.437430294278953,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt2.lo,,3.891053368591127,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt5.lo,,3.10022876051957,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt10.lo,,2.660478432430432,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt20.lo,,2.5235528097532067,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt50.lo,,1.8528174570809164,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt100.lo,,1.832264375132947,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt1.hi,,5.658627994641823,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt2.hi,,4.943189133343916,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt5.hi,,4.1858092217061476,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt10.hi,,4.033667545163135,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt20.hi,,3.501466804475301,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt50.hi,,2.9630337312992814,"D_leaf, phase 0, 95% interval"
+f2b.PHEN.dt100.hi,,2.5674394054484706,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt1.x,,1.0,frame interval (drawn x 1.06 for legibility)
+f2b.PRO2.dt2.x,,2.0,frame interval (drawn x 1.06 for legibility)
+f2b.PRO2.dt5.x,,5.0,frame interval (drawn x 1.06 for legibility)
+f2b.PRO2.dt10.x,,10.0,frame interval (drawn x 1.06 for legibility)
+f2b.PRO2.dt20.x,,20.0,frame interval (drawn x 1.06 for legibility)
+f2b.PRO2.dt50.x,,50.0,frame interval (drawn x 1.06 for legibility)
+f2b.PRO2.dt100.x,,100.0,frame interval (drawn x 1.06 for legibility)
+f2b.PRO2.dt1.ratio,,5.050680309721786,"D_leaf, phase 0"
+f2b.PRO2.dt2.ratio,,4.318350798549913,"D_leaf, phase 0"
+f2b.PRO2.dt5.ratio,,3.738996782549794,"D_leaf, phase 0"
+f2b.PRO2.dt10.ratio,,3.1838104938311105,"D_leaf, phase 0"
+f2b.PRO2.dt20.ratio,,2.715873733712665,"D_leaf, phase 0"
+f2b.PRO2.dt50.ratio,,2.157833606282971,"D_leaf, phase 0"
+f2b.PRO2.dt100.ratio,,1.891212408008736,"D_leaf, phase 0"
+f2b.PRO2.dt1.lo,,4.6807806264769845,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt2.lo,,4.076980975269445,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt5.lo,,3.4889027891393924,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt10.lo,,3.010943876461621,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt20.lo,,2.3854748352397537,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt50.lo,,1.8507829185590647,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt100.lo,,1.5819524441476993,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt1.hi,,5.4498113940048345,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt2.hi,,4.5740104583402506,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt5.hi,,4.007018190199041,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt10.hi,,3.366601861918931,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt20.hi,,3.0920343524516976,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt50.hi,,2.5158249655931084,"D_leaf, phase 0, 95% interval"
+f2b.PRO2.dt100.hi,,2.2609303999231116,"D_leaf, phase 0, 95% interval"
+f2c.plateau.lo,,1.4068426460866,plateau band bottom
+f2c.plateau.hi,,1.6068426460866,plateau band top
+f2c.plateau.center,,1.5068426460866,ln D_leaf at 1 ps (band center)
+f2c.dt0p1.x,,0.1,frame interval
+f2c.dt0p2.x,,0.2,frame interval
+f2c.dt0p5.x,,0.5,frame interval
+f2c.dt1.x,,1.0,frame interval
+f2c.dt0p1.est,,1.68586515351703,"ln D_leaf, phase 0, 400-450 ns"
+f2c.dt0p2.est,,1.6673529258804498,"ln D_leaf, phase 0, 400-450 ns"
+f2c.dt0p5.est,,1.598506299364015,"ln D_leaf, phase 0, 400-450 ns"
+f2c.dt1.est,,1.5068426460866,"ln D_leaf, phase 0, 400-450 ns"
+f2c.dt0p1.lo,,1.6685676350819068,per-point 95% interval (not paired)
+f2c.dt0p2.lo,,1.6484372906151066,per-point 95% interval (not paired)
+f2c.dt0p5.lo,,1.578725927180628,per-point 95% interval (not paired)
+f2c.dt1.lo,,1.4860354839212373,per-point 95% interval (not paired)
+f2c.dt0p1.hi,,1.703162671952153,per-point 95% interval (not paired)
+f2c.dt0p2.hi,,1.686268561145793,per-point 95% interval (not paired)
+f2c.dt0p5.hi,,1.6182866715474018,per-point 95% interval (not paired)
+f2c.dt1.hi,,1.5276498082519627,per-point 95% interval (not paired)
+f2c.bracket.lo,,1.678367070831475,"paired interval of the change, placed on the 1 ps level"
+f2c.bracket.hi,,1.6933632362025848,"paired interval of the change, placed on the 1 ps level"
+f2c.delta.est,,0.1790225074304299,printed change
+f2c.delta.lo,,0.17152442474487514,"printed change, paired 95% interval"
+f2c.delta.hi,,0.18652059011598468,"printed change, paired 95% interval"
+f2d.PHEN.N.dt1,,302,"entry count, Hill, phase 0"
+f2d.PHEN.N.dt2,,299,"entry count, Hill, phase 0"
+f2d.PHEN.N.dt5,,298,"entry count, Hill, phase 0"
+f2d.PHEN.N.dt10,,293,"entry count, Hill, phase 0"
+f2d.PHEN.N.dt20,,292,"entry count, Hill, phase 0"
+f2d.PHEN.N.dt50,,285,"entry count, Hill, phase 0"
+f2d.PHEN.N.dt100,,280,"entry count, Hill, phase 0"
+f2d.PHEN.W.dt1,,504,"entry count, Hill, phase 0"
+f2d.PHEN.W.dt2,,479,"entry count, Hill, phase 0"
+f2d.PHEN.W.dt5,,441,"entry count, Hill, phase 0"
+f2d.PHEN.W.dt10,,420,"entry count, Hill, phase 0"
+f2d.PHEN.W.dt20,,394,"entry count, Hill, phase 0"
+f2d.PHEN.W.dt50,,359,"entry count, Hill, phase 0"
+f2d.PHEN.W.dt100,,341,"entry count, Hill, phase 0"
+f2d.PRO2.N.dt1,,1954,"entry count, Hill, phase 0"
+f2d.PRO2.N.dt2,,1933,"entry count, Hill, phase 0"
+f2d.PRO2.N.dt5,,1908,"entry count, Hill, phase 0"
+f2d.PRO2.N.dt10,,1887,"entry count, Hill, phase 0"
+f2d.PRO2.N.dt20,,1851,"entry count, Hill, phase 0"
+f2d.PRO2.N.dt50,,1807,"entry count, Hill, phase 0"
+f2d.PRO2.N.dt100,,1761,"entry count, Hill, phase 0"
+f2d.PRO2.W.dt1,,2956,"entry count, Hill, phase 0"
+f2d.PRO2.W.dt2,,2880,"entry count, Hill, phase 0"
+f2d.PRO2.W.dt5,,2754,"entry count, Hill, phase 0"
+f2d.PRO2.W.dt10,,2651,"entry count, Hill, phase 0"
+f2d.PRO2.W.dt20,,2536,"entry count, Hill, phase 0"
+f2d.PRO2.W.dt50,,2391,"entry count, Hill, phase 0"
+f2d.PRO2.W.dt100,,2277,"entry count, Hill, phase 0"
+f2d.BENZ.N.dt1,,76,"entry count, Hill, phase 0"
+f2d.BENZ.N.dt2,,76,"entry count, Hill, phase 0"
+f2d.BENZ.N.dt5,,76,"entry count, Hill, phase 0"
+f2d.BENZ.N.dt10,,76,"entry count, Hill, phase 0"
+f2d.BENZ.N.dt20,,76,"entry count, Hill, phase 0"
+f2d.BENZ.N.dt50,,75,"entry count, Hill, phase 0"
+f2d.BENZ.N.dt100,,75,"entry count, Hill, phase 0"
+f2d.BENZ.W.dt1,,112,"entry count, Hill, phase 0"
+f2d.BENZ.W.dt2,,102,"entry count, Hill, phase 0"
+f2d.BENZ.W.dt5,,104,"entry count, Hill, phase 0"
+f2d.BENZ.W.dt10,,96,"entry count, Hill, phase 0"
+f2d.BENZ.W.dt20,,89,"entry count, Hill, phase 0"
+f2d.BENZ.W.dt50,,85,"entry count, Hill, phase 0"
+f2d.BENZ.W.dt100,,82,"entry count, Hill, phase 0"

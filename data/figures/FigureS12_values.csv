@@ -1,0 +1,479 @@
+key,index,value,note
+s11.BENZ.nodes_A,0,1.0,nodes (A)
+s11.BENZ.nodes_A,1,2.0,nodes (A)
+s11.BENZ.nodes_A,2,3.0,nodes (A)
+s11.BENZ.nodes_A,3,4.0,nodes (A)
+s11.BENZ.nodes_A,4,5.0,nodes (A)
+s11.BENZ.nodes_A,5,6.0,nodes (A)
+s11.BENZ.nodes_A,6,7.0,nodes (A)
+s11.BENZ.nodes_A,7,8.0,nodes (A)
+s11.BENZ.nodes_A,8,9.0,nodes (A)
+s11.BENZ.nodes_A,9,10.0,nodes (A)
+s11.BENZ.nodes_A,10,11.0,nodes (A)
+s11.BENZ.nodes_A,11,12.0,nodes (A)
+s11.BENZ.nodes_A,12,13.0,nodes (A)
+s11.BENZ.nodes_A,13,14.0,nodes (A)
+s11.BENZ.nodes_A,14,15.0,nodes (A)
+s11.BENZ.nodes_A,15,16.0,nodes (A)
+s11.BENZ.nodes_A,16,17.0,nodes (A)
+s11.BENZ.nodes_A,17,18.0,nodes (A)
+s11.BENZ.nodes_A,18,19.0,nodes (A)
+s11.BENZ.nodes_A,19,20.0,nodes (A)
+s11.BENZ.nodes_A,20,21.0,nodes (A)
+s11.BENZ.nodes_A,21,22.0,nodes (A)
+s11.BENZ.nodes_A,22,23.0,nodes (A)
+s11.BENZ.nodes_A,23,24.0,nodes (A)
+s11.BENZ.nodes_A,24,25.0,nodes (A)
+s11.BENZ.nodes_A,25,26.0,nodes (A)
+s11.BENZ.nodes_A,26,27.0,nodes (A)
+s11.BENZ.nodes_A,27,28.0,nodes (A)
+s11.BENZ.nodes_A,28,29.0,nodes (A)
+s11.BENZ.nodes_A,29,30.0,nodes (A)
+s11.BENZ.nodes_A,30,31.0,nodes (A)
+s11.BENZ.nodes_A,31,32.0,nodes (A)
+s11.BENZ.nodes_A,32,33.0,nodes (A)
+s11.BENZ.nodes_A,33,34.0,nodes (A)
+s11.BENZ.nodes_A,34,35.0,nodes (A)
+s11.BENZ.nodes_A,35,36.0,nodes (A)
+s11.BENZ.nodes_A,36,37.0,nodes (A)
+s11.BENZ.nodes_A,37,38.0,nodes (A)
+s11.BENZ.nodes_A,38,39.0,nodes (A)
+s11.BENZ.D_member0,0,0.05410442374007482,member 0 D
+s11.BENZ.D_member0,1,0.05276313692522019,member 0 D
+s11.BENZ.D_member0,2,0.0517198204755585,member 0 D
+s11.BENZ.D_member0,3,0.04734594124966732,member 0 D
+s11.BENZ.D_member0,4,0.04316341869816428,member 0 D
+s11.BENZ.D_member0,5,0.039750919911044715,member 0 D
+s11.BENZ.D_member0,6,0.03492543093319717,member 0 D
+s11.BENZ.D_member0,7,0.032523221463145416,member 0 D
+s11.BENZ.D_member0,8,0.03198376092649202,member 0 D
+s11.BENZ.D_member0,9,0.029110367317988432,member 0 D
+s11.BENZ.D_member0,10,0.02713415602828137,member 0 D
+s11.BENZ.D_member0,11,0.027379207078350436,member 0 D
+s11.BENZ.D_member0,12,0.02711625328335614,member 0 D
+s11.BENZ.D_member0,13,0.025942065361266527,member 0 D
+s11.BENZ.D_member0,14,0.024737687811370288,member 0 D
+s11.BENZ.D_member0,15,0.027166828984455355,member 0 D
+s11.BENZ.D_member0,16,0.026830529958494758,member 0 D
+s11.BENZ.D_member0,17,0.025853565943224972,member 0 D
+s11.BENZ.D_member0,18,0.02860823931951669,member 0 D
+s11.BENZ.D_member0,19,0.02119197136545358,member 0 D
+s11.BENZ.D_member0,20,0.020254499804392038,member 0 D
+s11.BENZ.D_member0,21,0.02080221871687132,member 0 D
+s11.BENZ.D_member0,22,0.028603155824478414,member 0 D
+s11.BENZ.D_member0,23,0.051190357844331985,member 0 D
+s11.BENZ.D_member0,24,0.07393259482745361,member 0 D
+s11.BENZ.D_member0,25,0.09662920062600837,member 0 D
+s11.BENZ.D_member0,26,0.11673572074439083,member 0 D
+s11.BENZ.D_member0,27,0.14129952654065492,member 0 D
+s11.BENZ.D_member0,28,0.16932962696281306,member 0 D
+s11.BENZ.D_member0,29,0.18576334915155232,member 0 D
+s11.BENZ.D_member0,30,0.20699048677673734,member 0 D
+s11.BENZ.D_member0,31,0.18879251752410894,member 0 D
+s11.BENZ.D_member0,32,0.20106809953818483,member 0 D
+s11.BENZ.D_member0,33,0.1795089933725363,member 0 D
+s11.BENZ.D_member0,34,0.1893617599755405,member 0 D
+s11.BENZ.D_member0,35,0.21423852184557243,member 0 D
+s11.BENZ.D_member0,36,0.1913811486090938,member 0 D
+s11.BENZ.D_member0,37,0.17549868654261325,member 0 D
+s11.BENZ.D_member0,38,0.15847362853095764,member 0 D
+s11.BENZ.D_min,0,0.05348275864400344,min over evaluable members
+s11.BENZ.D_min,1,0.048327401897651556,min over evaluable members
+s11.BENZ.D_min,2,0.04491270496966007,min over evaluable members
+s11.BENZ.D_min,3,0.03422325738866216,min over evaluable members
+s11.BENZ.D_min,4,0.03277703462929582,min over evaluable members
+s11.BENZ.D_min,5,0.033030195656529544,min over evaluable members
+s11.BENZ.D_min,6,0.0271800457489105,min over evaluable members
+s11.BENZ.D_min,7,0.025586672650285955,min over evaluable members
+s11.BENZ.D_min,8,0.024495524591470735,min over evaluable members
+s11.BENZ.D_min,9,0.023082463317591742,min over evaluable members
+s11.BENZ.D_min,10,0.02156816654905734,min over evaluable members
+s11.BENZ.D_min,11,0.0205312654847486,min over evaluable members
+s11.BENZ.D_min,12,0.021582861866993732,min over evaluable members
+s11.BENZ.D_min,13,0.01916129110540316,min over evaluable members
+s11.BENZ.D_min,14,0.019202949081972755,min over evaluable members
+s11.BENZ.D_min,15,0.02062711526887593,min over evaluable members
+s11.BENZ.D_min,16,0.020557061491060485,min over evaluable members
+s11.BENZ.D_min,17,0.01936011646568341,min over evaluable members
+s11.BENZ.D_min,18,0.021056358496631664,min over evaluable members
+s11.BENZ.D_min,19,0.016092613696762733,min over evaluable members
+s11.BENZ.D_min,20,0.013115722675520905,min over evaluable members
+s11.BENZ.D_min,21,0.013141441034098455,min over evaluable members
+s11.BENZ.D_min,22,0.019038164151971657,min over evaluable members
+s11.BENZ.D_min,23,0.034960124566086895,min over evaluable members
+s11.BENZ.D_min,24,0.05487571800794767,min over evaluable members
+s11.BENZ.D_min,25,0.0829310420235018,min over evaluable members
+s11.BENZ.D_min,26,0.11060027872058044,min over evaluable members
+s11.BENZ.D_min,27,0.13286816873513166,min over evaluable members
+s11.BENZ.D_min,28,0.15993640995311098,min over evaluable members
+s11.BENZ.D_min,29,0.17677130330084548,min over evaluable members
+s11.BENZ.D_min,30,0.19565053967255458,min over evaluable members
+s11.BENZ.D_min,31,0.18137799054934417,min over evaluable members
+s11.BENZ.D_min,32,0.16092625799995983,min over evaluable members
+s11.BENZ.D_min,33,0.1403921533646112,min over evaluable members
+s11.BENZ.D_min,34,0.1424410762766272,min over evaluable members
+s11.BENZ.D_min,35,0.14829016198960568,min over evaluable members
+s11.BENZ.D_min,36,0.14510367709720268,min over evaluable members
+s11.BENZ.D_min,37,0.15367706391546482,min over evaluable members
+s11.BENZ.D_min,38,0.15132629030893077,min over evaluable members
+s11.BENZ.D_max,0,0.06374547770120943,max
+s11.BENZ.D_max,1,0.05434574157939964,max
+s11.BENZ.D_max,2,0.05296349029469449,max
+s11.BENZ.D_max,3,0.04888295465625335,max
+s11.BENZ.D_max,4,0.0447290254751648,max
+s11.BENZ.D_max,5,0.040717675168009046,max
+s11.BENZ.D_max,6,0.03611486987150171,max
+s11.BENZ.D_max,7,0.03318184628609551,max
+s11.BENZ.D_max,8,0.03364046694126925,max
+s11.BENZ.D_max,9,0.02969292510697023,max
+s11.BENZ.D_max,10,0.027618343681542454,max
+s11.BENZ.D_max,11,0.028352925916352703,max
+s11.BENZ.D_max,12,0.02735827517601505,max
+s11.BENZ.D_max,13,0.02689520427331015,max
+s11.BENZ.D_max,14,0.025505411964237473,max
+s11.BENZ.D_max,15,0.028943805935246026,max
+s11.BENZ.D_max,16,0.02773568354702204,max
+s11.BENZ.D_max,17,0.02765946660398268,max
+s11.BENZ.D_max,18,0.03109943673827654,max
+s11.BENZ.D_max,19,0.022396165841022716,max
+s11.BENZ.D_max,20,0.02227177874956232,max
+s11.BENZ.D_max,21,0.026018884089673844,max
+s11.BENZ.D_max,22,0.03473779364225696,max
+s11.BENZ.D_max,23,0.05651357935580477,max
+s11.BENZ.D_max,24,0.07703085103752191,max
+s11.BENZ.D_max,25,0.10280426400222636,max
+s11.BENZ.D_max,26,0.13907823568201347,max
+s11.BENZ.D_max,27,0.16753056151237514,max
+s11.BENZ.D_max,28,0.20420788389905592,max
+s11.BENZ.D_max,29,0.23071997975783612,max
+s11.BENZ.D_max,30,0.2520115898116572,max
+s11.BENZ.D_max,31,0.22482653327841237,max
+s11.BENZ.D_max,32,0.208861476919296,max
+s11.BENZ.D_max,33,0.18842907334334166,max
+s11.BENZ.D_max,34,0.20366165607501086,max
+s11.BENZ.D_max,35,0.21806811212640437,max
+s11.BENZ.D_max,36,0.19591781154226,max
+s11.BENZ.D_max,37,0.19956627847552422,max
+s11.BENZ.D_max,38,0.1857309099251869,max
+s11.BENZ.member0_label,,"mean profile, tau 100 ps, all six replicas, profile fixed",member 0 description
+s11.BENZ.n_members,,43,model members
+f1a.def.N.water,,30.0,N water edge
+f1a.def.N.core,,10.0,N core edge
+f1a.def.W.water,,26.0,W water edge
+f1a.def.W.core,,15.0,W core edge
+s11.PHEN.nodes_A,0,1.0,nodes (A)
+s11.PHEN.nodes_A,1,2.0,nodes (A)
+s11.PHEN.nodes_A,2,3.0,nodes (A)
+s11.PHEN.nodes_A,3,4.0,nodes (A)
+s11.PHEN.nodes_A,4,5.0,nodes (A)
+s11.PHEN.nodes_A,5,6.0,nodes (A)
+s11.PHEN.nodes_A,6,7.0,nodes (A)
+s11.PHEN.nodes_A,7,8.0,nodes (A)
+s11.PHEN.nodes_A,8,9.0,nodes (A)
+s11.PHEN.nodes_A,9,10.0,nodes (A)
+s11.PHEN.nodes_A,10,11.0,nodes (A)
+s11.PHEN.nodes_A,11,12.0,nodes (A)
+s11.PHEN.nodes_A,12,13.0,nodes (A)
+s11.PHEN.nodes_A,13,14.0,nodes (A)
+s11.PHEN.nodes_A,14,15.0,nodes (A)
+s11.PHEN.nodes_A,15,16.0,nodes (A)
+s11.PHEN.nodes_A,16,17.0,nodes (A)
+s11.PHEN.nodes_A,17,18.0,nodes (A)
+s11.PHEN.nodes_A,18,19.0,nodes (A)
+s11.PHEN.nodes_A,19,20.0,nodes (A)
+s11.PHEN.nodes_A,20,21.0,nodes (A)
+s11.PHEN.nodes_A,21,22.0,nodes (A)
+s11.PHEN.nodes_A,22,23.0,nodes (A)
+s11.PHEN.nodes_A,23,24.0,nodes (A)
+s11.PHEN.nodes_A,24,25.0,nodes (A)
+s11.PHEN.nodes_A,25,26.0,nodes (A)
+s11.PHEN.nodes_A,26,27.0,nodes (A)
+s11.PHEN.nodes_A,27,28.0,nodes (A)
+s11.PHEN.nodes_A,28,29.0,nodes (A)
+s11.PHEN.nodes_A,29,30.0,nodes (A)
+s11.PHEN.nodes_A,30,31.0,nodes (A)
+s11.PHEN.nodes_A,31,32.0,nodes (A)
+s11.PHEN.nodes_A,32,33.0,nodes (A)
+s11.PHEN.nodes_A,33,34.0,nodes (A)
+s11.PHEN.nodes_A,34,35.0,nodes (A)
+s11.PHEN.nodes_A,35,36.0,nodes (A)
+s11.PHEN.nodes_A,36,37.0,nodes (A)
+s11.PHEN.nodes_A,37,38.0,nodes (A)
+s11.PHEN.nodes_A,38,39.0,nodes (A)
+s11.PHEN.D_member0,0,0.02245269145375964,member 0 D
+s11.PHEN.D_member0,1,0.023001491668680023,member 0 D
+s11.PHEN.D_member0,2,0.020847470541334238,member 0 D
+s11.PHEN.D_member0,3,0.01921253843091637,member 0 D
+s11.PHEN.D_member0,4,0.019096429131359498,member 0 D
+s11.PHEN.D_member0,5,0.019852433202995116,member 0 D
+s11.PHEN.D_member0,6,0.019367256385101003,member 0 D
+s11.PHEN.D_member0,7,0.019183397064604396,member 0 D
+s11.PHEN.D_member0,8,0.020339853081718148,member 0 D
+s11.PHEN.D_member0,9,0.019935352227672867,member 0 D
+s11.PHEN.D_member0,10,0.018997968506391096,member 0 D
+s11.PHEN.D_member0,11,0.01998694878710117,member 0 D
+s11.PHEN.D_member0,12,0.021007375825681657,member 0 D
+s11.PHEN.D_member0,13,0.021194914681321297,member 0 D
+s11.PHEN.D_member0,14,0.020757475136237352,member 0 D
+s11.PHEN.D_member0,15,0.020789593591468265,member 0 D
+s11.PHEN.D_member0,16,0.020712967927459965,member 0 D
+s11.PHEN.D_member0,17,0.02097948256954202,member 0 D
+s11.PHEN.D_member0,18,0.021977897086331778,member 0 D
+s11.PHEN.D_member0,19,0.02072435150745697,member 0 D
+s11.PHEN.D_member0,20,0.020134551093240687,member 0 D
+s11.PHEN.D_member0,21,0.021114155809525935,member 0 D
+s11.PHEN.D_member0,22,0.025870421623215185,member 0 D
+s11.PHEN.D_member0,23,0.03974257370723037,member 0 D
+s11.PHEN.D_member0,24,0.04795857749347244,member 0 D
+s11.PHEN.D_member0,25,0.07070512162367015,member 0 D
+s11.PHEN.D_member0,26,0.09544082814822785,member 0 D
+s11.PHEN.D_member0,27,0.12837853629654228,member 0 D
+s11.PHEN.D_member0,28,0.16470417733004,member 0 D
+s11.PHEN.D_member0,29,0.1491079050469209,member 0 D
+s11.PHEN.D_member0,30,0.15609429228429952,member 0 D
+s11.PHEN.D_member0,31,0.16519435173956315,member 0 D
+s11.PHEN.D_member0,32,0.1782630612313248,member 0 D
+s11.PHEN.D_member0,33,0.19105317613363407,member 0 D
+s11.PHEN.D_member0,34,0.197922447298627,member 0 D
+s11.PHEN.D_member0,35,0.1766823181283484,member 0 D
+s11.PHEN.D_member0,36,0.17163885046773417,member 0 D
+s11.PHEN.D_member0,37,0.1599653244424743,member 0 D
+s11.PHEN.D_member0,38,0.1594862186467784,member 0 D
+s11.PHEN.D_min,0,0.016332242176939737,min over evaluable members
+s11.PHEN.D_min,1,0.015959806355740368,min over evaluable members
+s11.PHEN.D_min,2,0.013790218338654067,min over evaluable members
+s11.PHEN.D_min,3,0.01294961917154013,min over evaluable members
+s11.PHEN.D_min,4,0.013210728230246618,min over evaluable members
+s11.PHEN.D_min,5,0.014459861885961536,min over evaluable members
+s11.PHEN.D_min,6,0.01359019906725232,min over evaluable members
+s11.PHEN.D_min,7,0.014468190229825597,min over evaluable members
+s11.PHEN.D_min,8,0.015396826741060248,min over evaluable members
+s11.PHEN.D_min,9,0.014825625696806332,min over evaluable members
+s11.PHEN.D_min,10,0.01433636187688759,min over evaluable members
+s11.PHEN.D_min,11,0.014806798263514732,min over evaluable members
+s11.PHEN.D_min,12,0.016090235093834,min over evaluable members
+s11.PHEN.D_min,13,0.016457997840114834,min over evaluable members
+s11.PHEN.D_min,14,0.015566922784447617,min over evaluable members
+s11.PHEN.D_min,15,0.015490025723276039,min over evaluable members
+s11.PHEN.D_min,16,0.015862350711162765,min over evaluable members
+s11.PHEN.D_min,17,0.016416161539332834,min over evaluable members
+s11.PHEN.D_min,18,0.016076163934748193,min over evaluable members
+s11.PHEN.D_min,19,0.015480355788679704,min over evaluable members
+s11.PHEN.D_min,20,0.015636317190691494,min over evaluable members
+s11.PHEN.D_min,21,0.013523704998673749,min over evaluable members
+s11.PHEN.D_min,22,0.020564549188033222,min over evaluable members
+s11.PHEN.D_min,23,0.03024981459303554,min over evaluable members
+s11.PHEN.D_min,24,0.0409277227510984,min over evaluable members
+s11.PHEN.D_min,25,0.06591042872269472,min over evaluable members
+s11.PHEN.D_min,26,0.08652514295143325,min over evaluable members
+s11.PHEN.D_min,27,0.11217300871057495,min over evaluable members
+s11.PHEN.D_min,28,0.13478042510706434,min over evaluable members
+s11.PHEN.D_min,29,0.13902663399072984,min over evaluable members
+s11.PHEN.D_min,30,0.12825565938171613,min over evaluable members
+s11.PHEN.D_min,31,0.15016724707577642,min over evaluable members
+s11.PHEN.D_min,32,0.15518522030841314,min over evaluable members
+s11.PHEN.D_min,33,0.14878267202285297,min over evaluable members
+s11.PHEN.D_min,34,0.16800455150005106,min over evaluable members
+s11.PHEN.D_min,35,0.16678231063623786,min over evaluable members
+s11.PHEN.D_min,36,0.14761962621537245,min over evaluable members
+s11.PHEN.D_min,37,0.13926929414926212,min over evaluable members
+s11.PHEN.D_min,38,0.14354623328647265,min over evaluable members
+s11.PHEN.D_max,0,0.02497098948614151,max
+s11.PHEN.D_max,1,0.023387372685302547,max
+s11.PHEN.D_max,2,0.02279201654623604,max
+s11.PHEN.D_max,3,0.020686590076227303,max
+s11.PHEN.D_max,4,0.021053196345187635,max
+s11.PHEN.D_max,5,0.02026710602514352,max
+s11.PHEN.D_max,6,0.02053444732414382,max
+s11.PHEN.D_max,7,0.01933627934168785,max
+s11.PHEN.D_max,8,0.0206773512185217,max
+s11.PHEN.D_max,9,0.02021575868578833,max
+s11.PHEN.D_max,10,0.019779821166946293,max
+s11.PHEN.D_max,11,0.02060847998770324,max
+s11.PHEN.D_max,12,0.021399803065802896,max
+s11.PHEN.D_max,13,0.021348085245121426,max
+s11.PHEN.D_max,14,0.021119977932033802,max
+s11.PHEN.D_max,15,0.02127056529380172,max
+s11.PHEN.D_max,16,0.02117665926905423,max
+s11.PHEN.D_max,17,0.021264267479839883,max
+s11.PHEN.D_max,18,0.022278462973342003,max
+s11.PHEN.D_max,19,0.021285486269648823,max
+s11.PHEN.D_max,20,0.021419045990617575,max
+s11.PHEN.D_max,21,0.023448649212955974,max
+s11.PHEN.D_max,22,0.026615575458481925,max
+s11.PHEN.D_max,23,0.04122942523384476,max
+s11.PHEN.D_max,24,0.05653053336708527,max
+s11.PHEN.D_max,25,0.07486808955770881,max
+s11.PHEN.D_max,26,0.1097980366540103,max
+s11.PHEN.D_max,27,0.13819753006811153,max
+s11.PHEN.D_max,28,0.1808305969092941,max
+s11.PHEN.D_max,29,0.16054179853479347,max
+s11.PHEN.D_max,30,0.16797584579031621,max
+s11.PHEN.D_max,31,0.17695623058508722,max
+s11.PHEN.D_max,32,0.1875382272799482,max
+s11.PHEN.D_max,33,0.20283691242968144,max
+s11.PHEN.D_max,34,0.20554648579591775,max
+s11.PHEN.D_max,35,0.1950759513967735,max
+s11.PHEN.D_max,36,0.1814758567107391,max
+s11.PHEN.D_max,37,0.1727876904924664,max
+s11.PHEN.D_max,38,0.17861143447538538,max
+s11.PHEN.member0_label,,"mean profile, tau 100 ps, all six replicas, profile fixed",member 0 description
+s11.PHEN.n_members,,43,model members
+s11.PRO2.nodes_A,0,1.0,nodes (A)
+s11.PRO2.nodes_A,1,2.0,nodes (A)
+s11.PRO2.nodes_A,2,3.0,nodes (A)
+s11.PRO2.nodes_A,3,4.0,nodes (A)
+s11.PRO2.nodes_A,4,5.0,nodes (A)
+s11.PRO2.nodes_A,5,6.0,nodes (A)
+s11.PRO2.nodes_A,6,7.0,nodes (A)
+s11.PRO2.nodes_A,7,8.0,nodes (A)
+s11.PRO2.nodes_A,8,9.0,nodes (A)
+s11.PRO2.nodes_A,9,10.0,nodes (A)
+s11.PRO2.nodes_A,10,11.0,nodes (A)
+s11.PRO2.nodes_A,11,12.0,nodes (A)
+s11.PRO2.nodes_A,12,13.0,nodes (A)
+s11.PRO2.nodes_A,13,14.0,nodes (A)
+s11.PRO2.nodes_A,14,15.0,nodes (A)
+s11.PRO2.nodes_A,15,16.0,nodes (A)
+s11.PRO2.nodes_A,16,17.0,nodes (A)
+s11.PRO2.nodes_A,17,18.0,nodes (A)
+s11.PRO2.nodes_A,18,19.0,nodes (A)
+s11.PRO2.nodes_A,19,20.0,nodes (A)
+s11.PRO2.nodes_A,20,21.0,nodes (A)
+s11.PRO2.nodes_A,21,22.0,nodes (A)
+s11.PRO2.nodes_A,22,23.0,nodes (A)
+s11.PRO2.nodes_A,23,24.0,nodes (A)
+s11.PRO2.nodes_A,24,25.0,nodes (A)
+s11.PRO2.nodes_A,25,26.0,nodes (A)
+s11.PRO2.nodes_A,26,27.0,nodes (A)
+s11.PRO2.nodes_A,27,28.0,nodes (A)
+s11.PRO2.nodes_A,28,29.0,nodes (A)
+s11.PRO2.nodes_A,29,30.0,nodes (A)
+s11.PRO2.nodes_A,30,31.0,nodes (A)
+s11.PRO2.nodes_A,31,32.0,nodes (A)
+s11.PRO2.nodes_A,32,33.0,nodes (A)
+s11.PRO2.nodes_A,33,34.0,nodes (A)
+s11.PRO2.nodes_A,34,35.0,nodes (A)
+s11.PRO2.nodes_A,35,36.0,nodes (A)
+s11.PRO2.nodes_A,36,37.0,nodes (A)
+s11.PRO2.nodes_A,37,38.0,nodes (A)
+s11.PRO2.nodes_A,38,39.0,nodes (A)
+s11.PRO2.D_member0,0,0.031047885997943385,member 0 D
+s11.PRO2.D_member0,1,0.026378173398073967,member 0 D
+s11.PRO2.D_member0,2,0.023791813785325317,member 0 D
+s11.PRO2.D_member0,3,0.022437916059561882,member 0 D
+s11.PRO2.D_member0,4,0.02243291106191796,member 0 D
+s11.PRO2.D_member0,5,0.022905450248632837,member 0 D
+s11.PRO2.D_member0,6,0.020488123020677363,member 0 D
+s11.PRO2.D_member0,7,0.02050421212313274,member 0 D
+s11.PRO2.D_member0,8,0.021373034614442683,member 0 D
+s11.PRO2.D_member0,9,0.02124203358891288,member 0 D
+s11.PRO2.D_member0,10,0.020836364935521687,member 0 D
+s11.PRO2.D_member0,11,0.021547720748469605,member 0 D
+s11.PRO2.D_member0,12,0.022267996394460764,member 0 D
+s11.PRO2.D_member0,13,0.02323159978189007,member 0 D
+s11.PRO2.D_member0,14,0.022850656353861437,member 0 D
+s11.PRO2.D_member0,15,0.023488921786272328,member 0 D
+s11.PRO2.D_member0,16,0.023576603845323105,member 0 D
+s11.PRO2.D_member0,17,0.025106203224449453,member 0 D
+s11.PRO2.D_member0,18,0.02449626707146648,member 0 D
+s11.PRO2.D_member0,19,0.024546595250523835,member 0 D
+s11.PRO2.D_member0,20,0.029007637553242867,member 0 D
+s11.PRO2.D_member0,21,0.04306072883863284,member 0 D
+s11.PRO2.D_member0,22,0.057435678428690864,member 0 D
+s11.PRO2.D_member0,23,0.07780994383974893,member 0 D
+s11.PRO2.D_member0,24,0.08539618857306627,member 0 D
+s11.PRO2.D_member0,25,0.09973690689074537,member 0 D
+s11.PRO2.D_member0,26,0.12715769444526723,member 0 D
+s11.PRO2.D_member0,27,0.13392805224146626,member 0 D
+s11.PRO2.D_member0,28,0.15510260756860367,member 0 D
+s11.PRO2.D_member0,29,0.19490125307117323,member 0 D
+s11.PRO2.D_member0,30,0.2048719958166046,member 0 D
+s11.PRO2.D_member0,31,0.2231979886044181,member 0 D
+s11.PRO2.D_member0,32,0.19306720102439723,member 0 D
+s11.PRO2.D_member0,33,0.2599900968897225,member 0 D
+s11.PRO2.D_member0,34,0.23056304429954874,member 0 D
+s11.PRO2.D_member0,35,0.17840003382602004,member 0 D
+s11.PRO2.D_member0,36,0.21263339520681648,member 0 D
+s11.PRO2.D_member0,37,0.16719860833283492,member 0 D
+s11.PRO2.D_member0,38,0.10868725012264709,member 0 D
+s11.PRO2.D_min,0,0.020551842553756066,min over evaluable members
+s11.PRO2.D_min,1,0.017846897447382947,min over evaluable members
+s11.PRO2.D_min,2,0.014208321572149575,min over evaluable members
+s11.PRO2.D_min,3,0.0157789811722672,min over evaluable members
+s11.PRO2.D_min,4,0.014053490431580141,min over evaluable members
+s11.PRO2.D_min,5,0.01569414921976251,min over evaluable members
+s11.PRO2.D_min,6,0.01355746436703761,min over evaluable members
+s11.PRO2.D_min,7,0.014443503417692766,min over evaluable members
+s11.PRO2.D_min,8,0.015022555509697905,min over evaluable members
+s11.PRO2.D_min,9,0.014953796163343018,min over evaluable members
+s11.PRO2.D_min,10,0.01462937583545022,min over evaluable members
+s11.PRO2.D_min,11,0.014809789566698234,min over evaluable members
+s11.PRO2.D_min,12,0.016583572507817397,min over evaluable members
+s11.PRO2.D_min,13,0.016905045511500842,min over evaluable members
+s11.PRO2.D_min,14,0.017116836461558926,min over evaluable members
+s11.PRO2.D_min,15,0.01700725402653444,min over evaluable members
+s11.PRO2.D_min,16,0.016993242484955613,min over evaluable members
+s11.PRO2.D_min,17,0.019626224351973996,min over evaluable members
+s11.PRO2.D_min,18,0.0177049304785075,min over evaluable members
+s11.PRO2.D_min,19,0.01838438949166544,min over evaluable members
+s11.PRO2.D_min,20,0.021903584684622054,min over evaluable members
+s11.PRO2.D_min,21,0.03428330469224802,min over evaluable members
+s11.PRO2.D_min,22,0.04717218513781648,min over evaluable members
+s11.PRO2.D_min,23,0.061341630288433084,min over evaluable members
+s11.PRO2.D_min,24,0.06877592077159157,min over evaluable members
+s11.PRO2.D_min,25,0.09072033696919939,min over evaluable members
+s11.PRO2.D_min,26,0.10445778742051007,min over evaluable members
+s11.PRO2.D_min,27,0.11080719297735017,min over evaluable members
+s11.PRO2.D_min,28,0.12603928799232803,min over evaluable members
+s11.PRO2.D_min,29,0.1727661868511574,min over evaluable members
+s11.PRO2.D_min,30,0.18993049077634924,min over evaluable members
+s11.PRO2.D_min,31,0.17370005173628225,min over evaluable members
+s11.PRO2.D_min,32,0.1874048997551357,min over evaluable members
+s11.PRO2.D_min,33,0.23333291367185277,min over evaluable members
+s11.PRO2.D_min,34,0.2002145972609814,min over evaluable members
+s11.PRO2.D_min,35,0.16245630166054006,min over evaluable members
+s11.PRO2.D_min,36,0.19260443006933317,min over evaluable members
+s11.PRO2.D_min,37,0.1623232664181671,min over evaluable members
+s11.PRO2.D_min,38,0.09872696906836888,min over evaluable members
+s11.PRO2.D_max,0,0.03520724863519594,max
+s11.PRO2.D_max,1,0.029909799279645922,max
+s11.PRO2.D_max,2,0.027758057515205305,max
+s11.PRO2.D_max,3,0.02587892740241108,max
+s11.PRO2.D_max,4,0.025279625076488062,max
+s11.PRO2.D_max,5,0.024732365964689782,max
+s11.PRO2.D_max,6,0.021947188014571836,max
+s11.PRO2.D_max,7,0.02111592803709997,max
+s11.PRO2.D_max,8,0.022349238873043343,max
+s11.PRO2.D_max,9,0.02164951691777526,max
+s11.PRO2.D_max,10,0.021457342105589274,max
+s11.PRO2.D_max,11,0.02241405952079886,max
+s11.PRO2.D_max,12,0.023079707841910924,max
+s11.PRO2.D_max,13,0.023720709556396345,max
+s11.PRO2.D_max,14,0.023147833275351925,max
+s11.PRO2.D_max,15,0.02430644490005558,max
+s11.PRO2.D_max,16,0.024322873393103035,max
+s11.PRO2.D_max,17,0.025956422831446044,max
+s11.PRO2.D_max,18,0.02554511625899157,max
+s11.PRO2.D_max,19,0.026315195123929606,max
+s11.PRO2.D_max,20,0.030330589129347694,max
+s11.PRO2.D_max,21,0.044510848036627984,max
+s11.PRO2.D_max,22,0.060006619164683715,max
+s11.PRO2.D_max,23,0.09152815564976978,max
+s11.PRO2.D_max,24,0.09108090765576295,max
+s11.PRO2.D_max,25,0.11308124570644781,max
+s11.PRO2.D_max,26,0.141280697406105,max
+s11.PRO2.D_max,27,0.14478639484340644,max
+s11.PRO2.D_max,28,0.1664414891823586,max
+s11.PRO2.D_max,29,0.20069004125888482,max
+s11.PRO2.D_max,30,0.21078177314581006,max
+s11.PRO2.D_max,31,0.2300548608294699,max
+s11.PRO2.D_max,32,0.2078657351865996,max
+s11.PRO2.D_max,33,0.26788433708948167,max
+s11.PRO2.D_max,34,0.2379305219415543,max
+s11.PRO2.D_max,35,0.18430204132738526,max
+s11.PRO2.D_max,36,0.229492746634843,max
+s11.PRO2.D_max,37,0.1828337306192872,max
+s11.PRO2.D_max,38,0.13420393430570762,max
+s11.PRO2.member0_label,,"mean profile, tau 100 ps, all six replicas, profile fixed",member 0 description
+s11.PRO2.n_members,,43,model members

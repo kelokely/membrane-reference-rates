@@ -1,0 +1,322 @@
+key,index,value,note
+const.lnB,,0.071389996086673,reference line
+f3a.in.BENZ.lnD.v,,0.3951122610389964,ln D (Hill)
+f3a.in.BENZ.lnD.lo,,0.228936463037686,"ln D, 95% interval"
+f3a.in.BENZ.lnD.hi,,0.5612880590403068,"ln D, 95% interval"
+f3a.in.BENZ.x.N.v,,7.097795483734758e-05,|ln E_N|
+f3a.in.BENZ.x.N.lo,,6.0699907459989154e-05,|ln E_N| interval
+f3a.in.BENZ.x.N.hi,,8.12560022147398e-05,|ln E_N| interval
+f3a.in.BENZ.x.N.clipped,,false,E interval contains 1: left whisker clipped
+f3a.in.BENZ.x.W.v,,0.00010537219444523505,|ln E_W|
+f3a.in.BENZ.x.W.lo,,7.816633042957889e-05,|ln E_W| interval
+f3a.in.BENZ.x.W.hi,,0.00013257805846094355,|ln E_W| interval
+f3a.in.BENZ.x.W.clipped,,false,E interval contains 1: left whisker clipped
+f3a.in.PHEN.lnD.v,,0.5717393337667911,ln D (Hill)
+f3a.in.PHEN.lnD.lo,,0.5108402238609604,"ln D, 95% interval"
+f3a.in.PHEN.lnD.hi,,0.6326384436726218,"ln D, 95% interval"
+f3a.in.PHEN.x.N.v,,0.00010365650029932366,|ln E_N|
+f3a.in.PHEN.x.N.lo,,9.298515251598867e-05,|ln E_N| interval
+f3a.in.PHEN.x.N.hi,,0.0001143278480826019,|ln E_N| interval
+f3a.in.PHEN.x.N.clipped,,false,E interval contains 1: left whisker clipped
+f3a.in.PHEN.x.W.v,,0.00018361879914602838,|ln E_W|
+f3a.in.PHEN.x.W.lo,,0.0001622695471151624,|ln E_W| interval
+f3a.in.PHEN.x.W.hi,,0.00020496805117685597,|ln E_W| interval
+f3a.in.PHEN.x.W.clipped,,false,E interval contains 1: left whisker clipped
+f3a.in.PRO2.lnD.v,,0.4707852854704078,ln D (Hill)
+f3a.in.PRO2.lnD.lo,,0.4506694405094194,"ln D, 95% interval"
+f3a.in.PRO2.lnD.hi,,0.4909011304313962,"ln D, 95% interval"
+f3a.in.PRO2.x.N.v,,3.791485159150772e-05,|ln E_N|
+f3a.in.PRO2.x.N.lo,,3.611090124295435e-05,|ln E_N| interval
+f3a.in.PRO2.x.N.hi,,3.97188019401109e-05,|ln E_N| interval
+f3a.in.PRO2.x.N.clipped,,false,E interval contains 1: left whisker clipped
+f3a.in.PRO2.x.W.v,,6.071189130728705e-05,|ln E_W|
+f3a.in.PRO2.x.W.lo,,5.7748491060132204e-05,|ln E_W| interval
+f3a.in.PRO2.x.W.hi,,6.36752915544518e-05,|ln E_W| interval
+f3a.in.PRO2.x.W.clipped,,false,E interval contains 1: left whisker clipped
+f3a.out.BENZ.lnD.v,,0.42430895157336734,ln D (Hill)
+f3a.out.BENZ.lnD.lo,,0.25763928148474247,"ln D, 95% interval"
+f3a.out.BENZ.lnD.hi,,0.5909786216619922,"ln D, 95% interval"
+f3a.out.BENZ.x.N.v,,6.29213859129076e-07,|ln E_N|
+f3a.out.BENZ.x.N.lo,,5.336916922555604e-07,|ln E_N| interval
+f3a.out.BENZ.x.N.hi,,7.247360260232415e-07,|ln E_N| interval
+f3a.out.BENZ.x.N.clipped,,false,E interval contains 1: left whisker clipped
+f3a.out.BENZ.x.W.v,,9.617747880193652e-07,|ln E_W|
+f3a.out.BENZ.x.W.lo,,6.675149793685193e-07,|ln E_W| interval
+f3a.out.BENZ.x.W.hi,,1.2560345966615667e-06,|ln E_W| interval
+f3a.out.BENZ.x.W.clipped,,false,E interval contains 1: left whisker clipped
+f3a.out.PHEN.lnD.v,,0.48849047930984957,ln D (Hill)
+f3a.out.PHEN.lnD.lo,,0.40069635511154333,"ln D, 95% interval"
+f3a.out.PHEN.lnD.hi,,0.5762846035081558,"ln D, 95% interval"
+f3a.out.PHEN.x.N.v,,2.9400242474905907e-06,|ln E_N|
+f3a.out.PHEN.x.N.lo,,2.3277577485034785e-06,|ln E_N| interval
+f3a.out.PHEN.x.N.hi,,3.552290746535574e-06,|ln E_N| interval
+f3a.out.PHEN.x.N.clipped,,false,E interval contains 1: left whisker clipped
+f3a.out.PHEN.x.W.v,,4.7918149036699725e-06,|ln E_W|
+f3a.out.PHEN.x.W.lo,,4.082736392986632e-06,|ln E_W| interval
+f3a.out.PHEN.x.W.hi,,5.500893414434253e-06,|ln E_W| interval
+f3a.out.PHEN.x.W.clipped,,false,E interval contains 1: left whisker clipped
+f3a.out.PRO2.lnD.v,,0.3607487028459038,ln D (Hill)
+f3a.out.PRO2.lnD.lo,,0.34342439948459,"ln D, 95% interval"
+f3a.out.PRO2.lnD.hi,,0.3780730062072177,"ln D, 95% interval"
+f3a.out.PRO2.x.N.v,,3.4248485853364635e-05,|ln E_N|
+f3a.out.PRO2.x.N.lo,,3.322602478684387e-05,|ln E_N| interval
+f3a.out.PRO2.x.N.hi,,3.5270946919890236e-05,|ln E_N| interval
+f3a.out.PRO2.x.N.clipped,,false,E interval contains 1: left whisker clipped
+f3a.out.PRO2.x.W.v,,4.912649473349611e-05,|ln E_W|
+f3a.out.PRO2.x.W.lo,,4.7025170458397165e-05,|ln E_W| interval
+f3a.out.PRO2.x.W.hi,,5.122781900858488e-05,|ln E_W| interval
+f3a.out.PRO2.x.W.clipped,,false,E interval contains 1: left whisker clipped
+f3a.leaf.BENZ.lnD.v,,1.5009630092256576,ln D (Hill)
+f3a.leaf.BENZ.lnD.lo,,1.4940692988793884,"ln D, 95% interval"
+f3a.leaf.BENZ.lnD.hi,,1.5078567195719268,"ln D, 95% interval"
+f3a.leaf.BENZ.x.S.v,,0.0006117992551259704,|ln E_S|
+f3a.leaf.BENZ.x.S.lo,,0.0006007388959497767,|ln E_S| interval
+f3a.leaf.BENZ.x.S.hi,,0.0006228596143021294,|ln E_S| interval
+f3a.leaf.BENZ.x.S.clipped,,false,E interval contains 1: left whisker clipped
+f3a.leaf.BENZ.x.T.v,,0.0012648010310044844,|ln E_T|
+f3a.leaf.BENZ.x.T.lo,,0.0008960025112063778,|ln E_T| interval
+f3a.leaf.BENZ.x.T.hi,,0.0016335995508026896,|ln E_T| interval
+f3a.leaf.BENZ.x.T.clipped,,false,E interval contains 1: left whisker clipped
+f3a.leaf.PHEN.lnD.v,,1.611628452701836,ln D (Hill)
+f3a.leaf.PHEN.lnD.lo,,1.4900754463466535,"ln D, 95% interval"
+f3a.leaf.PHEN.lnD.hi,,1.7331814590570187,"ln D, 95% interval"
+f3a.leaf.PHEN.x.S.v,,0.00012594644638721313,|ln E_S|
+f3a.leaf.PHEN.x.S.lo,,9.866266607857971e-05,|ln E_S| interval
+f3a.leaf.PHEN.x.S.hi,,0.00015323022669581907,|ln E_S| interval
+f3a.leaf.PHEN.x.S.clipped,,false,E interval contains 1: left whisker clipped
+f3a.leaf.PHEN.x.T.v,,0.00428180623591488,|ln E_T|
+f3a.leaf.PHEN.x.T.lo,,0.0002135336257092204,|ln E_T| interval
+f3a.leaf.PHEN.x.T.hi,,0.00835007884612069,|ln E_T| interval
+f3a.leaf.PHEN.x.T.clipped,,false,E interval contains 1: left whisker clipped
+f3a.leaf.PRO2.lnD.v,,1.6195229490104384,ln D (Hill)
+f3a.leaf.PRO2.lnD.lo,,1.543464896549164,"ln D, 95% interval"
+f3a.leaf.PRO2.lnD.hi,,1.6955810014717128,"ln D, 95% interval"
+f3a.leaf.PRO2.x.S.v,,0.0029866653119215276,|ln E_S|
+f3a.leaf.PRO2.x.S.lo,,0.002838432447489574,|ln E_S| interval
+f3a.leaf.PRO2.x.S.hi,,0.0031348981763533947,|ln E_S| interval
+f3a.leaf.PRO2.x.S.clipped,,false,E interval contains 1: left whisker clipped
+f3a.leaf.PRO2.x.T.v,,0.0006526187865056531,|ln E_T|
+f3a.leaf.PRO2.x.T.lo,,0.0,|ln E_T| interval
+f3a.leaf.PRO2.x.T.hi,,0.005580741539203219,|ln E_T| interval
+f3a.leaf.PRO2.x.T.clipped,,true,E interval contains 1: left whisker clipped
+f3a.adj.BENZ.x.v,,0.9574080229044128,ln E_A
+f3a.adj.BENZ.x.lo,,0.9549255083520206,ln E_A interval
+f3a.adj.BENZ.x.hi,,0.9598905374568051,ln E_A interval
+f3a.adj.PHEN.x.v,,1.0480877726074742,ln E_A
+f3a.adj.PHEN.x.lo,,1.0155421575546697,ln E_A interval
+f3a.adj.PHEN.x.hi,,1.0806333876602787,ln E_A interval
+f3a.adj.PRO2.x.v,,1.021633519677589,ln E_A
+f3a.adj.PRO2.x.lo,,0.9816111339831396,ln E_A interval
+f3a.adj.PRO2.x.hi,,1.0616559053720385,ln E_A interval
+f3a.ala.lnD,,0.06730344520968815,ln of the published Hill definition effect
+f3a.ala.x_ang,,0.0007662234376716088,|ln E| angular cores (narrower)
+f3a.ala.x_pc,,0.005571015183926701,|ln E| distance-difference threshold (wider)
+f3b.BENZ.dt1.x,,1.0,frame interval
+f3b.BENZ.dt2.x,,2.0,frame interval
+f3b.BENZ.dt5.x,,5.0,frame interval
+f3b.BENZ.dt10.x,,10.0,frame interval
+f3b.BENZ.dt20.x,,20.0,frame interval
+f3b.BENZ.dt50.x,,50.0,frame interval
+f3b.BENZ.dt100.x,,100.0,frame interval
+f3b.BENZ.dt1.ratio,,2.6049357815476797,"E_A, phase 0"
+f3b.BENZ.dt2.ratio,,0.9711996358135883,"E_A, phase 0"
+f3b.BENZ.dt5.ratio,,0.9642003258767644,"E_A, phase 0"
+f3b.BENZ.dt10.ratio,,0.9569166383433659,"E_A, phase 0"
+f3b.BENZ.dt20.ratio,,0.9470530410135658,"E_A, phase 0"
+f3b.BENZ.dt50.ratio,,0.9286362224293258,"E_A, phase 0"
+f3b.BENZ.dt100.ratio,,0.9092162040641023,"E_A, phase 0"
+f3b.BENZ.dt1.lo,,2.5984770108750843,"E_A, 95% interval"
+f3b.BENZ.dt2.lo,,0.9706616811130737,"E_A, 95% interval"
+f3b.BENZ.dt5.lo,,0.9635170478330036,"E_A, 95% interval"
+f3b.BENZ.dt10.lo,,0.9560903691253037,"E_A, 95% interval"
+f3b.BENZ.dt20.lo,,0.9460624917731838,"E_A, 95% interval"
+f3b.BENZ.dt50.lo,,0.9273574673835635,"E_A, 95% interval"
+f3b.BENZ.dt100.lo,,0.9076028573371376,"E_A, 95% interval"
+f3b.BENZ.dt1.hi,,2.6114106061312494,"E_A, 95% interval"
+f3b.BENZ.dt2.hi,,0.971737888656355,"E_A, 95% interval"
+f3b.BENZ.dt5.hi,,0.9648840884670998,"E_A, 95% interval"
+f3b.BENZ.dt10.hi,,0.9577436216370457,"E_A, 95% interval"
+f3b.BENZ.dt20.hi,,0.9480446273818396,"E_A, 95% interval"
+f3b.BENZ.dt50.hi,,0.929916740780528,"E_A, 95% interval"
+f3b.BENZ.dt100.hi,,0.9108324186617885,"E_A, 95% interval"
+f3b.PHEN.dt1.x,,1.0,frame interval
+f3b.PHEN.dt2.x,,2.0,frame interval
+f3b.PHEN.dt5.x,,5.0,frame interval
+f3b.PHEN.dt10.x,,10.0,frame interval
+f3b.PHEN.dt20.x,,20.0,frame interval
+f3b.PHEN.dt50.x,,50.0,frame interval
+f3b.PHEN.dt100.x,,100.0,frame interval
+f3b.PHEN.dt1.ratio,,2.8521918606512373,"E_A, phase 0"
+f3b.PHEN.dt2.ratio,,0.9996153202113915,"E_A, phase 0"
+f3b.PHEN.dt5.ratio,,0.9995269247348236,"E_A, phase 0"
+f3b.PHEN.dt10.ratio,,0.9994302906866858,"E_A, phase 0"
+f3b.PHEN.dt20.ratio,,0.9993166944461139,"E_A, phase 0"
+f3b.PHEN.dt50.ratio,,0.9990848286634638,"E_A, phase 0"
+f3b.PHEN.dt100.ratio,,0.9988584803845472,"E_A, phase 0"
+f3b.PHEN.dt1.lo,,2.7608598126980297,"E_A, 95% interval"
+f3b.PHEN.dt2.lo,,0.9995325813543202,"E_A, 95% interval"
+f3b.PHEN.dt5.lo,,0.999426712130207,"E_A, 95% interval"
+f3b.PHEN.dt10.lo,,0.9993154022938643,"E_A, 95% interval"
+f3b.PHEN.dt20.lo,,0.9991853509554709,"E_A, 95% interval"
+f3b.PHEN.dt50.lo,,0.9988892015104189,"E_A, 95% interval"
+f3b.PHEN.dt100.lo,,0.9986135661198613,"E_A, 95% interval"
+f3b.PHEN.dt1.hi,,2.9465452655545374,"E_A, 95% interval"
+f3b.PHEN.dt2.hi,,0.9996980659173826,"E_A, 95% interval"
+f3b.PHEN.dt5.hi,,0.999627147387767,"E_A, 95% interval"
+f3b.PHEN.dt10.hi,,0.9995451922878925,"E_A, 95% interval"
+f3b.PHEN.dt20.hi,,0.9994480552019346,"E_A, 95% interval"
+f3b.PHEN.dt50.hi,,0.9992804941290493,"E_A, 95% interval"
+f3b.PHEN.dt100.hi,,0.9991034547155081,"E_A, 95% interval"
+f3b.PRO2.dt1.x,,1.0,frame interval
+f3b.PRO2.dt2.x,,2.0,frame interval
+f3b.PRO2.dt5.x,,5.0,frame interval
+f3b.PRO2.dt10.x,,10.0,frame interval
+f3b.PRO2.dt20.x,,20.0,frame interval
+f3b.PRO2.dt50.x,,50.0,frame interval
+f3b.PRO2.dt100.x,,100.0,frame interval
+f3b.PRO2.dt1.ratio,,2.777728534174292,"E_A, phase 0"
+f3b.PRO2.dt2.ratio,,0.999596020193733,"E_A, phase 0"
+f3b.PRO2.dt5.ratio,,0.9994976441917142,"E_A, phase 0"
+f3b.PRO2.dt10.ratio,,0.999402304082383,"E_A, phase 0"
+f3b.PRO2.dt20.ratio,,0.9992800964722705,"E_A, phase 0"
+f3b.PRO2.dt50.ratio,,0.9990120245774222,"E_A, phase 0"
+f3b.PRO2.dt100.ratio,,0.9987436243624361,"E_A, phase 0"
+f3b.PRO2.dt1.lo,,2.6687524979200568,"E_A, 95% interval"
+f3b.PRO2.dt2.lo,,0.9994859500855329,"E_A, 95% interval"
+f3b.PRO2.dt5.lo,,0.9993490669049071,"E_A, 95% interval"
+f3b.PRO2.dt10.lo,,0.9992268343461204,"E_A, 95% interval"
+f3b.PRO2.dt20.lo,,0.9990839798455025,"E_A, 95% interval"
+f3b.PRO2.dt50.lo,,0.998728362767627,"E_A, 95% interval"
+f3b.PRO2.dt100.lo,,0.9983306681198235,"E_A, 95% interval"
+f3b.PRO2.dt1.hi,,2.891154505927207,"E_A, 95% interval"
+f3b.PRO2.dt2.hi,,0.9997061024235929,"E_A, 95% interval"
+f3b.PRO2.dt5.hi,,0.9996462435681102,"E_A, 95% interval"
+f3b.PRO2.dt10.hi,,0.9995778046320978,"E_A, 95% interval"
+f3b.PRO2.dt20.hi,,0.9994762515960337,"E_A, 95% interval"
+f3b.PRO2.dt50.hi,,0.999295766953691,"E_A, 95% interval"
+f3b.PRO2.dt100.hi,,0.9991567514230589,"E_A, 95% interval"
+f3b.BENZsub.dt0p1.x,,0.1,frame interval
+f3b.BENZsub.dt0p2.x,,0.2,frame interval
+f3b.BENZsub.dt0p5.x,,0.5,frame interval
+f3b.BENZsub.dt1.x,,1.0,frame interval
+f3b.BENZsub.dt0p1.ratio,,9.538010604247866,"E_A, phase 0, 400-450 ns"
+f3b.BENZsub.dt0p2.ratio,,8.19527695671038,"E_A, phase 0, 400-450 ns"
+f3b.BENZsub.dt0p5.ratio,,5.139772632880335,"E_A, phase 0, 400-450 ns"
+f3b.BENZsub.dt1.ratio,,2.5998364088247916,"E_A, phase 0, 400-450 ns"
+f3b.BENZsub.dt0p1.lo,,9.444393307398846,"E_A, 95% interval"
+f3b.BENZsub.dt0p2.lo,,8.128076710919286,"E_A, 95% interval"
+f3b.BENZsub.dt0p5.lo,,5.095649404812696,"E_A, 95% interval"
+f3b.BENZsub.dt1.lo,,2.583056757876094,"E_A, 95% interval"
+f3b.BENZsub.dt0p1.hi,,9.632555880055836,"E_A, 95% interval"
+f3b.BENZsub.dt0p2.hi,,8.26303279187335,"E_A, 95% interval"
+f3b.BENZsub.dt0p5.hi,,5.184277923978698,"E_A, 95% interval"
+f3b.BENZsub.dt1.hi,,2.6167250611282222,"E_A, 95% interval"
+f3b.BENZsub.dt0p1.dwell,,20,dwell in frames (text row)
+f3b.BENZsub.dt0p2.dwell,,10,dwell in frames (text row)
+f3b.BENZsub.dt0p5.dwell,,4,dwell in frames (text row)
+f3b.BENZsub.dt1.dwell,,2,dwell in frames (text row)
+f3b.BENZ.dt2.dwell,,1,dwell in frames (text row)
+f3b.BENZ.dt5.dwell,,1,dwell in frames (text row)
+f3b.BENZ.dt10.dwell,,1,dwell in frames (text row)
+f3b.BENZ.dt20.dwell,,1,dwell in frames (text row)
+f3b.BENZ.dt50.dwell,,1,dwell in frames (text row)
+f3b.BENZ.dt100.dwell,,1,dwell in frames (text row)
+f3c.BENZ.dw1.dwell,,1,core-set dwell in frames = ps at 1 ps frames
+f3c.BENZ.dw2.dwell,,2,core-set dwell in frames = ps at 1 ps frames
+f3c.BENZ.dw5.dwell,,5,core-set dwell in frames = ps at 1 ps frames
+f3c.BENZ.dw10.dwell,,10,core-set dwell in frames = ps at 1 ps frames
+f3c.BENZ.dw20.dwell,,20,core-set dwell in frames = ps at 1 ps frames
+f3c.BENZ.dw50.dwell,,50,core-set dwell in frames = ps at 1 ps frames
+f3c.BENZ.dw100.dwell,,100,core-set dwell in frames = ps at 1 ps frames
+f3c.BENZ.dw200.dwell,,200,core-set dwell in frames = ps at 1 ps frames
+f3c.BENZ.dw1.ratio,,0.997441691852814,E_T
+f3c.BENZ.dw2.ratio,,1.0012656012291568,E_T
+f3c.BENZ.dw5.ratio,,1.0962802115059278,E_T
+f3c.BENZ.dw10.ratio,,1.3097615793105917,E_T
+f3c.BENZ.dw20.ratio,,1.7608678748272475,E_T
+f3c.BENZ.dw50.ratio,,2.9678031837316454,E_T
+f3c.BENZ.dw100.ratio,,4.568903995575542,E_T
+f3c.BENZ.dw200.ratio,,7.188828296803237,E_T
+f3c.BENZ.dw1.lo,,0.9973913760649348,"E_T, 95% interval"
+f3c.BENZ.dw2.lo,,1.0008964040413715,"E_T, 95% interval"
+f3c.BENZ.dw5.lo,,1.0939906380089732,"E_T, 95% interval"
+f3c.BENZ.dw10.lo,,1.306413852796533,"E_T, 95% interval"
+f3c.BENZ.dw20.lo,,1.7553754842273743,"E_T, 95% interval"
+f3c.BENZ.dw50.lo,,2.9508567180211505,"E_T, 95% interval"
+f3c.BENZ.dw100.lo,,4.539096263676791,"E_T, 95% interval"
+f3c.BENZ.dw200.lo,,7.117772872014263,"E_T, 95% interval"
+f3c.BENZ.dw1.hi,,0.997492010178993,"E_T, 95% interval"
+f3c.BENZ.dw2.hi,,1.0016349346014293,"E_T, 95% interval"
+f3c.BENZ.dw5.hi,,1.0985745767685664,"E_T, 95% interval"
+f3c.BENZ.dw10.hi,,1.3131178844789482,"E_T, 95% interval"
+f3c.BENZ.dw20.hi,,1.7663774505563268,"E_T, 95% interval"
+f3c.BENZ.dw50.hi,,2.984846971246457,"E_T, 95% interval"
+f3c.BENZ.dw100.hi,,4.598907471479119,"E_T, 95% interval"
+f3c.BENZ.dw200.hi,,7.260593054902324,"E_T, 95% interval"
+f3c.PHEN.dw1.dwell,,1,core-set dwell in frames = ps at 1 ps frames
+f3c.PHEN.dw2.dwell,,2,core-set dwell in frames = ps at 1 ps frames
+f3c.PHEN.dw5.dwell,,5,core-set dwell in frames = ps at 1 ps frames
+f3c.PHEN.dw10.dwell,,10,core-set dwell in frames = ps at 1 ps frames
+f3c.PHEN.dw20.dwell,,20,core-set dwell in frames = ps at 1 ps frames
+f3c.PHEN.dw50.dwell,,50,core-set dwell in frames = ps at 1 ps frames
+f3c.PHEN.dw100.dwell,,100,core-set dwell in frames = ps at 1 ps frames
+f3c.PHEN.dw200.dwell,,200,core-set dwell in frames = ps at 1 ps frames
+f3c.PHEN.dw1.ratio,,0.9999747104019786,E_T
+f3c.PHEN.dw2.ratio,,1.0042909862659293,E_T
+f3c.PHEN.dw5.ratio,,1.0696958897212705,E_T
+f3c.PHEN.dw10.ratio,,1.2325491076056079,E_T
+f3c.PHEN.dw20.ratio,,1.6264384250394388,E_T
+f3c.PHEN.dw50.ratio,,2.6837539511864708,E_T
+f3c.PHEN.dw100.ratio,,4.178952188965633,E_T
+f3c.PHEN.dw200.ratio,,7.173453845617361,E_T
+f3c.PHEN.dw1.lo,,0.9999694147293176,"E_T, 95% interval"
+f3c.PHEN.dw2.lo,,1.0002135564256367,"E_T, 95% interval"
+f3c.PHEN.dw5.lo,,1.0509395742963523,"E_T, 95% interval"
+f3c.PHEN.dw10.lo,,1.2015256633350648,"E_T, 95% interval"
+f3c.PHEN.dw20.lo,,1.5510827239433504,"E_T, 95% interval"
+f3c.PHEN.dw50.lo,,2.4407662864090955,"E_T, 95% interval"
+f3c.PHEN.dw100.lo,,3.7645264981812434,"E_T, 95% interval"
+f3c.PHEN.dw200.lo,,6.359617928501652,"E_T, 95% interval"
+f3c.PHEN.dw1.hi,,0.9999800061026847,"E_T, 95% interval"
+f3c.PHEN.dw2.hi,,1.0083850379906143,"E_T, 95% interval"
+f3c.PHEN.dw5.hi,,1.0887869526206613,"E_T, 95% interval"
+f3c.PHEN.dw10.hi,,1.2643735785406467,"E_T, 95% interval"
+f3c.PHEN.dw20.hi,,1.70545510539861,"E_T, 95% interval"
+f3c.PHEN.dw50.hi,,2.9509319719035885,"E_T, 95% interval"
+f3c.PHEN.dw100.hi,,4.6390007896339345,"E_T, 95% interval"
+f3c.PHEN.dw200.hi,,8.091435783364156,"E_T, 95% interval"
+f3c.PRO2.dw1.dwell,,1,core-set dwell in frames = ps at 1 ps frames
+f3c.PRO2.dw2.dwell,,2,core-set dwell in frames = ps at 1 ps frames
+f3c.PRO2.dw5.dwell,,5,core-set dwell in frames = ps at 1 ps frames
+f3c.PRO2.dw10.dwell,,10,core-set dwell in frames = ps at 1 ps frames
+f3c.PRO2.dw20.dwell,,20,core-set dwell in frames = ps at 1 ps frames
+f3c.PRO2.dw50.dwell,,50,core-set dwell in frames = ps at 1 ps frames
+f3c.PRO2.dw100.dwell,,100,core-set dwell in frames = ps at 1 ps frames
+f3c.PRO2.dw200.dwell,,200,core-set dwell in frames = ps at 1 ps frames
+f3c.PRO2.dw1.ratio,,0.9999684002904978,E_T
+f3c.PRO2.dw2.ratio,,1.0006528317884797,E_T
+f3c.PRO2.dw5.ratio,,1.0926908805064555,E_T
+f3c.PRO2.dw10.ratio,,1.2862086422872707,E_T
+f3c.PRO2.dw20.ratio,,1.7869600230161138,E_T
+f3c.PRO2.dw50.ratio,,2.964455189482739,E_T
+f3c.PRO2.dw100.ratio,,4.56700217674044,E_T
+f3c.PRO2.dw200.ratio,,7.335918524171751,E_T
+f3c.PRO2.dw1.lo,,0.9999599325883183,"E_T, 95% interval"
+f3c.PRO2.dw2.lo,,0.9957336229888133,"E_T, 95% interval"
+f3c.PRO2.dw5.lo,,1.0676583668835333,"E_T, 95% interval"
+f3c.PRO2.dw10.lo,,1.2496828121111565,"E_T, 95% interval"
+f3c.PRO2.dw20.lo,,1.6975156380095033,"E_T, 95% interval"
+f3c.PRO2.dw50.lo,,2.683926549657759,"E_T, 95% interval"
+f3c.PRO2.dw100.lo,,4.254869038498005,"E_T, 95% interval"
+f3c.PRO2.dw200.lo,,6.662069270616541,"E_T, 95% interval"
+f3c.PRO2.dw1.hi,,0.9999768680643822,"E_T, 95% interval"
+f3c.PRO2.dw2.hi,,1.0055963428861263,"E_T, 95% interval"
+f3c.PRO2.dw5.hi,,1.1183103110287513,"E_T, 95% interval"
+f3c.PRO2.dw10.hi,,1.323802052378164,"E_T, 95% interval"
+f3c.PRO2.dw20.hi,,1.881117353123243,"E_T, 95% interval"
+f3c.PRO2.dw50.hi,,3.2743051673942953,"E_T, 95% interval"
+f3c.PRO2.dw100.hi,,4.902033104575821,"E_T, 95% interval"
+f3c.PRO2.dw200.hi,,8.077925702550653,"E_T, 95% interval"
+f3c.BENZ.bound_E,,1.6454651325949927,one-third bound on the E_T axis: exp(ln(lower D_leaf)/3)
+f3c.PHEN.bound_E,,1.6432760083957354,one-third bound on the E_T axis: exp(ln(lower D_leaf)/3)
+f3c.PRO2.bound_E,,1.672782318124776,one-third bound on the E_T axis: exp(ln(lower D_leaf)/3)

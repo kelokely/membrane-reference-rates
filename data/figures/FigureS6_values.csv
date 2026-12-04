@@ -1,0 +1,362 @@
+key,index,value,note
+const.B,,1.074,benchmark B
+s5.BENZ.per_rep.D_in_1ps,0,1.219118285168793,per-replicate ratio
+s5.BENZ.per_rep.D_in_1ps,1,1.7216617714139495,per-replicate ratio
+s5.BENZ.per_rep.D_in_1ps,2,1.3893333833585024,per-replicate ratio
+s5.BENZ.per_rep.D_in_1ps,3,1.715060180634632,per-replicate ratio
+s5.BENZ.per_rep.D_in_1ps,4,1.1797310301969048,per-replicate ratio
+s5.BENZ.per_rep.D_in_1ps,5,1.5972287352901353,per-replicate ratio
+s5.BENZ.nN.in_1ps,0,10,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_1ps,1,12,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_1ps,2,13,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_1ps,3,14,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_1ps,4,13,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_1ps,5,14,per-replicate events in the smaller (N or S) cell
+s5.BENZ.pooled.D_in_1ps.ratio,,1.4845508387863129,pooled
+s5.BENZ.pooled.D_in_1ps.lo,,1.2572621538539477,lo
+s5.BENZ.pooled.D_in_1ps.hi,,1.7529289227274112,hi
+s5.PHEN.per_rep.D_in_1ps,0,1.7991547138249402,per-replicate ratio
+s5.PHEN.per_rep.D_in_1ps,1,1.7067327901481137,per-replicate ratio
+s5.PHEN.per_rep.D_in_1ps,2,1.781613912317421,per-replicate ratio
+s5.PHEN.per_rep.D_in_1ps,3,1.901382377059328,per-replicate ratio
+s5.PHEN.per_rep.D_in_1ps,4,1.841789317852706,per-replicate ratio
+s5.PHEN.per_rep.D_in_1ps,5,1.6307897917245056,per-replicate ratio
+s5.PHEN.nN.in_1ps,0,40,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_1ps,1,66,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_1ps,2,49,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_1ps,3,51,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_1ps,4,41,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_1ps,5,55,per-replicate events in the smaller (N or S) cell
+s5.PHEN.pooled.D_in_1ps.ratio,,1.7713453343296341,pooled
+s5.PHEN.pooled.D_in_1ps.lo,,1.6666910003359194,lo
+s5.PHEN.pooled.D_in_1ps.hi,,1.8825710901534665,hi
+s5.PRO2.per_rep.D_in_1ps,0,1.6216280373361263,per-replicate ratio
+s5.PRO2.per_rep.D_in_1ps,1,1.6151696188355116,per-replicate ratio
+s5.PRO2.per_rep.D_in_1ps,2,1.574610065365831,per-replicate ratio
+s5.PRO2.per_rep.D_in_1ps,3,1.5677813120799664,per-replicate ratio
+s5.PRO2.per_rep.D_in_1ps,4,1.644876894928599,per-replicate ratio
+s5.PRO2.per_rep.D_in_1ps,5,1.585488473461475,per-replicate ratio
+s5.PRO2.nN.in_1ps,0,333,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_1ps,1,327,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_1ps,2,316,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_1ps,3,341,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_1ps,4,320,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_1ps,5,317,per-replicate events in the smaller (N or S) cell
+s5.PRO2.pooled.D_in_1ps.ratio,,1.6012511388760184,pooled
+s5.PRO2.pooled.D_in_1ps.lo,,1.5693624286970034,lo
+s5.PRO2.pooled.D_in_1ps.hi,,1.6337878127237733,hi
+s5.BENZ.per_rep.D_in_100ps,0,1.0612833453496755,per-replicate ratio
+s5.BENZ.per_rep.D_in_100ps,1,1.290188470066519,per-replicate ratio
+s5.BENZ.per_rep.D_in_100ps,2,1.2087015635622027,per-replicate ratio
+s5.BENZ.per_rep.D_in_100ps,3,1.2030715426138523,per-replicate ratio
+s5.BENZ.per_rep.D_in_100ps,4,1.0369694203560018,per-replicate ratio
+s5.BENZ.per_rep.D_in_100ps,5,1.051309460181721,per-replicate ratio
+s5.BENZ.nN.in_100ps,0,10,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_100ps,1,12,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_100ps,2,12,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_100ps,3,14,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_100ps,4,13,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.in_100ps,5,14,per-replicate events in the smaller (N or S) cell
+s5.BENZ.pooled.D_in_100ps.ratio,,1.1420038353924988,pooled
+s5.BENZ.pooled.D_in_100ps.lo,,1.0355041618497647,lo
+s5.BENZ.pooled.D_in_100ps.hi,,1.2594568019132621,hi
+s5.PHEN.per_rep.D_in_100ps,0,1.304229921793661,per-replicate ratio
+s5.PHEN.per_rep.D_in_100ps,1,1.405826384842032,per-replicate ratio
+s5.PHEN.per_rep.D_in_100ps,2,1.3853884516296768,per-replicate ratio
+s5.PHEN.per_rep.D_in_100ps,3,1.5592881083888024,per-replicate ratio
+s5.PHEN.per_rep.D_in_100ps,4,1.2554999496187822,per-replicate ratio
+s5.PHEN.per_rep.D_in_100ps,5,1.4746492374727667,per-replicate ratio
+s5.PHEN.nN.in_100ps,0,39,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_100ps,1,62,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_100ps,2,45,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_100ps,3,46,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_100ps,4,38,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.in_100ps,5,50,per-replicate events in the smaller (N or S) cell
+s5.PHEN.pooled.D_in_100ps.ratio,,1.4065222017307422,pooled
+s5.PHEN.pooled.D_in_100ps.lo,,1.3031814769191736,lo
+s5.PHEN.pooled.D_in_100ps.hi,,1.5180577218135167,hi
+s5.PRO2.per_rep.D_in_100ps,0,1.4719092398922713,per-replicate ratio
+s5.PRO2.per_rep.D_in_100ps,1,1.4473056165813876,per-replicate ratio
+s5.PRO2.per_rep.D_in_100ps,2,1.403541509882565,per-replicate ratio
+s5.PRO2.per_rep.D_in_100ps,3,1.3952079577245882,per-replicate ratio
+s5.PRO2.per_rep.D_in_100ps,4,1.4329006814088026,per-replicate ratio
+s5.PRO2.per_rep.D_in_100ps,5,1.425656992758432,per-replicate ratio
+s5.PRO2.nN.in_100ps,0,300,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_100ps,1,292,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_100ps,2,285,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_100ps,3,310,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_100ps,4,287,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.in_100ps,5,287,per-replicate events in the smaller (N or S) cell
+s5.PRO2.pooled.D_in_100ps.ratio,,1.4289875211092786,pooled
+s5.PRO2.pooled.D_in_100ps.lo,,1.3982872843157315,lo
+s5.PRO2.pooled.D_in_100ps.hi,,1.4603618000326166,hi
+s5.BENZ.per_rep.D_out_1ps,0,1.1992668239324347,per-replicate ratio
+s5.BENZ.per_rep.D_out_1ps,1,1.7494115928405027,per-replicate ratio
+s5.BENZ.per_rep.D_out_1ps,2,1.4993864046074388,per-replicate ratio
+s5.BENZ.per_rep.D_out_1ps,3,1.7130685661391893,per-replicate ratio
+s5.BENZ.per_rep.D_out_1ps,4,1.19902750508204,per-replicate ratio
+s5.BENZ.per_rep.D_out_1ps,5,1.6657190258481847,per-replicate ratio
+s5.BENZ.nN.out_1ps,0,10,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_1ps,1,12,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_1ps,2,10,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_1ps,3,14,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_1ps,4,10,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_1ps,5,12,per-replicate events in the smaller (N or S) cell
+s5.BENZ.pooled.D_out_1ps.ratio,,1.5285337637527305,pooled
+s5.BENZ.pooled.D_out_1ps.lo,,1.2938720108455095,lo
+s5.BENZ.pooled.D_out_1ps.hi,,1.8057547016611832,hi
+s5.PHEN.per_rep.D_out_1ps,0,1.6609715437120363,per-replicate ratio
+s5.PHEN.per_rep.D_out_1ps,1,1.466448638210605,per-replicate ratio
+s5.PHEN.per_rep.D_out_1ps,2,1.6359489227664872,per-replicate ratio
+s5.PHEN.per_rep.D_out_1ps,3,1.7685354244016236,per-replicate ratio
+s5.PHEN.per_rep.D_out_1ps,4,1.7793970026581607,per-replicate ratio
+s5.PHEN.per_rep.D_out_1ps,5,1.5576021064783563,per-replicate ratio
+s5.PHEN.nN.out_1ps,0,42,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_1ps,1,69,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_1ps,2,51,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_1ps,3,52,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_1ps,4,42,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_1ps,5,55,per-replicate events in the smaller (N or S) cell
+s5.PHEN.pooled.D_out_1ps.ratio,,1.6298540636539611,pooled
+s5.PHEN.pooled.D_out_1ps.lo,,1.4928638991796577,lo
+s5.PHEN.pooled.D_out_1ps.hi,,1.7794149019673258,hi
+s5.PRO2.per_rep.D_out_1ps,0,1.4518714295743274,per-replicate ratio
+s5.PRO2.per_rep.D_out_1ps,1,1.4557983529795349,per-replicate ratio
+s5.PRO2.per_rep.D_out_1ps,2,1.4214963232029685,per-replicate ratio
+s5.PRO2.per_rep.D_out_1ps,3,1.4060634553369977,per-replicate ratio
+s5.PRO2.per_rep.D_out_1ps,4,1.4576937798893481,per-replicate ratio
+s5.PRO2.per_rep.D_out_1ps,5,1.4120176191449894,per-replicate ratio
+s5.PRO2.nN.out_1ps,0,332,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_1ps,1,332,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_1ps,2,313,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_1ps,3,334,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_1ps,4,330,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_1ps,5,322,per-replicate events in the smaller (N or S) cell
+s5.PRO2.pooled.D_out_1ps.ratio,,1.4344029542030838,pooled
+s5.PRO2.pooled.D_out_1ps.lo,,1.4097669393468288,lo
+s5.PRO2.pooled.D_out_1ps.hi,,1.4594694893184386,hi
+s5.BENZ.per_rep.D_out_100ps,0,0.99825136128204,per-replicate ratio
+s5.BENZ.per_rep.D_out_100ps,1,1.3613977077979342,per-replicate ratio
+s5.BENZ.per_rep.D_out_100ps,2,1.220482996562153,per-replicate ratio
+s5.BENZ.per_rep.D_out_100ps,3,1.1406947904586995,per-replicate ratio
+s5.BENZ.per_rep.D_out_100ps,4,0.998048861836071,per-replicate ratio
+s5.BENZ.per_rep.D_out_100ps,5,0.9977362259335294,per-replicate ratio
+s5.BENZ.nN.out_100ps,0,10,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_100ps,1,11,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_100ps,2,9,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_100ps,3,14,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_100ps,4,10,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nN.out_100ps,5,12,per-replicate events in the smaller (N or S) cell
+s5.BENZ.pooled.D_out_100ps.ratio,,1.1191717091616442,pooled
+s5.BENZ.pooled.D_out_100ps.lo,,0.974279278944202,lo
+s5.BENZ.pooled.D_out_100ps.hi,,1.285612187036496,hi
+s5.PHEN.per_rep.D_out_100ps,0,1.112110372179036,per-replicate ratio
+s5.PHEN.per_rep.D_out_100ps,1,1.1551377283947113,per-replicate ratio
+s5.PHEN.per_rep.D_out_100ps,2,1.133851995031671,per-replicate ratio
+s5.PHEN.per_rep.D_out_100ps,3,1.3858756955472227,per-replicate ratio
+s5.PHEN.per_rep.D_out_100ps,4,1.1501761555508176,per-replicate ratio
+s5.PHEN.per_rep.D_out_100ps,5,1.2816747764186436,per-replicate ratio
+s5.PHEN.nN.out_100ps,0,41,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_100ps,1,64,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_100ps,2,47,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_100ps,3,46,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_100ps,4,37,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nN.out_100ps,5,50,per-replicate events in the smaller (N or S) cell
+s5.PHEN.pooled.D_out_100ps.ratio,,1.20481840284497,pooled
+s5.PHEN.pooled.D_out_100ps.lo,,1.099002228646671,lo
+s5.PHEN.pooled.D_out_100ps.hi,,1.3208229665024542,hi
+s5.PRO2.per_rep.D_out_100ps,0,1.1787724590163935,per-replicate ratio
+s5.PRO2.per_rep.D_out_100ps,1,1.1729721681889704,per-replicate ratio
+s5.PRO2.per_rep.D_out_100ps,2,1.1702224187889734,per-replicate ratio
+s5.PRO2.per_rep.D_out_100ps,3,1.1467765940716854,per-replicate ratio
+s5.PRO2.per_rep.D_out_100ps,4,1.162454891835084,per-replicate ratio
+s5.PRO2.per_rep.D_out_100ps,5,1.138165556844901,per-replicate ratio
+s5.PRO2.nN.out_100ps,0,305,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_100ps,1,298,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_100ps,2,282,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_100ps,3,302,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_100ps,4,296,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nN.out_100ps,5,291,per-replicate events in the smaller (N or S) cell
+s5.PRO2.pooled.D_out_100ps.ratio,,1.1615673123051653,pooled
+s5.PRO2.pooled.D_out_100ps.lo,,1.1447739835125192,lo
+s5.PRO2.pooled.D_out_100ps.hi,,1.1786069918150706,hi
+s5.BENZ.per_rep.D_leaf_TS_1ps,0,4.462145129313232,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_1ps,1,4.512363213546434,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_1ps,2,4.525737789772696,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_1ps,3,4.488105245154825,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_1ps,4,4.478677123483666,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_1ps,5,4.449898798042467,per-replicate ratio
+s5.BENZ.nS.leaf_1ps,0,10362,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_1ps,1,10258,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_1ps,2,10406,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_1ps,3,10032,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_1ps,4,10131,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_1ps,5,10620,per-replicate events in the smaller (N or S) cell
+s2.BENZ.D_leaf_TS_1ps.ratio,,4.486007057056148,pooled
+s2.BENZ.D_leaf_TS_1ps.lo,,4.45518817407074,lo
+s2.BENZ.D_leaf_TS_1ps.hi,,4.517039130486351,hi
+s5.PHEN.per_rep.D_leaf_TS_1ps,0,4.62606744130289,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_1ps,1,4.690802195063151,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_1ps,2,4.205831045559674,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_1ps,3,5.384505024004636,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_1ps,4,6.09075674038995,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_1ps,5,5.195954259556658,per-replicate ratio
+s5.PHEN.nS.leaf_1ps,0,107,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_1ps,1,110,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_1ps,2,68,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_1ps,3,78,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_1ps,4,77,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_1ps,5,102,per-replicate events in the smaller (N or S) cell
+s2.PHEN.D_leaf_TS_1ps.ratio,,5.010964706269501,pooled
+s2.PHEN.D_leaf_TS_1ps.lo,,4.437430294278953,lo
+s2.PHEN.D_leaf_TS_1ps.hi,,5.658627994641823,hi
+s5.PRO2.per_rep.D_leaf_TS_1ps,0,4.818007214941601,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_1ps,1,4.548299468336915,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_1ps,2,5.350758741921257,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_1ps,3,5.59686795695614,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_1ps,4,4.950478995859738,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_1ps,5,5.249894217189423,per-replicate ratio
+s5.PRO2.nS.leaf_1ps,0,110,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_1ps,1,62,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_1ps,2,57,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_1ps,3,67,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_1ps,4,81,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_1ps,5,56,per-replicate events in the smaller (N or S) cell
+s2.PRO2.D_leaf_TS_1ps.ratio,,5.050680309721786,pooled
+s2.PRO2.D_leaf_TS_1ps.lo,,4.6807806264769845,lo
+s2.PRO2.D_leaf_TS_1ps.hi,,5.4498113940048345,hi
+s5.BENZ.per_rep.D_leaf_TS_100ps,0,2.0739973107972935,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_100ps,1,2.0865896629409244,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_100ps,2,2.061326256594159,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_100ps,3,2.0323089870923554,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_100ps,4,2.0646199384774624,per-replicate ratio
+s5.BENZ.per_rep.D_leaf_TS_100ps,5,2.034196966337758,per-replicate ratio
+s5.BENZ.nS.leaf_100ps,0,4768,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_100ps,1,4684,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_100ps,2,4854,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_100ps,3,4759,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_100ps,4,4727,per-replicate events in the smaller (N or S) cell
+s5.BENZ.nS.leaf_100ps,5,4925,per-replicate events in the smaller (N or S) cell
+s2.BENZ.D_leaf_TS_100ps.ratio,,2.0586410891683173,pooled
+s2.BENZ.D_leaf_TS_100ps.lo,,2.0360732326924587,lo
+s2.BENZ.D_leaf_TS_100ps.hi,,2.08145908799551,hi
+s5.PHEN.per_rep.D_leaf_TS_100ps,0,1.9524384962368264,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_100ps,1,1.8381736885904905,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_100ps,2,2.2347693009876153,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_100ps,3,2.1661347171460723,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_100ps,4,2.3480025957720314,per-replicate ratio
+s5.PHEN.per_rep.D_leaf_TS_100ps,5,2.726116761653578,per-replicate ratio
+s5.PHEN.nS.leaf_100ps,0,64,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_100ps,1,62,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_100ps,2,34,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_100ps,3,36,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_100ps,4,43,per-replicate events in the smaller (N or S) cell
+s5.PHEN.nS.leaf_100ps,5,44,per-replicate events in the smaller (N or S) cell
+s2.PHEN.D_leaf_TS_100ps.ratio,,2.1689231793486248,pooled
+s2.PHEN.D_leaf_TS_100ps.lo,,1.832264375132947,lo
+s2.PHEN.D_leaf_TS_100ps.hi,,2.5674394054484706,hi
+s5.PRO2.per_rep.D_leaf_TS_100ps,0,2.152732824913121,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_100ps,1,1.799622110060445,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_100ps,2,1.7874640778378847,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_100ps,3,2.1992135099247556,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_100ps,4,1.5279286881178018,per-replicate ratio
+s5.PRO2.per_rep.D_leaf_TS_100ps,5,1.9281471973545374,per-replicate ratio
+s5.PRO2.nS.leaf_100ps,0,52,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_100ps,1,30,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_100ps,2,33,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_100ps,3,35,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_100ps,4,53,per-replicate events in the smaller (N or S) cell
+s5.PRO2.nS.leaf_100ps,5,28,per-replicate events in the smaller (N or S) cell
+s2.PRO2.D_leaf_TS_100ps.ratio,,1.891212408008736,pooled
+s2.PRO2.D_leaf_TS_100ps.lo,,1.5819524441476993,lo
+s2.PRO2.D_leaf_TS_100ps.hi,,2.2609303999231116,hi
+s5.BENZ.per_rep.event_ratio_in_1ps,0,1.2,per-replicate value
+s5.BENZ.per_rep.event_ratio_in_1ps,1,1.75,per-replicate value
+s5.BENZ.per_rep.event_ratio_in_1ps,2,1.3846153846153846,per-replicate value
+s5.BENZ.per_rep.event_ratio_in_1ps,3,1.7142857142857142,per-replicate value
+s5.BENZ.per_rep.event_ratio_in_1ps,4,1.1538461538461537,per-replicate value
+s5.BENZ.per_rep.event_ratio_in_1ps,5,1.5714285714285714,per-replicate value
+s5.BENZ.per_rep.E_A,0,2.6003981743589404,per-replicate value
+s5.BENZ.per_rep.E_A,1,2.607424118466843,per-replicate value
+s5.BENZ.per_rep.E_A,2,2.5998281193192367,per-replicate value
+s5.BENZ.per_rep.E_A,3,2.6147731887833596,per-replicate value
+s5.BENZ.per_rep.E_A,4,2.5990649980086378,per-replicate value
+s5.BENZ.per_rep.E_A,5,2.608127525825857,per-replicate value
+s5.BENZ.per_rep.E_T,0,1.001554156552424,per-replicate value
+s5.BENZ.per_rep.E_T,1,1.0014009357425462,per-replicate value
+s5.BENZ.per_rep.E_T,2,1.0006685699404252,per-replicate value
+s5.BENZ.per_rep.E_T,3,1.0013641235008544,per-replicate value
+s5.BENZ.per_rep.E_T,4,1.0015705973151623,per-replicate value
+s5.BENZ.per_rep.E_T,5,1.0010555342163268,per-replicate value
+s5.BENZ.per_rep.E_S,0,0.999391430458925,per-replicate value
+s5.BENZ.per_rep.E_S,1,0.9993850315755395,per-replicate value
+s5.BENZ.per_rep.E_S,2,0.9993937798662933,per-replicate value
+s5.BENZ.per_rep.E_S,3,0.9994004777572653,per-replicate value
+s5.BENZ.per_rep.E_S,4,0.9993900846473952,per-replicate value
+s5.BENZ.per_rep.E_S,5,0.999369506794017,per-replicate value
+s5.BENZ.per_rep.D_leaf_T45_1ps,0,5.400271842540242,per-replicate value
+s5.BENZ.per_rep.D_leaf_T45_1ps,1,5.414337703895669,per-replicate value
+s5.BENZ.per_rep.D_leaf_T45_1ps,2,5.401880595603054,per-replicate value
+s5.BENZ.per_rep.D_leaf_T45_1ps,3,5.4011539844986585,per-replicate value
+s5.BENZ.per_rep.D_leaf_T45_1ps,4,5.4487539396590305,per-replicate value
+s5.BENZ.per_rep.D_leaf_T45_1ps,5,5.405650652855141,per-replicate value
+s5.PHEN.per_rep.event_ratio_in_1ps,0,1.75,per-replicate value
+s5.PHEN.per_rep.event_ratio_in_1ps,1,1.5151515151515151,per-replicate value
+s5.PHEN.per_rep.event_ratio_in_1ps,2,1.6734693877551021,per-replicate value
+s5.PHEN.per_rep.event_ratio_in_1ps,3,1.803921568627451,per-replicate value
+s5.PHEN.per_rep.event_ratio_in_1ps,4,1.8048780487804879,per-replicate value
+s5.PHEN.per_rep.event_ratio_in_1ps,5,1.5636363636363637,per-replicate value
+s5.PHEN.per_rep.E_A,0,2.767309950297147,per-replicate value
+s5.PHEN.per_rep.E_A,1,2.9095896483403783,per-replicate value
+s5.PHEN.per_rep.E_A,2,2.8819411274743696,per-replicate value
+s5.PHEN.per_rep.E_A,3,2.9260599963151868,per-replicate value
+s5.PHEN.per_rep.E_A,4,2.9141343624296105,per-replicate value
+s5.PHEN.per_rep.E_A,5,2.747830299139995,per-replicate value
+s5.PHEN.per_rep.E_T,0,1.0080063022547807,per-replicate value
+s5.PHEN.per_rep.E_T,1,1.0037009949698161,per-replicate value
+s5.PHEN.per_rep.E_T,2,0.9998565783076006,per-replicate value
+s5.PHEN.per_rep.E_T,3,1.00946698417559,per-replicate value
+s5.PHEN.per_rep.E_T,4,1.0041747513508474,per-replicate value
+s5.PHEN.per_rep.E_T,5,0.9998485765103194,per-replicate value
+s5.PHEN.per_rep.E_S,0,0.9998825796392983,per-replicate value
+s5.PHEN.per_rep.E_S,1,0.9998335212440308,per-replicate value
+s5.PHEN.per_rep.E_S,2,0.99986877566464,per-replicate value
+s5.PHEN.per_rep.E_S,3,0.9998722213590711,per-replicate value
+s5.PHEN.per_rep.E_S,4,0.9999143985953811,per-replicate value
+s5.PHEN.per_rep.E_S,5,0.9998724706801215,per-replicate value
+s5.PHEN.per_rep.D_leaf_T45_1ps,0,5.439437074812065,per-replicate value
+s5.PHEN.per_rep.D_leaf_T45_1ps,1,5.374873291561925,per-replicate value
+s5.PHEN.per_rep.D_leaf_T45_1ps,2,4.766606384415984,per-replicate value
+s5.PHEN.per_rep.D_leaf_T45_1ps,3,7.241211887398182,per-replicate value
+s5.PHEN.per_rep.D_leaf_T45_1ps,4,6.253174487039465,per-replicate value
+s5.PHEN.per_rep.D_leaf_T45_1ps,5,5.888743557576645,per-replicate value
+s5.PRO2.per_rep.event_ratio_in_1ps,0,1.5315315315315314,per-replicate value
+s5.PRO2.per_rep.event_ratio_in_1ps,1,1.5351681957186545,per-replicate value
+s5.PRO2.per_rep.event_ratio_in_1ps,2,1.4968354430379747,per-replicate value
+s5.PRO2.per_rep.event_ratio_in_1ps,3,1.466275659824047,per-replicate value
+s5.PRO2.per_rep.event_ratio_in_1ps,4,1.55,per-replicate value
+s5.PRO2.per_rep.event_ratio_in_1ps,5,1.498422712933754,per-replicate value
+s5.PRO2.per_rep.E_A,0,2.8591117848071237,per-replicate value
+s5.PRO2.per_rep.E_A,1,2.8098149013530187,per-replicate value
+s5.PRO2.per_rep.E_A,2,2.5963773078367947,per-replicate value
+s5.PRO2.per_rep.E_A,3,2.6904989114244344,per-replicate value
+s5.PRO2.per_rep.E_A,4,2.76800880562034,per-replicate value
+s5.PRO2.per_rep.E_A,5,2.91208156507674,per-replicate value
+s5.PRO2.per_rep.E_T,0,0.9970979937468037,per-replicate value
+s5.PRO2.per_rep.E_T,1,1.0040135233092295,per-replicate value
+s5.PRO2.per_rep.E_T,2,0.9967770490401441,per-replicate value
+s5.PRO2.per_rep.E_T,3,1.002448595234541,per-replicate value
+s5.PRO2.per_rep.E_T,4,1.0069966984455496,per-replicate value
+s5.PRO2.per_rep.E_T,5,0.9971199476326408,per-replicate value
+s5.PRO2.per_rep.E_S,0,0.9971341283005218,per-replicate value
+s5.PRO2.per_rep.E_S,1,0.9969121539320164,per-replicate value
+s5.PRO2.per_rep.E_S,2,0.9967991149386329,per-replicate value
+s5.PRO2.per_rep.E_S,3,0.9971284709365639,per-replicate value
+s5.PRO2.per_rep.E_S,4,0.9969798673243678,per-replicate value
+s5.PRO2.per_rep.E_S,5,0.9971400391137601,per-replicate value
+s5.PRO2.per_rep.D_leaf_T45_1ps,0,6.022497586321987,per-replicate value
+s5.PRO2.per_rep.D_leaf_T45_1ps,1,5.422967693923463,per-replicate value
+s5.PRO2.per_rep.D_leaf_T45_1ps,2,6.489212256236617,per-replicate value
+s5.PRO2.per_rep.D_leaf_T45_1ps,3,7.07527746283826,per-replicate value
+s5.PRO2.per_rep.D_leaf_T45_1ps,4,5.4929934059076,per-replicate value
+s5.PRO2.per_rep.D_leaf_T45_1ps,5,6.391170157866889,per-replicate value

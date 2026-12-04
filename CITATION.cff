@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the article and this archived release."
+title: "Interfacial hydrogen bonding and hydration in lipid bilayers and the boundaries of solute entry rate constants: data and simulation inputs"
+version: 1.0.0
+license: CC-BY-4.0
+type: dataset
+authors:
+  - family-names: Nael
+    given-names: Manal A.
+    orcid: "https://orcid.org/0009-0004-4630-9393"
+    affiliation: "University of Wyoming"
+  - family-names: Alakonda
+    given-names: Laxman M.
+    orcid: "https://orcid.org/0009-0000-6749-0479"
+    affiliation: "University of Wyoming"
+  - family-names: Elokely
+    given-names: Khaled M.
+    orcid: "https://orcid.org/0000-0002-2394-021X"
+    affiliation: "University of Wyoming"
+keywords:
+  - lipid bilayer
+  - permeation
+  - rate constants
+  - molecular dynamics
+  - milestoning

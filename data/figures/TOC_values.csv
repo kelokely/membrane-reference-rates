@@ -1,0 +1,9 @@
+key,index,value,note
+bas.close.row.phenol_min.hbonds,0,donates to POPC O14,H-bonds of the phenol close-up
+const.B,,1.074,benchmark B
+f1b.in.PHEN.full.ratio,,1.7713453343296341,"W/N entry ratio, 1 ps"
+f1b.in.PHEN.full.lo,,1.6666910003359194,lower 95%
+f1b.in.PHEN.full.hi,,1.8825710901534665,upper 95%
+f1b.in.PRO2.full.ratio,,1.6012511388760184,"W/N entry ratio, 1 ps"
+f1b.in.PRO2.full.lo,,1.5693624286970034,lower 95%
+f1b.in.PRO2.full.hi,,1.6337878127237733,upper 95%

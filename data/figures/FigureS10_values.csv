@@ -1,0 +1,3429 @@
+key,index,value,note
+s2.BENZ.geom.edges,0,-15.0,histogram edges (A)
+s2.BENZ.geom.edges,1,15.0,histogram edges (A)
+s2.BENZ.geom.edges,2,0.25,histogram edges (A)
+s2.BENZ.geom.hist,0,3.0,counts
+s2.BENZ.geom.hist,1,5.0,counts
+s2.BENZ.geom.hist,2,5.0,counts
+s2.BENZ.geom.hist,3,7.0,counts
+s2.BENZ.geom.hist,4,11.0,counts
+s2.BENZ.geom.hist,5,18.0,counts
+s2.BENZ.geom.hist,6,16.0,counts
+s2.BENZ.geom.hist,7,15.0,counts
+s2.BENZ.geom.hist,8,22.0,counts
+s2.BENZ.geom.hist,9,36.0,counts
+s2.BENZ.geom.hist,10,41.0,counts
+s2.BENZ.geom.hist,11,65.0,counts
+s2.BENZ.geom.hist,12,69.0,counts
+s2.BENZ.geom.hist,13,103.0,counts
+s2.BENZ.geom.hist,14,132.0,counts
+s2.BENZ.geom.hist,15,179.0,counts
+s2.BENZ.geom.hist,16,236.0,counts
+s2.BENZ.geom.hist,17,314.0,counts
+s2.BENZ.geom.hist,18,396.0,counts
+s2.BENZ.geom.hist,19,458.0,counts
+s2.BENZ.geom.hist,20,603.0,counts
+s2.BENZ.geom.hist,21,776.0,counts
+s2.BENZ.geom.hist,22,945.0,counts
+s2.BENZ.geom.hist,23,1201.0,counts
+s2.BENZ.geom.hist,24,1493.0,counts
+s2.BENZ.geom.hist,25,1863.0,counts
+s2.BENZ.geom.hist,26,2317.0,counts
+s2.BENZ.geom.hist,27,2917.0,counts
+s2.BENZ.geom.hist,28,3551.0,counts
+s2.BENZ.geom.hist,29,4287.0,counts
+s2.BENZ.geom.hist,30,5270.0,counts
+s2.BENZ.geom.hist,31,6462.0,counts
+s2.BENZ.geom.hist,32,7638.0,counts
+s2.BENZ.geom.hist,33,9169.0,counts
+s2.BENZ.geom.hist,34,10970.0,counts
+s2.BENZ.geom.hist,35,13321.0,counts
+s2.BENZ.geom.hist,36,15579.0,counts
+s2.BENZ.geom.hist,37,18340.0,counts
+s2.BENZ.geom.hist,38,21106.0,counts
+s2.BENZ.geom.hist,39,24972.0,counts
+s2.BENZ.geom.hist,40,29104.0,counts
+s2.BENZ.geom.hist,41,33387.0,counts
+s2.BENZ.geom.hist,42,38253.0,counts
+s2.BENZ.geom.hist,43,43685.0,counts
+s2.BENZ.geom.hist,44,49455.0,counts
+s2.BENZ.geom.hist,45,55756.0,counts
+s2.BENZ.geom.hist,46,62482.0,counts
+s2.BENZ.geom.hist,47,69975.0,counts
+s2.BENZ.geom.hist,48,77236.0,counts
+s2.BENZ.geom.hist,49,85196.0,counts
+s2.BENZ.geom.hist,50,93033.0,counts
+s2.BENZ.geom.hist,51,100901.0,counts
+s2.BENZ.geom.hist,52,109604.0,counts
+s2.BENZ.geom.hist,53,117971.0,counts
+s2.BENZ.geom.hist,54,125483.0,counts
+s2.BENZ.geom.hist,55,133304.0,counts
+s2.BENZ.geom.hist,56,140857.0,counts
+s2.BENZ.geom.hist,57,147639.0,counts
+s2.BENZ.geom.hist,58,153175.0,counts
+s2.BENZ.geom.hist,59,158357.0,counts
+s2.BENZ.geom.hist,60,163336.0,counts
+s2.BENZ.geom.hist,61,166714.0,counts
+s2.BENZ.geom.hist,62,168464.0,counts
+s2.BENZ.geom.hist,63,169948.0,counts
+s2.BENZ.geom.hist,64,169583.0,counts
+s2.BENZ.geom.hist,65,168544.0,counts
+s2.BENZ.geom.hist,66,167432.0,counts
+s2.BENZ.geom.hist,67,164868.0,counts
+s2.BENZ.geom.hist,68,160762.0,counts
+s2.BENZ.geom.hist,69,155396.0,counts
+s2.BENZ.geom.hist,70,150551.0,counts
+s2.BENZ.geom.hist,71,144099.0,counts
+s2.BENZ.geom.hist,72,138212.0,counts
+s2.BENZ.geom.hist,73,131024.0,counts
+s2.BENZ.geom.hist,74,124295.0,counts
+s2.BENZ.geom.hist,75,116922.0,counts
+s2.BENZ.geom.hist,76,109661.0,counts
+s2.BENZ.geom.hist,77,101996.0,counts
+s2.BENZ.geom.hist,78,95179.0,counts
+s2.BENZ.geom.hist,79,87997.0,counts
+s2.BENZ.geom.hist,80,81913.0,counts
+s2.BENZ.geom.hist,81,75560.0,counts
+s2.BENZ.geom.hist,82,69266.0,counts
+s2.BENZ.geom.hist,83,64016.0,counts
+s2.BENZ.geom.hist,84,58308.0,counts
+s2.BENZ.geom.hist,85,54099.0,counts
+s2.BENZ.geom.hist,86,49399.0,counts
+s2.BENZ.geom.hist,87,45629.0,counts
+s2.BENZ.geom.hist,88,42275.0,counts
+s2.BENZ.geom.hist,89,38761.0,counts
+s2.BENZ.geom.hist,90,35835.0,counts
+s2.BENZ.geom.hist,91,33048.0,counts
+s2.BENZ.geom.hist,92,30762.0,counts
+s2.BENZ.geom.hist,93,28856.0,counts
+s2.BENZ.geom.hist,94,26628.0,counts
+s2.BENZ.geom.hist,95,25301.0,counts
+s2.BENZ.geom.hist,96,23549.0,counts
+s2.BENZ.geom.hist,97,22257.0,counts
+s2.BENZ.geom.hist,98,21079.0,counts
+s2.BENZ.geom.hist,99,19622.0,counts
+s2.BENZ.geom.hist,100,18706.0,counts
+s2.BENZ.geom.hist,101,18062.0,counts
+s2.BENZ.geom.hist,102,17108.0,counts
+s2.BENZ.geom.hist,103,16493.0,counts
+s2.BENZ.geom.hist,104,15399.0,counts
+s2.BENZ.geom.hist,105,14851.0,counts
+s2.BENZ.geom.hist,106,14002.0,counts
+s2.BENZ.geom.hist,107,13115.0,counts
+s2.BENZ.geom.hist,108,12539.0,counts
+s2.BENZ.geom.hist,109,12254.0,counts
+s2.BENZ.geom.hist,110,11186.0,counts
+s2.BENZ.geom.hist,111,10487.0,counts
+s2.BENZ.geom.hist,112,9960.0,counts
+s2.BENZ.geom.hist,113,9401.0,counts
+s2.BENZ.geom.hist,114,8772.0,counts
+s2.BENZ.geom.hist,115,8107.0,counts
+s2.BENZ.geom.hist,116,7494.0,counts
+s2.BENZ.geom.hist,117,6796.0,counts
+s2.BENZ.geom.hist,118,6273.0,counts
+s2.BENZ.geom.hist,119,5761.0,counts
+s2.BENZ.geom.p.rep1.1,,-6.197496933937073,own-side depth percentiles
+s2.BENZ.geom.p.rep1.5,,-3.9350030183792115,own-side depth percentiles
+s2.BENZ.geom.p.rep1.10,,-2.747499418258667,own-side depth percentiles
+s2.BENZ.geom.p.rep1.25,,-0.777503490447998,own-side depth percentiles
+s2.BENZ.geom.p.rep1.50,,1.4800019264221191,own-side depth percentiles
+s2.BENZ.geom.p.rep1.75,,4.020002007484436,own-side depth percentiles
+s2.BENZ.geom.p.rep1.90,,7.102501392364502,own-side depth percentiles
+s2.BENZ.geom.p.rep1.95,,9.69249746799469,own-side depth percentiles
+s2.BENZ.geom.p.rep1.99,,14.185001893043518,own-side depth percentiles
+s2.BENZ.geom.p.rep2.1,,-6.175002098083496,own-side depth percentiles
+s2.BENZ.geom.p.rep2.5,,-3.952497959136963,own-side depth percentiles
+s2.BENZ.geom.p.rep2.10,,-2.7724995613098145,own-side depth percentiles
+s2.BENZ.geom.p.rep2.25,,-0.7875027656555176,own-side depth percentiles
+s2.BENZ.geom.p.rep2.50,,1.4900007247924805,own-side depth percentiles
+s2.BENZ.geom.p.rep2.75,,4.04749870300293,own-side depth percentiles
+s2.BENZ.geom.p.rep2.90,,7.137500762939453,own-side depth percentiles
+s2.BENZ.geom.p.rep2.95,,9.664998531341553,own-side depth percentiles
+s2.BENZ.geom.p.rep2.99,,14.179997963905334,own-side depth percentiles
+s2.BENZ.geom.p.rep3.1,,-6.354999542236328,own-side depth percentiles
+s2.BENZ.geom.p.rep3.5,,-4.027501583099365,own-side depth percentiles
+s2.BENZ.geom.p.rep3.10,,-2.8274989128112793,own-side depth percentiles
+s2.BENZ.geom.p.rep3.25,,-0.8099989891052246,own-side depth percentiles
+s2.BENZ.geom.p.rep3.50,,1.504997730255127,own-side depth percentiles
+s2.BENZ.geom.p.rep3.75,,4.094998836517334,own-side depth percentiles
+s2.BENZ.geom.p.rep3.90,,7.187500429153443,own-side depth percentiles
+s2.BENZ.geom.p.rep3.95,,9.780000686645508,own-side depth percentiles
+s2.BENZ.geom.p.rep3.99,,14.33500051498413,own-side depth percentiles
+s2.BENZ.geom.p.rep4.1,,-6.327500863075256,own-side depth percentiles
+s2.BENZ.geom.p.rep4.5,,-4.055000519752502,own-side depth percentiles
+s2.BENZ.geom.p.rep4.10,,-2.8474974632263184,own-side depth percentiles
+s2.BENZ.geom.p.rep4.25,,-0.8199996948242188,own-side depth percentiles
+s2.BENZ.geom.p.rep4.50,,1.4975035190582275,own-side depth percentiles
+s2.BENZ.geom.p.rep4.75,,4.110002517700195,own-side depth percentiles
+s2.BENZ.geom.p.rep4.90,,7.270001411437988,own-side depth percentiles
+s2.BENZ.geom.p.rep4.95,,9.837501049041748,own-side depth percentiles
+s2.BENZ.geom.p.rep4.99,,14.315228056907573,own-side depth percentiles
+s2.BENZ.geom.p.rep5.1,,-6.330001354217529,own-side depth percentiles
+s2.BENZ.geom.p.rep5.5,,-4.002500534057617,own-side depth percentiles
+s2.BENZ.geom.p.rep5.10,,-2.8000015735626222,own-side depth percentiles
+s2.BENZ.geom.p.rep5.25,,-0.80250084400177,own-side depth percentiles
+s2.BENZ.geom.p.rep5.50,,1.4774999618530273,own-side depth percentiles
+s2.BENZ.geom.p.rep5.75,,4.03249979019165,own-side depth percentiles
+s2.BENZ.geom.p.rep5.90,,7.125003290176392,own-side depth percentiles
+s2.BENZ.geom.p.rep5.95,,9.712500309944152,own-side depth percentiles
+s2.BENZ.geom.p.rep5.99,,14.14750051498413,own-side depth percentiles
+s2.BENZ.geom.p.rep6.1,,-6.369998455047607,own-side depth percentiles
+s2.BENZ.geom.p.rep6.5,,-4.070000171661377,own-side depth percentiles
+s2.BENZ.geom.p.rep6.10,,-2.852501392364502,own-side depth percentiles
+s2.BENZ.geom.p.rep6.25,,-0.8274989128112793,own-side depth percentiles
+s2.BENZ.geom.p.rep6.50,,1.482499122619629,own-side depth percentiles
+s2.BENZ.geom.p.rep6.75,,4.077499866485596,own-side depth percentiles
+s2.BENZ.geom.p.rep6.90,,7.187500953674316,own-side depth percentiles
+s2.BENZ.geom.p.rep6.95,,9.722500324249268,own-side depth percentiles
+s2.BENZ.geom.p.rep6.99,,14.237500190734863,own-side depth percentiles
+s2.PHEN.geom.edges,0,-15.0,histogram edges (A)
+s2.PHEN.geom.edges,1,15.0,histogram edges (A)
+s2.PHEN.geom.edges,2,0.25,histogram edges (A)
+s2.PHEN.geom.hist,0,2.0,counts
+s2.PHEN.geom.hist,1,11.0,counts
+s2.PHEN.geom.hist,2,11.0,counts
+s2.PHEN.geom.hist,3,13.0,counts
+s2.PHEN.geom.hist,4,22.0,counts
+s2.PHEN.geom.hist,5,20.0,counts
+s2.PHEN.geom.hist,6,26.0,counts
+s2.PHEN.geom.hist,7,53.0,counts
+s2.PHEN.geom.hist,8,64.0,counts
+s2.PHEN.geom.hist,9,68.0,counts
+s2.PHEN.geom.hist,10,91.0,counts
+s2.PHEN.geom.hist,11,123.0,counts
+s2.PHEN.geom.hist,12,175.0,counts
+s2.PHEN.geom.hist,13,199.0,counts
+s2.PHEN.geom.hist,14,254.0,counts
+s2.PHEN.geom.hist,15,301.0,counts
+s2.PHEN.geom.hist,16,387.0,counts
+s2.PHEN.geom.hist,17,547.0,counts
+s2.PHEN.geom.hist,18,636.0,counts
+s2.PHEN.geom.hist,19,840.0,counts
+s2.PHEN.geom.hist,20,1028.0,counts
+s2.PHEN.geom.hist,21,1212.0,counts
+s2.PHEN.geom.hist,22,1504.0,counts
+s2.PHEN.geom.hist,23,1848.0,counts
+s2.PHEN.geom.hist,24,2377.0,counts
+s2.PHEN.geom.hist,25,2792.0,counts
+s2.PHEN.geom.hist,26,3515.0,counts
+s2.PHEN.geom.hist,27,4114.0,counts
+s2.PHEN.geom.hist,28,4903.0,counts
+s2.PHEN.geom.hist,29,5868.0,counts
+s2.PHEN.geom.hist,30,7206.0,counts
+s2.PHEN.geom.hist,31,8558.0,counts
+s2.PHEN.geom.hist,32,9980.0,counts
+s2.PHEN.geom.hist,33,12015.0,counts
+s2.PHEN.geom.hist,34,13972.0,counts
+s2.PHEN.geom.hist,35,16458.0,counts
+s2.PHEN.geom.hist,36,19326.0,counts
+s2.PHEN.geom.hist,37,22153.0,counts
+s2.PHEN.geom.hist,38,25954.0,counts
+s2.PHEN.geom.hist,39,29910.0,counts
+s2.PHEN.geom.hist,40,33978.0,counts
+s2.PHEN.geom.hist,41,38363.0,counts
+s2.PHEN.geom.hist,42,43876.0,counts
+s2.PHEN.geom.hist,43,49326.0,counts
+s2.PHEN.geom.hist,44,55480.0,counts
+s2.PHEN.geom.hist,45,62296.0,counts
+s2.PHEN.geom.hist,46,68587.0,counts
+s2.PHEN.geom.hist,47,75568.0,counts
+s2.PHEN.geom.hist,48,83449.0,counts
+s2.PHEN.geom.hist,49,90582.0,counts
+s2.PHEN.geom.hist,50,98770.0,counts
+s2.PHEN.geom.hist,51,107038.0,counts
+s2.PHEN.geom.hist,52,113421.0,counts
+s2.PHEN.geom.hist,53,121958.0,counts
+s2.PHEN.geom.hist,54,128729.0,counts
+s2.PHEN.geom.hist,55,135960.0,counts
+s2.PHEN.geom.hist,56,142335.0,counts
+s2.PHEN.geom.hist,57,147993.0,counts
+s2.PHEN.geom.hist,58,153934.0,counts
+s2.PHEN.geom.hist,59,156760.0,counts
+s2.PHEN.geom.hist,60,160129.0,counts
+s2.PHEN.geom.hist,61,163195.0,counts
+s2.PHEN.geom.hist,62,165569.0,counts
+s2.PHEN.geom.hist,63,165936.0,counts
+s2.PHEN.geom.hist,64,165238.0,counts
+s2.PHEN.geom.hist,65,164423.0,counts
+s2.PHEN.geom.hist,66,162910.0,counts
+s2.PHEN.geom.hist,67,159558.0,counts
+s2.PHEN.geom.hist,68,155635.0,counts
+s2.PHEN.geom.hist,69,150192.0,counts
+s2.PHEN.geom.hist,70,145306.0,counts
+s2.PHEN.geom.hist,71,138710.0,counts
+s2.PHEN.geom.hist,72,132857.0,counts
+s2.PHEN.geom.hist,73,126550.0,counts
+s2.PHEN.geom.hist,74,119351.0,counts
+s2.PHEN.geom.hist,75,112730.0,counts
+s2.PHEN.geom.hist,76,105566.0,counts
+s2.PHEN.geom.hist,77,98592.0,counts
+s2.PHEN.geom.hist,78,92974.0,counts
+s2.PHEN.geom.hist,79,85594.0,counts
+s2.PHEN.geom.hist,80,79684.0,counts
+s2.PHEN.geom.hist,81,73697.0,counts
+s2.PHEN.geom.hist,82,67773.0,counts
+s2.PHEN.geom.hist,83,62575.0,counts
+s2.PHEN.geom.hist,84,57208.0,counts
+s2.PHEN.geom.hist,85,52868.0,counts
+s2.PHEN.geom.hist,86,48679.0,counts
+s2.PHEN.geom.hist,87,45107.0,counts
+s2.PHEN.geom.hist,88,41672.0,counts
+s2.PHEN.geom.hist,89,38284.0,counts
+s2.PHEN.geom.hist,90,35193.0,counts
+s2.PHEN.geom.hist,91,32949.0,counts
+s2.PHEN.geom.hist,92,30304.0,counts
+s2.PHEN.geom.hist,93,28413.0,counts
+s2.PHEN.geom.hist,94,26445.0,counts
+s2.PHEN.geom.hist,95,24578.0,counts
+s2.PHEN.geom.hist,96,23133.0,counts
+s2.PHEN.geom.hist,97,21700.0,counts
+s2.PHEN.geom.hist,98,20313.0,counts
+s2.PHEN.geom.hist,99,19446.0,counts
+s2.PHEN.geom.hist,100,18216.0,counts
+s2.PHEN.geom.hist,101,16973.0,counts
+s2.PHEN.geom.hist,102,16450.0,counts
+s2.PHEN.geom.hist,103,15608.0,counts
+s2.PHEN.geom.hist,104,14544.0,counts
+s2.PHEN.geom.hist,105,13622.0,counts
+s2.PHEN.geom.hist,106,13008.0,counts
+s2.PHEN.geom.hist,107,12138.0,counts
+s2.PHEN.geom.hist,108,11625.0,counts
+s2.PHEN.geom.hist,109,10972.0,counts
+s2.PHEN.geom.hist,110,10106.0,counts
+s2.PHEN.geom.hist,111,9522.0,counts
+s2.PHEN.geom.hist,112,8846.0,counts
+s2.PHEN.geom.hist,113,8354.0,counts
+s2.PHEN.geom.hist,114,7538.0,counts
+s2.PHEN.geom.hist,115,6946.0,counts
+s2.PHEN.geom.hist,116,6445.0,counts
+s2.PHEN.geom.hist,117,5663.0,counts
+s2.PHEN.geom.hist,118,5184.0,counts
+s2.PHEN.geom.hist,119,4807.0,counts
+s2.PHEN.geom.p.rep1.1,,-6.632500171661377,own-side depth percentiles
+s2.PHEN.geom.p.rep1.5,,-4.290001606941223,own-side depth percentiles
+s2.PHEN.geom.p.rep1.10,,-3.0650014877319336,own-side depth percentiles
+s2.PHEN.geom.p.rep1.25,,-1.010002613067627,own-side depth percentiles
+s2.PHEN.geom.p.rep1.50,,1.3325004577636719,own-side depth percentiles
+s2.PHEN.geom.p.rep1.75,,3.9200005531311035,own-side depth percentiles
+s2.PHEN.geom.p.rep1.90,,6.965002012252808,own-side depth percentiles
+s2.PHEN.geom.p.rep1.95,,9.440000748634338,own-side depth percentiles
+s2.PHEN.geom.p.rep1.99,,13.91499948501587,own-side depth percentiles
+s2.PHEN.geom.p.rep2.1,,-6.6524988508224485,own-side depth percentiles
+s2.PHEN.geom.p.rep2.5,,-4.315002918243408,own-side depth percentiles
+s2.PHEN.geom.p.rep2.10,,-3.087501955032349,own-side depth percentiles
+s2.PHEN.geom.p.rep2.25,,-1.0424976348876953,own-side depth percentiles
+s2.PHEN.geom.p.rep2.50,,1.3049969673156738,own-side depth percentiles
+s2.PHEN.geom.p.rep2.75,,3.8975019454956055,own-side depth percentiles
+s2.PHEN.geom.p.rep2.90,,6.907503128051758,own-side depth percentiles
+s2.PHEN.geom.p.rep2.95,,9.304999351501465,own-side depth percentiles
+s2.PHEN.geom.p.rep2.99,,13.737499237060547,own-side depth percentiles
+s2.PHEN.geom.p.rep3.1,,-6.612727065086365,own-side depth percentiles
+s2.PHEN.geom.p.rep3.5,,-4.272500038146973,own-side depth percentiles
+s2.PHEN.geom.p.rep3.10,,-3.049999237060547,own-side depth percentiles
+s2.PHEN.geom.p.rep3.25,,-1.017496109008789,own-side depth percentiles
+s2.PHEN.geom.p.rep3.50,,1.3125014305114746,own-side depth percentiles
+s2.PHEN.geom.p.rep3.75,,3.9099998474121094,own-side depth percentiles
+s2.PHEN.geom.p.rep3.90,,6.95999813079834,own-side depth percentiles
+s2.PHEN.geom.p.rep3.95,,9.39750051498413,own-side depth percentiles
+s2.PHEN.geom.p.rep3.99,,13.79750069618225,own-side depth percentiles
+s2.PHEN.geom.p.rep4.1,,-6.77522831439972,own-side depth percentiles
+s2.PHEN.geom.p.rep4.5,,-4.36500358581543,own-side depth percentiles
+s2.PHEN.geom.p.rep4.10,,-3.0950021743774414,own-side depth percentiles
+s2.PHEN.geom.p.rep4.25,,-1.0025029182434082,own-side depth percentiles
+s2.PHEN.geom.p.rep4.50,,1.3624987602233887,own-side depth percentiles
+s2.PHEN.geom.p.rep4.75,,3.9650025367736816,own-side depth percentiles
+s2.PHEN.geom.p.rep4.90,,6.975001335144043,own-side depth percentiles
+s2.PHEN.geom.p.rep4.95,,9.352499008178711,own-side depth percentiles
+s2.PHEN.geom.p.rep4.99,,13.890001773834229,own-side depth percentiles
+s2.PHEN.geom.p.rep5.1,,-6.812500519752502,own-side depth percentiles
+s2.PHEN.geom.p.rep5.5,,-4.359997963905334,own-side depth percentiles
+s2.PHEN.geom.p.rep5.10,,-3.105001449584961,own-side depth percentiles
+s2.PHEN.geom.p.rep5.25,,-1.0300047397613525,own-side depth percentiles
+s2.PHEN.geom.p.rep5.50,,1.3349957466125488,own-side depth percentiles
+s2.PHEN.geom.p.rep5.75,,3.95999813079834,own-side depth percentiles
+s2.PHEN.geom.p.rep5.90,,7.010001182556152,own-side depth percentiles
+s2.PHEN.geom.p.rep5.95,,9.445002555847168,own-side depth percentiles
+s2.PHEN.geom.p.rep5.99,,13.875000953674316,own-side depth percentiles
+s2.PHEN.geom.p.rep6.1,,-6.892499923706055,own-side depth percentiles
+s2.PHEN.geom.p.rep6.5,,-4.452499604225158,own-side depth percentiles
+s2.PHEN.geom.p.rep6.10,,-3.180001735687256,own-side depth percentiles
+s2.PHEN.geom.p.rep6.25,,-1.074995994567871,own-side depth percentiles
+s2.PHEN.geom.p.rep6.50,,1.3300015926361084,own-side depth percentiles
+s2.PHEN.geom.p.rep6.75,,3.9825010299682617,own-side depth percentiles
+s2.PHEN.geom.p.rep6.90,,7.062500953674316,own-side depth percentiles
+s2.PHEN.geom.p.rep6.95,,9.478626465797308,own-side depth percentiles
+s2.PHEN.geom.p.rep6.99,,13.88499927520752,own-side depth percentiles
+s2.PRO2.geom.edges,0,-15.0,histogram edges (A)
+s2.PRO2.geom.edges,1,15.0,histogram edges (A)
+s2.PRO2.geom.edges,2,0.25,histogram edges (A)
+s2.PRO2.geom.hist,0,4.0,counts
+s2.PRO2.geom.hist,1,11.0,counts
+s2.PRO2.geom.hist,2,11.0,counts
+s2.PRO2.geom.hist,3,17.0,counts
+s2.PRO2.geom.hist,4,18.0,counts
+s2.PRO2.geom.hist,5,30.0,counts
+s2.PRO2.geom.hist,6,36.0,counts
+s2.PRO2.geom.hist,7,44.0,counts
+s2.PRO2.geom.hist,8,56.0,counts
+s2.PRO2.geom.hist,9,101.0,counts
+s2.PRO2.geom.hist,10,101.0,counts
+s2.PRO2.geom.hist,11,156.0,counts
+s2.PRO2.geom.hist,12,155.0,counts
+s2.PRO2.geom.hist,13,203.0,counts
+s2.PRO2.geom.hist,14,294.0,counts
+s2.PRO2.geom.hist,15,359.0,counts
+s2.PRO2.geom.hist,16,445.0,counts
+s2.PRO2.geom.hist,17,550.0,counts
+s2.PRO2.geom.hist,18,710.0,counts
+s2.PRO2.geom.hist,19,882.0,counts
+s2.PRO2.geom.hist,20,1122.0,counts
+s2.PRO2.geom.hist,21,1304.0,counts
+s2.PRO2.geom.hist,22,1648.0,counts
+s2.PRO2.geom.hist,23,2076.0,counts
+s2.PRO2.geom.hist,24,2542.0,counts
+s2.PRO2.geom.hist,25,3046.0,counts
+s2.PRO2.geom.hist,26,3783.0,counts
+s2.PRO2.geom.hist,27,4569.0,counts
+s2.PRO2.geom.hist,28,5298.0,counts
+s2.PRO2.geom.hist,29,6324.0,counts
+s2.PRO2.geom.hist,30,7838.0,counts
+s2.PRO2.geom.hist,31,9235.0,counts
+s2.PRO2.geom.hist,32,10643.0,counts
+s2.PRO2.geom.hist,33,12812.0,counts
+s2.PRO2.geom.hist,34,15004.0,counts
+s2.PRO2.geom.hist,35,17228.0,counts
+s2.PRO2.geom.hist,36,20229.0,counts
+s2.PRO2.geom.hist,37,23221.0,counts
+s2.PRO2.geom.hist,38,26917.0,counts
+s2.PRO2.geom.hist,39,30891.0,counts
+s2.PRO2.geom.hist,40,35148.0,counts
+s2.PRO2.geom.hist,41,40255.0,counts
+s2.PRO2.geom.hist,42,45191.0,counts
+s2.PRO2.geom.hist,43,50495.0,counts
+s2.PRO2.geom.hist,44,56534.0,counts
+s2.PRO2.geom.hist,45,62237.0,counts
+s2.PRO2.geom.hist,46,69484.0,counts
+s2.PRO2.geom.hist,47,76308.0,counts
+s2.PRO2.geom.hist,48,83261.0,counts
+s2.PRO2.geom.hist,49,90922.0,counts
+s2.PRO2.geom.hist,50,98540.0,counts
+s2.PRO2.geom.hist,51,106124.0,counts
+s2.PRO2.geom.hist,52,113470.0,counts
+s2.PRO2.geom.hist,53,120488.0,counts
+s2.PRO2.geom.hist,54,127532.0,counts
+s2.PRO2.geom.hist,55,133630.0,counts
+s2.PRO2.geom.hist,56,140624.0,counts
+s2.PRO2.geom.hist,57,145711.0,counts
+s2.PRO2.geom.hist,58,151267.0,counts
+s2.PRO2.geom.hist,59,155573.0,counts
+s2.PRO2.geom.hist,60,157506.0,counts
+s2.PRO2.geom.hist,61,160976.0,counts
+s2.PRO2.geom.hist,62,162336.0,counts
+s2.PRO2.geom.hist,63,163205.0,counts
+s2.PRO2.geom.hist,64,162586.0,counts
+s2.PRO2.geom.hist,65,160656.0,counts
+s2.PRO2.geom.hist,66,159269.0,counts
+s2.PRO2.geom.hist,67,155673.0,counts
+s2.PRO2.geom.hist,68,152519.0,counts
+s2.PRO2.geom.hist,69,148126.0,counts
+s2.PRO2.geom.hist,70,142356.0,counts
+s2.PRO2.geom.hist,71,136790.0,counts
+s2.PRO2.geom.hist,72,130571.0,counts
+s2.PRO2.geom.hist,73,124127.0,counts
+s2.PRO2.geom.hist,74,117854.0,counts
+s2.PRO2.geom.hist,75,111312.0,counts
+s2.PRO2.geom.hist,76,104316.0,counts
+s2.PRO2.geom.hist,77,97191.0,counts
+s2.PRO2.geom.hist,78,91294.0,counts
+s2.PRO2.geom.hist,79,85170.0,counts
+s2.PRO2.geom.hist,80,78631.0,counts
+s2.PRO2.geom.hist,81,73385.0,counts
+s2.PRO2.geom.hist,82,67531.0,counts
+s2.PRO2.geom.hist,83,62406.0,counts
+s2.PRO2.geom.hist,84,58062.0,counts
+s2.PRO2.geom.hist,85,53685.0,counts
+s2.PRO2.geom.hist,86,49478.0,counts
+s2.PRO2.geom.hist,87,45625.0,counts
+s2.PRO2.geom.hist,88,42789.0,counts
+s2.PRO2.geom.hist,89,39515.0,counts
+s2.PRO2.geom.hist,90,36238.0,counts
+s2.PRO2.geom.hist,91,33874.0,counts
+s2.PRO2.geom.hist,92,31990.0,counts
+s2.PRO2.geom.hist,93,29932.0,counts
+s2.PRO2.geom.hist,94,27885.0,counts
+s2.PRO2.geom.hist,95,26467.0,counts
+s2.PRO2.geom.hist,96,24903.0,counts
+s2.PRO2.geom.hist,97,23351.0,counts
+s2.PRO2.geom.hist,98,22444.0,counts
+s2.PRO2.geom.hist,99,20936.0,counts
+s2.PRO2.geom.hist,100,19755.0,counts
+s2.PRO2.geom.hist,101,19050.0,counts
+s2.PRO2.geom.hist,102,17921.0,counts
+s2.PRO2.geom.hist,103,17128.0,counts
+s2.PRO2.geom.hist,104,16279.0,counts
+s2.PRO2.geom.hist,105,15093.0,counts
+s2.PRO2.geom.hist,106,14377.0,counts
+s2.PRO2.geom.hist,107,13458.0,counts
+s2.PRO2.geom.hist,108,12790.0,counts
+s2.PRO2.geom.hist,109,12000.0,counts
+s2.PRO2.geom.hist,110,11116.0,counts
+s2.PRO2.geom.hist,111,10201.0,counts
+s2.PRO2.geom.hist,112,9613.0,counts
+s2.PRO2.geom.hist,113,8902.0,counts
+s2.PRO2.geom.hist,114,8281.0,counts
+s2.PRO2.geom.hist,115,7522.0,counts
+s2.PRO2.geom.hist,116,6959.0,counts
+s2.PRO2.geom.hist,117,6368.0,counts
+s2.PRO2.geom.hist,118,5751.0,counts
+s2.PRO2.geom.hist,119,5154.0,counts
+s2.PRO2.geom.p.rep1.1,,-6.760003089904785,own-side depth percentiles
+s2.PRO2.geom.p.rep1.5,,-4.377503871917725,own-side depth percentiles
+s2.PRO2.geom.p.rep1.10,,-3.1325016021728516,own-side depth percentiles
+s2.PRO2.geom.p.rep1.25,,-1.0574994087219238,own-side depth percentiles
+s2.PRO2.geom.p.rep1.50,,1.3224992752075195,own-side depth percentiles
+s2.PRO2.geom.p.rep1.75,,3.9899978637695312,own-side depth percentiles
+s2.PRO2.geom.p.rep1.90,,7.159997940063477,own-side depth percentiles
+s2.PRO2.geom.p.rep1.95,,9.60499906539917,own-side depth percentiles
+s2.PRO2.geom.p.rep1.99,,13.797502517700195,own-side depth percentiles
+s2.PRO2.geom.p.rep2.1,,-6.81499819278717,own-side depth percentiles
+s2.PRO2.geom.p.rep2.5,,-4.402499198913574,own-side depth percentiles
+s2.PRO2.geom.p.rep2.10,,-3.1299996376037598,own-side depth percentiles
+s2.PRO2.geom.p.rep2.25,,-1.0299992561340332,own-side depth percentiles
+s2.PRO2.geom.p.rep2.50,,1.3500003814697266,own-side depth percentiles
+s2.PRO2.geom.p.rep2.75,,4.012503623962402,own-side depth percentiles
+s2.PRO2.geom.p.rep2.90,,7.207501363754273,own-side depth percentiles
+s2.PRO2.geom.p.rep2.95,,9.732500076293945,own-side depth percentiles
+s2.PRO2.geom.p.rep2.99,,14.077499866485596,own-side depth percentiles
+s2.PRO2.geom.p.rep3.1,,-6.957500500679016,own-side depth percentiles
+s2.PRO2.geom.p.rep3.5,,-4.505000114440918,own-side depth percentiles
+s2.PRO2.geom.p.rep3.10,,-3.222500801086426,own-side depth percentiles
+s2.PRO2.geom.p.rep3.25,,-1.0900006294250488,own-side depth percentiles
+s2.PRO2.geom.p.rep3.50,,1.3475003242492676,own-side depth percentiles
+s2.PRO2.geom.p.rep3.75,,4.064998626708984,own-side depth percentiles
+s2.PRO2.geom.p.rep3.90,,7.255001068115234,own-side depth percentiles
+s2.PRO2.geom.p.rep3.95,,9.717501163482666,own-side depth percentiles
+s2.PRO2.geom.p.rep3.99,,13.9350004196167,own-side depth percentiles
+s2.PRO2.geom.p.rep4.1,,-6.742499828338623,own-side depth percentiles
+s2.PRO2.geom.p.rep4.5,,-4.382502770423889,own-side depth percentiles
+s2.PRO2.geom.p.rep4.10,,-3.1325020790100098,own-side depth percentiles
+s2.PRO2.geom.p.rep4.25,,-1.0475025177001953,own-side depth percentiles
+s2.PRO2.geom.p.rep4.50,,1.3374991416931152,own-side depth percentiles
+s2.PRO2.geom.p.rep4.75,,4.002497673034668,own-side depth percentiles
+s2.PRO2.geom.p.rep4.90,,7.167501926422119,own-side depth percentiles
+s2.PRO2.geom.p.rep4.95,,9.622500896453857,own-side depth percentiles
+s2.PRO2.geom.p.rep4.99,,13.86250352859497,own-side depth percentiles
+s2.PRO2.geom.p.rep5.1,,-6.8849992752075195,own-side depth percentiles
+s2.PRO2.geom.p.rep5.5,,-4.482502460479736,own-side depth percentiles
+s2.PRO2.geom.p.rep5.10,,-3.2099995613098145,own-side depth percentiles
+s2.PRO2.geom.p.rep5.25,,-1.075002670288086,own-side depth percentiles
+s2.PRO2.geom.p.rep5.50,,1.3375024795532227,own-side depth percentiles
+s2.PRO2.geom.p.rep5.75,,4.032502174377441,own-side depth percentiles
+s2.PRO2.geom.p.rep5.90,,7.2700042724609375,own-side depth percentiles
+s2.PRO2.geom.p.rep5.95,,9.777501106262207,own-side depth percentiles
+s2.PRO2.geom.p.rep5.99,,14.047501564025879,own-side depth percentiles
+s2.PRO2.geom.p.rep6.1,,-6.87749819278717,own-side depth percentiles
+s2.PRO2.geom.p.rep6.5,,-4.414995884895324,own-side depth percentiles
+s2.PRO2.geom.p.rep6.10,,-3.1349987506866457,own-side depth percentiles
+s2.PRO2.geom.p.rep6.25,,-1.0275020599365234,own-side depth percentiles
+s2.PRO2.geom.p.rep6.50,,1.3575010299682617,own-side depth percentiles
+s2.PRO2.geom.p.rep6.75,,4.034999847412109,own-side depth percentiles
+s2.PRO2.geom.p.rep6.90,,7.217498302459717,own-side depth percentiles
+s2.PRO2.geom.p.rep6.95,,9.72362625598896,own-side depth percentiles
+s2.PRO2.geom.p.rep6.99,,14.090000672340393,own-side depth percentiles
+f1a.gap.T,,1.5,T
+f1a.gap.S,,4.0,S
+s2.BENZ.gap.delta,0,0.0,gap (A)
+s2.BENZ.gap.delta,1,0.25,gap (A)
+s2.BENZ.gap.delta,2,0.5,gap (A)
+s2.BENZ.gap.delta,3,1.0,gap (A)
+s2.BENZ.gap.delta,4,1.5,gap (A)
+s2.BENZ.gap.delta,5,2.0,gap (A)
+s2.BENZ.gap.delta,6,3.0,gap (A)
+s2.BENZ.gap.delta,7,4.0,gap (A)
+s2.BENZ.gap.delta,8,5.0,gap (A)
+s2.BENZ.gap.delta,9,6.0,gap (A)
+s2.BENZ.gap.k_hill,0,0.024169020819659413,k Hill (per ps)
+s2.BENZ.gap.k_hill,1,0.015238429734359312,k Hill (per ps)
+s2.BENZ.gap.k_hill,2,0.009713230644215,k Hill (per ps)
+s2.BENZ.gap.k_hill,3,0.004532980527228588,k Hill (per ps)
+s2.BENZ.gap.k_hill,4,0.002558308147186052,k Hill (per ps)
+s2.BENZ.gap.k_hill,5,0.0016555866469802265,k Hill (per ps)
+s2.BENZ.gap.k_hill,6,0.0008902283201749261,k Hill (per ps)
+s2.BENZ.gap.k_hill,7,0.0005702862511466689,k Hill (per ps)
+s2.BENZ.gap.k_hill,8,0.0003982459973028619,k Hill (per ps)
+s2.BENZ.gap.k_hill,9,0.00029114904592395446,k Hill (per ps)
+s2.BENZ.gap.k_core,0,0.009278163780797617,k core-set (per ps)
+s2.BENZ.gap.k_core,1,0.008964009874718288,k core-set (per ps)
+s2.BENZ.gap.k_core,2,0.0075479203395320575,k core-set (per ps)
+s2.BENZ.gap.k_core,3,0.004375595667534087,k core-set (per ps)
+s2.BENZ.gap.k_core,4,0.0025550744418318823,k core-set (per ps)
+s2.BENZ.gap.k_core,5,0.001658170145129651,k core-set (per ps)
+s2.BENZ.gap.k_core,6,0.0008910583745150732,k core-set (per ps)
+s2.BENZ.gap.k_core,7,0.0005706352586006932,k core-set (per ps)
+s2.BENZ.gap.k_core,8,0.0003984211365612244,k core-set (per ps)
+s2.BENZ.gap.k_core,9,0.0002912458849178415,k core-set (per ps)
+s2.PHEN.gap.delta,0,0.0,gap (A)
+s2.PHEN.gap.delta,1,0.25,gap (A)
+s2.PHEN.gap.delta,2,0.5,gap (A)
+s2.PHEN.gap.delta,3,1.0,gap (A)
+s2.PHEN.gap.delta,4,1.5,gap (A)
+s2.PHEN.gap.delta,5,2.0,gap (A)
+s2.PHEN.gap.delta,6,3.0,gap (A)
+s2.PHEN.gap.delta,7,4.0,gap (A)
+s2.PHEN.gap.delta,8,5.0,gap (A)
+s2.PHEN.gap.delta,9,6.0,gap (A)
+s2.PHEN.gap.k_hill,0,0.0003246264487318643,k Hill (per ps)
+s2.PHEN.gap.k_hill,1,0.00018722071436051214,k Hill (per ps)
+s2.PHEN.gap.k_hill,2,0.00011051617964318413,k Hill (per ps)
+s2.PHEN.gap.k_hill,3,4.709572805433115e-05,k Hill (per ps)
+s2.PHEN.gap.k_hill,4,2.5289598021466997e-05,k Hill (per ps)
+s2.PHEN.gap.k_hill,5,1.5773559473163113e-05,k Hill (per ps)
+s2.PHEN.gap.k_hill,6,7.970646121618614e-06,k Hill (per ps)
+s2.PHEN.gap.k_hill,7,5.046852154002552e-06,k Hill (per ps)
+s2.PHEN.gap.k_hill,8,3.7432597231241144e-06,k Hill (per ps)
+s2.PHEN.gap.k_hill,9,2.7935097642710754e-06,k Hill (per ps)
+s2.PHEN.gap.k_core,0,0.00011381648381036427,k core-set (per ps)
+s2.PHEN.gap.k_core,1,0.00010935467192969786,k core-set (per ps)
+s2.PHEN.gap.k_core,2,8.672098835105796e-05,k core-set (per ps)
+s2.PHEN.gap.k_core,3,4.561364248356691e-05,k core-set (per ps)
+s2.PHEN.gap.k_core,4,2.5181544360461365e-05,k core-set (per ps)
+s2.PHEN.gap.k_core,5,1.5775715442897204e-05,k core-set (per ps)
+s2.PHEN.gap.k_core,6,7.971673366457685e-06,k core-set (per ps)
+s2.PHEN.gap.k_core,7,5.047487827126335e-06,k core-set (per ps)
+s2.PHEN.gap.k_core,8,3.7437263248889145e-06,k core-set (per ps)
+s2.PHEN.gap.k_core,9,2.7938553286951237e-06,k core-set (per ps)
+s2.PRO2.gap.delta,0,0.0,gap (A)
+s2.PRO2.gap.delta,1,0.25,gap (A)
+s2.PRO2.gap.delta,2,0.5,gap (A)
+s2.PRO2.gap.delta,3,1.0,gap (A)
+s2.PRO2.gap.delta,4,1.5,gap (A)
+s2.PRO2.gap.delta,5,2.0,gap (A)
+s2.PRO2.gap.delta,6,3.0,gap (A)
+s2.PRO2.gap.delta,7,4.0,gap (A)
+s2.PRO2.gap.delta,8,5.0,gap (A)
+s2.PRO2.gap.delta,9,6.0,gap (A)
+s2.PRO2.gap.k_hill,0,0.0003408159982886256,k Hill (per ps)
+s2.PRO2.gap.k_hill,1,0.00021263462242633772,k Hill (per ps)
+s2.PRO2.gap.k_hill,2,0.00013278625569356647,k Hill (per ps)
+s2.PRO2.gap.k_hill,3,6.035125354263809e-05,k Hill (per ps)
+s2.PRO2.gap.k_hill,4,3.159970950229562e-05,k Hill (per ps)
+s2.PRO2.gap.k_hill,5,1.983855118294911e-05,k Hill (per ps)
+s2.PRO2.gap.k_hill,6,9.984394723378877e-06,k Hill (per ps)
+s2.PRO2.gap.k_hill,7,6.256525371734778e-06,k Hill (per ps)
+s2.PRO2.gap.k_hill,8,4.435927976481664e-06,k Hill (per ps)
+s2.PRO2.gap.k_hill,9,3.4533874834123613e-06,k Hill (per ps)
+s2.PRO2.gap.k_core,0,0.00012269593450028643,k core-set (per ps)
+s2.PRO2.gap.k_core,1,0.00011935203108387775,k core-set (per ps)
+s2.PRO2.gap.k_core,2,0.00010105775718213698,k core-set (per ps)
+s2.PRO2.gap.k_core,3,5.740476631151507e-05,k core-set (per ps)
+s2.PRO2.gap.k_core,4,3.157909366609901e-05,k core-set (per ps)
+s2.PRO2.gap.k_core,5,1.989816112441045e-05,k core-set (per ps)
+s2.PRO2.gap.k_core,6,1.0014296676596956e-05,k core-set (per ps)
+s2.PRO2.gap.k_core,7,6.27523945147103e-06,k core-set (per ps)
+s2.PRO2.gap.k_core,8,4.4491883129822826e-06,k core-set (per ps)
+s2.PRO2.gap.k_core,9,3.4637073253685357e-06,k core-set (per ps)
+s2.BENZ.gap.E_ratio,0,2.6049357815476797,E
+s2.BENZ.gap.E_ratio,1,1.6999568214819945,E
+s2.BENZ.gap.E_ratio,2,1.2868750870808985,E
+s2.BENZ.gap.E_ratio,3,1.0359687849730403,E
+s2.BENZ.gap.E_ratio,4,1.0012656012291568,E
+s2.BENZ.gap.E_ratio,5,0.9984419583496829,E
+s2.BENZ.gap.E_ratio,6,0.999068462444339,E
+s2.BENZ.gap.E_ratio,7,0.9993883878558782,E
+s2.BENZ.gap.E_ratio,8,0.9995604167492866,E
+s2.BENZ.gap.E_ratio,9,0.9996675009024956,E
+s2.BENZ.gap.E_lo,0,2.5984770108750843,E lo
+s2.BENZ.gap.E_lo,1,1.696154331083271,E lo
+s2.BENZ.gap.E_lo,2,1.2858379241580549,E lo
+s2.BENZ.gap.E_lo,3,1.0351719624982683,E lo
+s2.BENZ.gap.E_lo,4,1.0008964040413715,E lo
+s2.BENZ.gap.E_lo,5,0.9983240384208966,E lo
+s2.BENZ.gap.E_lo,6,0.999054541026094,E lo
+s2.BENZ.gap.E_lo,7,0.9993773343224802,E lo
+s2.BENZ.gap.E_lo,8,0.9995522739531402,E lo
+s2.BENZ.gap.E_lo,9,0.9996622363195168,E lo
+s2.BENZ.gap.E_hi,0,2.6114106061312494,E hi
+s2.BENZ.gap.E_hi,1,1.7037678364194158,E hi
+s2.BENZ.gap.E_hi,2,1.2879130865842383,E hi
+s2.BENZ.gap.E_hi,3,1.0367662208010322,E hi
+s2.BENZ.gap.E_hi,4,1.0016349346014293,E hi
+s2.BENZ.gap.E_hi,5,0.9985598922069223,E hi
+s2.BENZ.gap.E_hi,6,0.9990823840565733,E hi
+s2.BENZ.gap.E_hi,7,0.999399441511533,E hi
+s2.BENZ.gap.E_hi,8,0.9995685596117679,E hi
+s2.BENZ.gap.E_hi,9,0.9996727655131996,E hi
+s2.PHEN.gap.E_ratio,0,2.8521918606512373,E
+s2.PHEN.gap.E_ratio,1,1.7120504415291278,E
+s2.PHEN.gap.E_ratio,2,1.274387916288501,E
+s2.PHEN.gap.E_ratio,3,1.0324921556373883,E
+s2.PHEN.gap.E_ratio,4,1.0042909862659293,E
+s2.PHEN.gap.E_ratio,5,0.9998633361674217,E
+s2.PHEN.gap.E_ratio,6,0.9998711381171997,E
+s2.PHEN.gap.E_ratio,7,0.9998740614845335,E
+s2.PHEN.gap.E_ratio,8,0.9998753643497661,E
+s2.PHEN.gap.E_ratio,9,0.9998763126993373,E
+s2.PHEN.gap.E_lo,0,2.7608598126980297,E lo
+s2.PHEN.gap.E_lo,1,1.6773319241171507,E lo
+s2.PHEN.gap.E_lo,2,1.2471059393908195,E lo
+s2.PHEN.gap.E_lo,3,1.0218176064096545,E lo
+s2.PHEN.gap.E_lo,4,1.0002135564256367,E lo
+s2.PHEN.gap.E_lo,5,0.999835523444969,E lo
+s2.PHEN.gap.E_lo,6,0.999843774025551,E lo
+s2.PHEN.gap.E_lo,7,0.9998467815124558,E lo
+s2.PHEN.gap.E_lo,8,0.9998481366963418,E lo
+s2.PHEN.gap.E_lo,9,0.9998492040278056,E lo
+s2.PHEN.gap.E_hi,0,2.9465452655545374,E hi
+s2.PHEN.gap.E_hi,1,1.747487585608823,E hi
+s2.PHEN.gap.E_hi,2,1.3022667199993154,E hi
+s2.PHEN.gap.E_hi,3,1.0432782179184308,E hi
+s2.PHEN.gap.E_hi,4,1.0083850379906143,E hi
+s2.PHEN.gap.E_hi,5,0.9998911496635493,E hi
+s2.PHEN.gap.E_hi,6,0.9998985029577591,E hi
+s2.PHEN.gap.E_hi,7,0.9999013422009222,E hi
+s2.PHEN.gap.E_hi,8,0.9999025927446481,E hi
+s2.PHEN.gap.E_hi,9,0.9999034221058599,E hi
+s2.PRO2.gap.E_ratio,0,2.777728534174292,E
+s2.PRO2.gap.E_ratio,1,1.78157523165151,E
+s2.PRO2.gap.E_ratio,2,1.3139640082675201,E
+s2.PRO2.gap.E_ratio,3,1.051328268024531,E
+s2.PRO2.gap.E_ratio,4,1.0006528317884797,E
+s2.PRO2.gap.E_ratio,5,0.9970042487298884,E
+s2.PRO2.gap.E_ratio,6,0.9970140735606566,E
+s2.PRO2.gap.E_ratio,7,0.9970177903359744,E
+s2.PRO2.gap.E_ratio,8,0.9970196054723225,E
+s2.PRO2.gap.E_ratio,9,0.9970205791116961,E
+s2.PRO2.gap.E_lo,0,2.6687524979200568,E lo
+s2.PRO2.gap.E_lo,1,1.750434561345555,E lo
+s2.PRO2.gap.E_lo,2,1.3016204532227484,E lo
+s2.PRO2.gap.E_lo,3,1.036511034659251,E lo
+s2.PRO2.gap.E_lo,4,0.9957336229888133,E lo
+s2.PRO2.gap.E_lo,5,0.9968580286487855,E lo
+s2.PRO2.gap.E_lo,6,0.996866582092423,E lo
+s2.PRO2.gap.E_lo,7,0.9968700104862092,E lo
+s2.PRO2.gap.E_lo,8,0.9968716259759526,E lo
+s2.PRO2.gap.E_lo,9,0.9968726945589617,E lo
+s2.PRO2.gap.E_hi,0,2.891154505927207,E hi
+s2.PRO2.gap.E_hi,1,1.8132699023003052,E hi
+s2.PRO2.gap.E_hi,2,1.3264246199786696,E hi
+s2.PRO2.gap.E_hi,3,1.0663573181455037,E hi
+s2.PRO2.gap.E_hi,4,1.0055963428861263,E hi
+s2.PRO2.gap.E_hi,5,0.9971504902586914,E hi
+s2.PRO2.gap.E_hi,6,0.9971615868510013,E hi
+s2.PRO2.gap.E_hi,7,0.9971655920931938,E hi
+s2.PRO2.gap.E_hi,8,0.9971676069353437,E hi
+s2.PRO2.gap.E_hi,9,0.9971684856028796,E hi
+s2.BENZ.D_leaf_TS_1ps.ratio,,4.486007057056148,D
+s2.BENZ.D_leaf_TS_1ps.lo,,4.45518817407074,lo
+s2.BENZ.D_leaf_TS_1ps.hi,,4.517039130486351,hi
+s2.BENZ.D_leaf_TS_100ps.ratio,,2.0586410891683173,100 ps value (not drawn)
+s2.BENZ.D_leaf_TS_100ps.lo,,2.0360732326924587,100 ps value (not drawn)
+s2.BENZ.D_leaf_TS_100ps.hi,,2.08145908799551,100 ps value (not drawn)
+s2.BENZ.D_leaf_T45_100ps.ratio,,2.3378698807631104,100 ps value (not drawn)
+s2.BENZ.D_leaf_T45_100ps.lo,,2.3020524072125874,100 ps value (not drawn)
+s2.BENZ.D_leaf_T45_100ps.hi,,2.37424463589746,100 ps value (not drawn)
+s2.PHEN.D_leaf_TS_1ps.ratio,,5.010964706269501,D
+s2.PHEN.D_leaf_TS_1ps.lo,,4.437430294278953,lo
+s2.PHEN.D_leaf_TS_1ps.hi,,5.658627994641823,hi
+s2.PHEN.D_leaf_T45_1ps.ratio,,5.778596149150381,D
+s2.PHEN.D_leaf_T45_1ps.lo,,5.111122253550246,lo
+s2.PHEN.D_leaf_T45_1ps.hi,,6.5332370854132895,hi
+s2.PHEN.D_leaf_TS_100ps.ratio,,2.1689231793486248,100 ps value (not drawn)
+s2.PHEN.D_leaf_TS_100ps.lo,,1.832264375132947,100 ps value (not drawn)
+s2.PHEN.D_leaf_TS_100ps.hi,,2.5674394054484706,100 ps value (not drawn)
+s2.PHEN.D_leaf_T45_100ps.ratio,,2.4453437217279634,100 ps value (not drawn)
+s2.PHEN.D_leaf_T45_100ps.lo,,2.116348825745295,100 ps value (not drawn)
+s2.PHEN.D_leaf_T45_100ps.hi,,2.8254821911451904,100 ps value (not drawn)
+s2.PRO2.D_leaf_TS_1ps.ratio,,5.050680309721786,D
+s2.PRO2.D_leaf_TS_1ps.lo,,4.6807806264769845,lo
+s2.PRO2.D_leaf_TS_1ps.hi,,5.4498113940048345,hi
+s2.PRO2.D_leaf_T45_1ps.ratio,,6.091761102314846,D
+s2.PRO2.D_leaf_T45_1ps.lo,,5.4963332536779195,lo
+s2.PRO2.D_leaf_T45_1ps.hi,,6.751692740399976,hi
+s2.PRO2.D_leaf_TS_100ps.ratio,,1.891212408008736,100 ps value (not drawn)
+s2.PRO2.D_leaf_TS_100ps.lo,,1.5819524441476993,100 ps value (not drawn)
+s2.PRO2.D_leaf_TS_100ps.hi,,2.2609303999231116,100 ps value (not drawn)
+s2.PRO2.D_leaf_T45_100ps.ratio,,2.070414461245665,100 ps value (not drawn)
+s2.PRO2.D_leaf_T45_100ps.lo,,1.7897619558789075,100 ps value (not drawn)
+s2.PRO2.D_leaf_T45_100ps.hi,,2.3950760754829696,100 ps value (not drawn)
+s2.BENZ.inc.zmid.edges,0,-1.0,edges (A)
+s2.BENZ.inc.zmid.edges,1,-0.99,edges (A)
+s2.BENZ.inc.zmid.edges,2,-0.98,edges (A)
+s2.BENZ.inc.zmid.edges,3,-0.97,edges (A)
+s2.BENZ.inc.zmid.edges,4,-0.96,edges (A)
+s2.BENZ.inc.zmid.edges,5,-0.95,edges (A)
+s2.BENZ.inc.zmid.edges,6,-0.94,edges (A)
+s2.BENZ.inc.zmid.edges,7,-0.9299999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,8,-0.92,edges (A)
+s2.BENZ.inc.zmid.edges,9,-0.91,edges (A)
+s2.BENZ.inc.zmid.edges,10,-0.9,edges (A)
+s2.BENZ.inc.zmid.edges,11,-0.89,edges (A)
+s2.BENZ.inc.zmid.edges,12,-0.88,edges (A)
+s2.BENZ.inc.zmid.edges,13,-0.87,edges (A)
+s2.BENZ.inc.zmid.edges,14,-0.86,edges (A)
+s2.BENZ.inc.zmid.edges,15,-0.85,edges (A)
+s2.BENZ.inc.zmid.edges,16,-0.84,edges (A)
+s2.BENZ.inc.zmid.edges,17,-0.83,edges (A)
+s2.BENZ.inc.zmid.edges,18,-0.8200000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,19,-0.81,edges (A)
+s2.BENZ.inc.zmid.edges,20,-0.8,edges (A)
+s2.BENZ.inc.zmid.edges,21,-0.79,edges (A)
+s2.BENZ.inc.zmid.edges,22,-0.78,edges (A)
+s2.BENZ.inc.zmid.edges,23,-0.77,edges (A)
+s2.BENZ.inc.zmid.edges,24,-0.76,edges (A)
+s2.BENZ.inc.zmid.edges,25,-0.75,edges (A)
+s2.BENZ.inc.zmid.edges,26,-0.74,edges (A)
+s2.BENZ.inc.zmid.edges,27,-0.73,edges (A)
+s2.BENZ.inc.zmid.edges,28,-0.72,edges (A)
+s2.BENZ.inc.zmid.edges,29,-0.71,edges (A)
+s2.BENZ.inc.zmid.edges,30,-0.7,edges (A)
+s2.BENZ.inc.zmid.edges,31,-0.69,edges (A)
+s2.BENZ.inc.zmid.edges,32,-0.6799999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,33,-0.6699999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,34,-0.6599999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,35,-0.6499999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,36,-0.64,edges (A)
+s2.BENZ.inc.zmid.edges,37,-0.63,edges (A)
+s2.BENZ.inc.zmid.edges,38,-0.62,edges (A)
+s2.BENZ.inc.zmid.edges,39,-0.61,edges (A)
+s2.BENZ.inc.zmid.edges,40,-0.6,edges (A)
+s2.BENZ.inc.zmid.edges,41,-0.59,edges (A)
+s2.BENZ.inc.zmid.edges,42,-0.5800000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,43,-0.5700000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,44,-0.56,edges (A)
+s2.BENZ.inc.zmid.edges,45,-0.55,edges (A)
+s2.BENZ.inc.zmid.edges,46,-0.54,edges (A)
+s2.BENZ.inc.zmid.edges,47,-0.53,edges (A)
+s2.BENZ.inc.zmid.edges,48,-0.52,edges (A)
+s2.BENZ.inc.zmid.edges,49,-0.51,edges (A)
+s2.BENZ.inc.zmid.edges,50,-0.5,edges (A)
+s2.BENZ.inc.zmid.edges,51,-0.49,edges (A)
+s2.BENZ.inc.zmid.edges,52,-0.48,edges (A)
+s2.BENZ.inc.zmid.edges,53,-0.47,edges (A)
+s2.BENZ.inc.zmid.edges,54,-0.45999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,55,-0.44999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,56,-0.43999999999999995,edges (A)
+s2.BENZ.inc.zmid.edges,57,-0.42999999999999994,edges (A)
+s2.BENZ.inc.zmid.edges,58,-0.42000000000000004,edges (A)
+s2.BENZ.inc.zmid.edges,59,-0.41000000000000003,edges (A)
+s2.BENZ.inc.zmid.edges,60,-0.4,edges (A)
+s2.BENZ.inc.zmid.edges,61,-0.39,edges (A)
+s2.BENZ.inc.zmid.edges,62,-0.38,edges (A)
+s2.BENZ.inc.zmid.edges,63,-0.37,edges (A)
+s2.BENZ.inc.zmid.edges,64,-0.36,edges (A)
+s2.BENZ.inc.zmid.edges,65,-0.35,edges (A)
+s2.BENZ.inc.zmid.edges,66,-0.33999999999999997,edges (A)
+s2.BENZ.inc.zmid.edges,67,-0.32999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,68,-0.31999999999999995,edges (A)
+s2.BENZ.inc.zmid.edges,69,-0.30999999999999994,edges (A)
+s2.BENZ.inc.zmid.edges,70,-0.29999999999999993,edges (A)
+s2.BENZ.inc.zmid.edges,71,-0.29000000000000004,edges (A)
+s2.BENZ.inc.zmid.edges,72,-0.28,edges (A)
+s2.BENZ.inc.zmid.edges,73,-0.27,edges (A)
+s2.BENZ.inc.zmid.edges,74,-0.26,edges (A)
+s2.BENZ.inc.zmid.edges,75,-0.25,edges (A)
+s2.BENZ.inc.zmid.edges,76,-0.24,edges (A)
+s2.BENZ.inc.zmid.edges,77,-0.22999999999999998,edges (A)
+s2.BENZ.inc.zmid.edges,78,-0.21999999999999997,edges (A)
+s2.BENZ.inc.zmid.edges,79,-0.20999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,80,-0.19999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,81,-0.18999999999999995,edges (A)
+s2.BENZ.inc.zmid.edges,82,-0.17999999999999994,edges (A)
+s2.BENZ.inc.zmid.edges,83,-0.16999999999999993,edges (A)
+s2.BENZ.inc.zmid.edges,84,-0.16000000000000003,edges (A)
+s2.BENZ.inc.zmid.edges,85,-0.15000000000000002,edges (A)
+s2.BENZ.inc.zmid.edges,86,-0.14,edges (A)
+s2.BENZ.inc.zmid.edges,87,-0.13,edges (A)
+s2.BENZ.inc.zmid.edges,88,-0.12,edges (A)
+s2.BENZ.inc.zmid.edges,89,-0.10999999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,90,-0.09999999999999998,edges (A)
+s2.BENZ.inc.zmid.edges,91,-0.08999999999999997,edges (A)
+s2.BENZ.inc.zmid.edges,92,-0.07999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,93,-0.06999999999999995,edges (A)
+s2.BENZ.inc.zmid.edges,94,-0.05999999999999994,edges (A)
+s2.BENZ.inc.zmid.edges,95,-0.04999999999999993,edges (A)
+s2.BENZ.inc.zmid.edges,96,-0.040000000000000036,edges (A)
+s2.BENZ.inc.zmid.edges,97,-0.030000000000000027,edges (A)
+s2.BENZ.inc.zmid.edges,98,-0.020000000000000018,edges (A)
+s2.BENZ.inc.zmid.edges,99,-0.010000000000000009,edges (A)
+s2.BENZ.inc.zmid.edges,100,0.0,edges (A)
+s2.BENZ.inc.zmid.edges,101,0.010000000000000009,edges (A)
+s2.BENZ.inc.zmid.edges,102,0.020000000000000018,edges (A)
+s2.BENZ.inc.zmid.edges,103,0.030000000000000027,edges (A)
+s2.BENZ.inc.zmid.edges,104,0.040000000000000036,edges (A)
+s2.BENZ.inc.zmid.edges,105,0.050000000000000044,edges (A)
+s2.BENZ.inc.zmid.edges,106,0.06000000000000005,edges (A)
+s2.BENZ.inc.zmid.edges,107,0.07000000000000006,edges (A)
+s2.BENZ.inc.zmid.edges,108,0.08000000000000007,edges (A)
+s2.BENZ.inc.zmid.edges,109,0.09000000000000008,edges (A)
+s2.BENZ.inc.zmid.edges,110,0.10000000000000009,edges (A)
+s2.BENZ.inc.zmid.edges,111,0.1100000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,112,0.1200000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,113,0.13000000000000012,edges (A)
+s2.BENZ.inc.zmid.edges,114,0.14000000000000012,edges (A)
+s2.BENZ.inc.zmid.edges,115,0.15000000000000013,edges (A)
+s2.BENZ.inc.zmid.edges,116,0.15999999999999992,edges (A)
+s2.BENZ.inc.zmid.edges,117,0.16999999999999993,edges (A)
+s2.BENZ.inc.zmid.edges,118,0.17999999999999994,edges (A)
+s2.BENZ.inc.zmid.edges,119,0.18999999999999995,edges (A)
+s2.BENZ.inc.zmid.edges,120,0.19999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,121,0.20999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,122,0.21999999999999997,edges (A)
+s2.BENZ.inc.zmid.edges,123,0.22999999999999998,edges (A)
+s2.BENZ.inc.zmid.edges,124,0.24,edges (A)
+s2.BENZ.inc.zmid.edges,125,0.25,edges (A)
+s2.BENZ.inc.zmid.edges,126,0.26,edges (A)
+s2.BENZ.inc.zmid.edges,127,0.27,edges (A)
+s2.BENZ.inc.zmid.edges,128,0.28,edges (A)
+s2.BENZ.inc.zmid.edges,129,0.29000000000000004,edges (A)
+s2.BENZ.inc.zmid.edges,130,0.30000000000000004,edges (A)
+s2.BENZ.inc.zmid.edges,131,0.31000000000000005,edges (A)
+s2.BENZ.inc.zmid.edges,132,0.32000000000000006,edges (A)
+s2.BENZ.inc.zmid.edges,133,0.33000000000000007,edges (A)
+s2.BENZ.inc.zmid.edges,134,0.3400000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,135,0.3500000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,136,0.3600000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,137,0.3700000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,138,0.3800000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,139,0.3900000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,140,0.40000000000000013,edges (A)
+s2.BENZ.inc.zmid.edges,141,0.4099999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,142,0.41999999999999993,edges (A)
+s2.BENZ.inc.zmid.edges,143,0.42999999999999994,edges (A)
+s2.BENZ.inc.zmid.edges,144,0.43999999999999995,edges (A)
+s2.BENZ.inc.zmid.edges,145,0.44999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,146,0.45999999999999996,edges (A)
+s2.BENZ.inc.zmid.edges,147,0.47,edges (A)
+s2.BENZ.inc.zmid.edges,148,0.48,edges (A)
+s2.BENZ.inc.zmid.edges,149,0.49,edges (A)
+s2.BENZ.inc.zmid.edges,150,0.5,edges (A)
+s2.BENZ.inc.zmid.edges,151,0.51,edges (A)
+s2.BENZ.inc.zmid.edges,152,0.52,edges (A)
+s2.BENZ.inc.zmid.edges,153,0.53,edges (A)
+s2.BENZ.inc.zmid.edges,154,0.54,edges (A)
+s2.BENZ.inc.zmid.edges,155,0.55,edges (A)
+s2.BENZ.inc.zmid.edges,156,0.56,edges (A)
+s2.BENZ.inc.zmid.edges,157,0.5700000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,158,0.5800000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,159,0.5900000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,160,0.6000000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,161,0.6100000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,162,0.6200000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,163,0.6300000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,164,0.6400000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,165,0.6500000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,166,0.6600000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,167,0.6699999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,168,0.6799999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,169,0.69,edges (A)
+s2.BENZ.inc.zmid.edges,170,0.7,edges (A)
+s2.BENZ.inc.zmid.edges,171,0.71,edges (A)
+s2.BENZ.inc.zmid.edges,172,0.72,edges (A)
+s2.BENZ.inc.zmid.edges,173,0.73,edges (A)
+s2.BENZ.inc.zmid.edges,174,0.74,edges (A)
+s2.BENZ.inc.zmid.edges,175,0.75,edges (A)
+s2.BENZ.inc.zmid.edges,176,0.76,edges (A)
+s2.BENZ.inc.zmid.edges,177,0.77,edges (A)
+s2.BENZ.inc.zmid.edges,178,0.78,edges (A)
+s2.BENZ.inc.zmid.edges,179,0.79,edges (A)
+s2.BENZ.inc.zmid.edges,180,0.8,edges (A)
+s2.BENZ.inc.zmid.edges,181,0.81,edges (A)
+s2.BENZ.inc.zmid.edges,182,0.8200000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,183,0.8300000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,184,0.8400000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,185,0.8500000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,186,0.8600000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,187,0.8700000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,188,0.8800000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,189,0.8900000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,190,0.9000000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,191,0.9100000000000001,edges (A)
+s2.BENZ.inc.zmid.edges,192,0.9199999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,193,0.9299999999999999,edges (A)
+s2.BENZ.inc.zmid.edges,194,0.94,edges (A)
+s2.BENZ.inc.zmid.edges,195,0.95,edges (A)
+s2.BENZ.inc.zmid.edges,196,0.96,edges (A)
+s2.BENZ.inc.zmid.edges,197,0.97,edges (A)
+s2.BENZ.inc.zmid.edges,198,0.98,edges (A)
+s2.BENZ.inc.zmid.edges,199,0.99,edges (A)
+s2.BENZ.inc.zmid.edges,200,1.0,edges (A)
+s2.BENZ.inc.zmid.counts,0,0,counts
+s2.BENZ.inc.zmid.counts,1,0,counts
+s2.BENZ.inc.zmid.counts,2,0,counts
+s2.BENZ.inc.zmid.counts,3,0,counts
+s2.BENZ.inc.zmid.counts,4,0,counts
+s2.BENZ.inc.zmid.counts,5,0,counts
+s2.BENZ.inc.zmid.counts,6,0,counts
+s2.BENZ.inc.zmid.counts,7,0,counts
+s2.BENZ.inc.zmid.counts,8,0,counts
+s2.BENZ.inc.zmid.counts,9,0,counts
+s2.BENZ.inc.zmid.counts,10,0,counts
+s2.BENZ.inc.zmid.counts,11,0,counts
+s2.BENZ.inc.zmid.counts,12,0,counts
+s2.BENZ.inc.zmid.counts,13,0,counts
+s2.BENZ.inc.zmid.counts,14,0,counts
+s2.BENZ.inc.zmid.counts,15,0,counts
+s2.BENZ.inc.zmid.counts,16,0,counts
+s2.BENZ.inc.zmid.counts,17,0,counts
+s2.BENZ.inc.zmid.counts,18,0,counts
+s2.BENZ.inc.zmid.counts,19,0,counts
+s2.BENZ.inc.zmid.counts,20,0,counts
+s2.BENZ.inc.zmid.counts,21,0,counts
+s2.BENZ.inc.zmid.counts,22,0,counts
+s2.BENZ.inc.zmid.counts,23,0,counts
+s2.BENZ.inc.zmid.counts,24,0,counts
+s2.BENZ.inc.zmid.counts,25,0,counts
+s2.BENZ.inc.zmid.counts,26,0,counts
+s2.BENZ.inc.zmid.counts,27,0,counts
+s2.BENZ.inc.zmid.counts,28,0,counts
+s2.BENZ.inc.zmid.counts,29,0,counts
+s2.BENZ.inc.zmid.counts,30,0,counts
+s2.BENZ.inc.zmid.counts,31,0,counts
+s2.BENZ.inc.zmid.counts,32,0,counts
+s2.BENZ.inc.zmid.counts,33,0,counts
+s2.BENZ.inc.zmid.counts,34,0,counts
+s2.BENZ.inc.zmid.counts,35,0,counts
+s2.BENZ.inc.zmid.counts,36,0,counts
+s2.BENZ.inc.zmid.counts,37,0,counts
+s2.BENZ.inc.zmid.counts,38,0,counts
+s2.BENZ.inc.zmid.counts,39,0,counts
+s2.BENZ.inc.zmid.counts,40,0,counts
+s2.BENZ.inc.zmid.counts,41,0,counts
+s2.BENZ.inc.zmid.counts,42,0,counts
+s2.BENZ.inc.zmid.counts,43,0,counts
+s2.BENZ.inc.zmid.counts,44,0,counts
+s2.BENZ.inc.zmid.counts,45,0,counts
+s2.BENZ.inc.zmid.counts,46,0,counts
+s2.BENZ.inc.zmid.counts,47,0,counts
+s2.BENZ.inc.zmid.counts,48,0,counts
+s2.BENZ.inc.zmid.counts,49,0,counts
+s2.BENZ.inc.zmid.counts,50,0,counts
+s2.BENZ.inc.zmid.counts,51,0,counts
+s2.BENZ.inc.zmid.counts,52,0,counts
+s2.BENZ.inc.zmid.counts,53,0,counts
+s2.BENZ.inc.zmid.counts,54,0,counts
+s2.BENZ.inc.zmid.counts,55,0,counts
+s2.BENZ.inc.zmid.counts,56,0,counts
+s2.BENZ.inc.zmid.counts,57,0,counts
+s2.BENZ.inc.zmid.counts,58,0,counts
+s2.BENZ.inc.zmid.counts,59,0,counts
+s2.BENZ.inc.zmid.counts,60,0,counts
+s2.BENZ.inc.zmid.counts,61,0,counts
+s2.BENZ.inc.zmid.counts,62,0,counts
+s2.BENZ.inc.zmid.counts,63,0,counts
+s2.BENZ.inc.zmid.counts,64,0,counts
+s2.BENZ.inc.zmid.counts,65,0,counts
+s2.BENZ.inc.zmid.counts,66,2,counts
+s2.BENZ.inc.zmid.counts,67,0,counts
+s2.BENZ.inc.zmid.counts,68,3,counts
+s2.BENZ.inc.zmid.counts,69,6,counts
+s2.BENZ.inc.zmid.counts,70,6,counts
+s2.BENZ.inc.zmid.counts,71,16,counts
+s2.BENZ.inc.zmid.counts,72,26,counts
+s2.BENZ.inc.zmid.counts,73,49,counts
+s2.BENZ.inc.zmid.counts,74,71,counts
+s2.BENZ.inc.zmid.counts,75,133,counts
+s2.BENZ.inc.zmid.counts,76,225,counts
+s2.BENZ.inc.zmid.counts,77,322,counts
+s2.BENZ.inc.zmid.counts,78,543,counts
+s2.BENZ.inc.zmid.counts,79,804,counts
+s2.BENZ.inc.zmid.counts,80,1266,counts
+s2.BENZ.inc.zmid.counts,81,1795,counts
+s2.BENZ.inc.zmid.counts,82,2712,counts
+s2.BENZ.inc.zmid.counts,83,3789,counts
+s2.BENZ.inc.zmid.counts,84,5484,counts
+s2.BENZ.inc.zmid.counts,85,6989,counts
+s2.BENZ.inc.zmid.counts,86,10013,counts
+s2.BENZ.inc.zmid.counts,87,12749,counts
+s2.BENZ.inc.zmid.counts,88,16849,counts
+s2.BENZ.inc.zmid.counts,89,20720,counts
+s2.BENZ.inc.zmid.counts,90,26658,counts
+s2.BENZ.inc.zmid.counts,91,31468,counts
+s2.BENZ.inc.zmid.counts,92,38827,counts
+s2.BENZ.inc.zmid.counts,93,43772,counts
+s2.BENZ.inc.zmid.counts,94,51447,counts
+s2.BENZ.inc.zmid.counts,95,55222,counts
+s2.BENZ.inc.zmid.counts,96,62983,counts
+s2.BENZ.inc.zmid.counts,97,64739,counts
+s2.BENZ.inc.zmid.counts,98,69789,counts
+s2.BENZ.inc.zmid.counts,99,68802,counts
+s2.BENZ.inc.zmid.counts,100,71926,counts
+s2.BENZ.inc.zmid.counts,101,70089,counts
+s2.BENZ.inc.zmid.counts,102,64907,counts
+s2.BENZ.inc.zmid.counts,103,62774,counts
+s2.BENZ.inc.zmid.counts,104,55548,counts
+s2.BENZ.inc.zmid.counts,105,51434,counts
+s2.BENZ.inc.zmid.counts,106,43645,counts
+s2.BENZ.inc.zmid.counts,107,38750,counts
+s2.BENZ.inc.zmid.counts,108,31170,counts
+s2.BENZ.inc.zmid.counts,109,26604,counts
+s2.BENZ.inc.zmid.counts,110,20984,counts
+s2.BENZ.inc.zmid.counts,111,17195,counts
+s2.BENZ.inc.zmid.counts,112,12599,counts
+s2.BENZ.inc.zmid.counts,113,10144,counts
+s2.BENZ.inc.zmid.counts,114,7083,counts
+s2.BENZ.inc.zmid.counts,115,5347,counts
+s2.BENZ.inc.zmid.counts,116,3663,counts
+s2.BENZ.inc.zmid.counts,117,2669,counts
+s2.BENZ.inc.zmid.counts,118,1749,counts
+s2.BENZ.inc.zmid.counts,119,1159,counts
+s2.BENZ.inc.zmid.counts,120,792,counts
+s2.BENZ.inc.zmid.counts,121,571,counts
+s2.BENZ.inc.zmid.counts,122,341,counts
+s2.BENZ.inc.zmid.counts,123,224,counts
+s2.BENZ.inc.zmid.counts,124,143,counts
+s2.BENZ.inc.zmid.counts,125,76,counts
+s2.BENZ.inc.zmid.counts,126,51,counts
+s2.BENZ.inc.zmid.counts,127,35,counts
+s2.BENZ.inc.zmid.counts,128,23,counts
+s2.BENZ.inc.zmid.counts,129,10,counts
+s2.BENZ.inc.zmid.counts,130,4,counts
+s2.BENZ.inc.zmid.counts,131,7,counts
+s2.BENZ.inc.zmid.counts,132,3,counts
+s2.BENZ.inc.zmid.counts,133,1,counts
+s2.BENZ.inc.zmid.counts,134,1,counts
+s2.BENZ.inc.zmid.counts,135,0,counts
+s2.BENZ.inc.zmid.counts,136,0,counts
+s2.BENZ.inc.zmid.counts,137,0,counts
+s2.BENZ.inc.zmid.counts,138,0,counts
+s2.BENZ.inc.zmid.counts,139,0,counts
+s2.BENZ.inc.zmid.counts,140,0,counts
+s2.BENZ.inc.zmid.counts,141,0,counts
+s2.BENZ.inc.zmid.counts,142,0,counts
+s2.BENZ.inc.zmid.counts,143,0,counts
+s2.BENZ.inc.zmid.counts,144,0,counts
+s2.BENZ.inc.zmid.counts,145,0,counts
+s2.BENZ.inc.zmid.counts,146,0,counts
+s2.BENZ.inc.zmid.counts,147,0,counts
+s2.BENZ.inc.zmid.counts,148,0,counts
+s2.BENZ.inc.zmid.counts,149,0,counts
+s2.BENZ.inc.zmid.counts,150,0,counts
+s2.BENZ.inc.zmid.counts,151,0,counts
+s2.BENZ.inc.zmid.counts,152,0,counts
+s2.BENZ.inc.zmid.counts,153,0,counts
+s2.BENZ.inc.zmid.counts,154,0,counts
+s2.BENZ.inc.zmid.counts,155,0,counts
+s2.BENZ.inc.zmid.counts,156,0,counts
+s2.BENZ.inc.zmid.counts,157,0,counts
+s2.BENZ.inc.zmid.counts,158,0,counts
+s2.BENZ.inc.zmid.counts,159,0,counts
+s2.BENZ.inc.zmid.counts,160,0,counts
+s2.BENZ.inc.zmid.counts,161,0,counts
+s2.BENZ.inc.zmid.counts,162,0,counts
+s2.BENZ.inc.zmid.counts,163,0,counts
+s2.BENZ.inc.zmid.counts,164,0,counts
+s2.BENZ.inc.zmid.counts,165,0,counts
+s2.BENZ.inc.zmid.counts,166,0,counts
+s2.BENZ.inc.zmid.counts,167,0,counts
+s2.BENZ.inc.zmid.counts,168,0,counts
+s2.BENZ.inc.zmid.counts,169,0,counts
+s2.BENZ.inc.zmid.counts,170,0,counts
+s2.BENZ.inc.zmid.counts,171,0,counts
+s2.BENZ.inc.zmid.counts,172,0,counts
+s2.BENZ.inc.zmid.counts,173,0,counts
+s2.BENZ.inc.zmid.counts,174,0,counts
+s2.BENZ.inc.zmid.counts,175,0,counts
+s2.BENZ.inc.zmid.counts,176,0,counts
+s2.BENZ.inc.zmid.counts,177,0,counts
+s2.BENZ.inc.zmid.counts,178,0,counts
+s2.BENZ.inc.zmid.counts,179,0,counts
+s2.BENZ.inc.zmid.counts,180,0,counts
+s2.BENZ.inc.zmid.counts,181,0,counts
+s2.BENZ.inc.zmid.counts,182,0,counts
+s2.BENZ.inc.zmid.counts,183,0,counts
+s2.BENZ.inc.zmid.counts,184,0,counts
+s2.BENZ.inc.zmid.counts,185,0,counts
+s2.BENZ.inc.zmid.counts,186,0,counts
+s2.BENZ.inc.zmid.counts,187,0,counts
+s2.BENZ.inc.zmid.counts,188,0,counts
+s2.BENZ.inc.zmid.counts,189,0,counts
+s2.BENZ.inc.zmid.counts,190,0,counts
+s2.BENZ.inc.zmid.counts,191,0,counts
+s2.BENZ.inc.zmid.counts,192,0,counts
+s2.BENZ.inc.zmid.counts,193,0,counts
+s2.BENZ.inc.zmid.counts,194,0,counts
+s2.BENZ.inc.zmid.counts,195,0,counts
+s2.BENZ.inc.zmid.counts,196,0,counts
+s2.BENZ.inc.zmid.counts,197,0,counts
+s2.BENZ.inc.zmid.counts,198,0,counts
+s2.BENZ.inc.zmid.counts,199,0,counts
+s2.BENZ.inc.zmid.sd_A,0,0.06769277408536459,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.zmid.sd_A,1,0.06833490707642668,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.zmid.sd_A,2,0.06800409500755819,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.zmid.sd_A,3,0.0684832559949581,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.zmid.sd_A,4,0.0682743544944527,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.zmid.sd_A,5,0.06795894831977,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.solute_depth.edges,0,-3.0,edges (A)
+s2.BENZ.inc.solute_depth.edges,1,-2.975,edges (A)
+s2.BENZ.inc.solute_depth.edges,2,-2.95,edges (A)
+s2.BENZ.inc.solute_depth.edges,3,-2.925,edges (A)
+s2.BENZ.inc.solute_depth.edges,4,-2.9,edges (A)
+s2.BENZ.inc.solute_depth.edges,5,-2.875,edges (A)
+s2.BENZ.inc.solute_depth.edges,6,-2.85,edges (A)
+s2.BENZ.inc.solute_depth.edges,7,-2.825,edges (A)
+s2.BENZ.inc.solute_depth.edges,8,-2.8,edges (A)
+s2.BENZ.inc.solute_depth.edges,9,-2.775,edges (A)
+s2.BENZ.inc.solute_depth.edges,10,-2.75,edges (A)
+s2.BENZ.inc.solute_depth.edges,11,-2.725,edges (A)
+s2.BENZ.inc.solute_depth.edges,12,-2.7,edges (A)
+s2.BENZ.inc.solute_depth.edges,13,-2.675,edges (A)
+s2.BENZ.inc.solute_depth.edges,14,-2.65,edges (A)
+s2.BENZ.inc.solute_depth.edges,15,-2.625,edges (A)
+s2.BENZ.inc.solute_depth.edges,16,-2.6,edges (A)
+s2.BENZ.inc.solute_depth.edges,17,-2.575,edges (A)
+s2.BENZ.inc.solute_depth.edges,18,-2.55,edges (A)
+s2.BENZ.inc.solute_depth.edges,19,-2.525,edges (A)
+s2.BENZ.inc.solute_depth.edges,20,-2.5,edges (A)
+s2.BENZ.inc.solute_depth.edges,21,-2.475,edges (A)
+s2.BENZ.inc.solute_depth.edges,22,-2.45,edges (A)
+s2.BENZ.inc.solute_depth.edges,23,-2.425,edges (A)
+s2.BENZ.inc.solute_depth.edges,24,-2.4,edges (A)
+s2.BENZ.inc.solute_depth.edges,25,-2.375,edges (A)
+s2.BENZ.inc.solute_depth.edges,26,-2.35,edges (A)
+s2.BENZ.inc.solute_depth.edges,27,-2.325,edges (A)
+s2.BENZ.inc.solute_depth.edges,28,-2.3,edges (A)
+s2.BENZ.inc.solute_depth.edges,29,-2.275,edges (A)
+s2.BENZ.inc.solute_depth.edges,30,-2.25,edges (A)
+s2.BENZ.inc.solute_depth.edges,31,-2.225,edges (A)
+s2.BENZ.inc.solute_depth.edges,32,-2.2,edges (A)
+s2.BENZ.inc.solute_depth.edges,33,-2.175,edges (A)
+s2.BENZ.inc.solute_depth.edges,34,-2.15,edges (A)
+s2.BENZ.inc.solute_depth.edges,35,-2.125,edges (A)
+s2.BENZ.inc.solute_depth.edges,36,-2.1,edges (A)
+s2.BENZ.inc.solute_depth.edges,37,-2.075,edges (A)
+s2.BENZ.inc.solute_depth.edges,38,-2.05,edges (A)
+s2.BENZ.inc.solute_depth.edges,39,-2.025,edges (A)
+s2.BENZ.inc.solute_depth.edges,40,-2.0,edges (A)
+s2.BENZ.inc.solute_depth.edges,41,-1.9749999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,42,-1.95,edges (A)
+s2.BENZ.inc.solute_depth.edges,43,-1.925,edges (A)
+s2.BENZ.inc.solute_depth.edges,44,-1.9,edges (A)
+s2.BENZ.inc.solute_depth.edges,45,-1.875,edges (A)
+s2.BENZ.inc.solute_depth.edges,46,-1.8499999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,47,-1.825,edges (A)
+s2.BENZ.inc.solute_depth.edges,48,-1.7999999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,49,-1.775,edges (A)
+s2.BENZ.inc.solute_depth.edges,50,-1.75,edges (A)
+s2.BENZ.inc.solute_depth.edges,51,-1.7249999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,52,-1.7,edges (A)
+s2.BENZ.inc.solute_depth.edges,53,-1.6749999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,54,-1.65,edges (A)
+s2.BENZ.inc.solute_depth.edges,55,-1.625,edges (A)
+s2.BENZ.inc.solute_depth.edges,56,-1.5999999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,57,-1.575,edges (A)
+s2.BENZ.inc.solute_depth.edges,58,-1.5499999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,59,-1.525,edges (A)
+s2.BENZ.inc.solute_depth.edges,60,-1.5,edges (A)
+s2.BENZ.inc.solute_depth.edges,61,-1.4749999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,62,-1.45,edges (A)
+s2.BENZ.inc.solute_depth.edges,63,-1.4249999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,64,-1.4,edges (A)
+s2.BENZ.inc.solute_depth.edges,65,-1.375,edges (A)
+s2.BENZ.inc.solute_depth.edges,66,-1.3499999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,67,-1.325,edges (A)
+s2.BENZ.inc.solute_depth.edges,68,-1.2999999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,69,-1.275,edges (A)
+s2.BENZ.inc.solute_depth.edges,70,-1.25,edges (A)
+s2.BENZ.inc.solute_depth.edges,71,-1.2249999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,72,-1.2,edges (A)
+s2.BENZ.inc.solute_depth.edges,73,-1.1749999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,74,-1.15,edges (A)
+s2.BENZ.inc.solute_depth.edges,75,-1.125,edges (A)
+s2.BENZ.inc.solute_depth.edges,76,-1.0999999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,77,-1.075,edges (A)
+s2.BENZ.inc.solute_depth.edges,78,-1.0499999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,79,-1.025,edges (A)
+s2.BENZ.inc.solute_depth.edges,80,-1.0,edges (A)
+s2.BENZ.inc.solute_depth.edges,81,-0.9750000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,82,-0.9499999999999997,edges (A)
+s2.BENZ.inc.solute_depth.edges,83,-0.9249999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,84,-0.8999999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,85,-0.875,edges (A)
+s2.BENZ.inc.solute_depth.edges,86,-0.8500000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,87,-0.8249999999999997,edges (A)
+s2.BENZ.inc.solute_depth.edges,88,-0.7999999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,89,-0.7749999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,90,-0.75,edges (A)
+s2.BENZ.inc.solute_depth.edges,91,-0.7250000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,92,-0.6999999999999997,edges (A)
+s2.BENZ.inc.solute_depth.edges,93,-0.6749999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,94,-0.6499999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,95,-0.625,edges (A)
+s2.BENZ.inc.solute_depth.edges,96,-0.5999999999999996,edges (A)
+s2.BENZ.inc.solute_depth.edges,97,-0.5749999999999997,edges (A)
+s2.BENZ.inc.solute_depth.edges,98,-0.5499999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,99,-0.5249999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,100,-0.5,edges (A)
+s2.BENZ.inc.solute_depth.edges,101,-0.47499999999999964,edges (A)
+s2.BENZ.inc.solute_depth.edges,102,-0.44999999999999973,edges (A)
+s2.BENZ.inc.solute_depth.edges,103,-0.4249999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,104,-0.3999999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,105,-0.375,edges (A)
+s2.BENZ.inc.solute_depth.edges,106,-0.34999999999999964,edges (A)
+s2.BENZ.inc.solute_depth.edges,107,-0.32499999999999973,edges (A)
+s2.BENZ.inc.solute_depth.edges,108,-0.2999999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,109,-0.2749999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,110,-0.25,edges (A)
+s2.BENZ.inc.solute_depth.edges,111,-0.22499999999999964,edges (A)
+s2.BENZ.inc.solute_depth.edges,112,-0.19999999999999973,edges (A)
+s2.BENZ.inc.solute_depth.edges,113,-0.17499999999999982,edges (A)
+s2.BENZ.inc.solute_depth.edges,114,-0.1499999999999999,edges (A)
+s2.BENZ.inc.solute_depth.edges,115,-0.125,edges (A)
+s2.BENZ.inc.solute_depth.edges,116,-0.09999999999999964,edges (A)
+s2.BENZ.inc.solute_depth.edges,117,-0.07499999999999973,edges (A)
+s2.BENZ.inc.solute_depth.edges,118,-0.04999999999999982,edges (A)
+s2.BENZ.inc.solute_depth.edges,119,-0.02499999999999991,edges (A)
+s2.BENZ.inc.solute_depth.edges,120,0.0,edges (A)
+s2.BENZ.inc.solute_depth.edges,121,0.025000000000000355,edges (A)
+s2.BENZ.inc.solute_depth.edges,122,0.050000000000000266,edges (A)
+s2.BENZ.inc.solute_depth.edges,123,0.07500000000000018,edges (A)
+s2.BENZ.inc.solute_depth.edges,124,0.10000000000000009,edges (A)
+s2.BENZ.inc.solute_depth.edges,125,0.125,edges (A)
+s2.BENZ.inc.solute_depth.edges,126,0.15000000000000036,edges (A)
+s2.BENZ.inc.solute_depth.edges,127,0.17500000000000027,edges (A)
+s2.BENZ.inc.solute_depth.edges,128,0.20000000000000018,edges (A)
+s2.BENZ.inc.solute_depth.edges,129,0.2250000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,130,0.25,edges (A)
+s2.BENZ.inc.solute_depth.edges,131,0.27500000000000036,edges (A)
+s2.BENZ.inc.solute_depth.edges,132,0.30000000000000027,edges (A)
+s2.BENZ.inc.solute_depth.edges,133,0.3250000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,134,0.3500000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,135,0.375,edges (A)
+s2.BENZ.inc.solute_depth.edges,136,0.40000000000000036,edges (A)
+s2.BENZ.inc.solute_depth.edges,137,0.42500000000000027,edges (A)
+s2.BENZ.inc.solute_depth.edges,138,0.4500000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,139,0.4750000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,140,0.5,edges (A)
+s2.BENZ.inc.solute_depth.edges,141,0.5250000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,142,0.5500000000000003,edges (A)
+s2.BENZ.inc.solute_depth.edges,143,0.5750000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,144,0.6000000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,145,0.625,edges (A)
+s2.BENZ.inc.solute_depth.edges,146,0.6500000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,147,0.6750000000000003,edges (A)
+s2.BENZ.inc.solute_depth.edges,148,0.7000000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,149,0.7250000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,150,0.75,edges (A)
+s2.BENZ.inc.solute_depth.edges,151,0.7750000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,152,0.8000000000000003,edges (A)
+s2.BENZ.inc.solute_depth.edges,153,0.8250000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,154,0.8500000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,155,0.875,edges (A)
+s2.BENZ.inc.solute_depth.edges,156,0.9000000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,157,0.9250000000000003,edges (A)
+s2.BENZ.inc.solute_depth.edges,158,0.9500000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,159,0.9750000000000001,edges (A)
+s2.BENZ.inc.solute_depth.edges,160,1.0,edges (A)
+s2.BENZ.inc.solute_depth.edges,161,1.0250000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,162,1.0499999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,163,1.0750000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,164,1.1000000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,165,1.125,edges (A)
+s2.BENZ.inc.solute_depth.edges,166,1.1500000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,167,1.1749999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,168,1.2000000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,169,1.2250000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,170,1.25,edges (A)
+s2.BENZ.inc.solute_depth.edges,171,1.2750000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,172,1.2999999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,173,1.3250000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,174,1.3500000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,175,1.375,edges (A)
+s2.BENZ.inc.solute_depth.edges,176,1.4000000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,177,1.4249999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,178,1.4500000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,179,1.4750000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,180,1.5,edges (A)
+s2.BENZ.inc.solute_depth.edges,181,1.5250000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,182,1.5499999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,183,1.5750000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,184,1.6000000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,185,1.625,edges (A)
+s2.BENZ.inc.solute_depth.edges,186,1.6500000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,187,1.6749999999999998,edges (A)
+s2.BENZ.inc.solute_depth.edges,188,1.7000000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,189,1.7250000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,190,1.75,edges (A)
+s2.BENZ.inc.solute_depth.edges,191,1.7750000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,192,1.8000000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,193,1.8250000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,194,1.8500000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,195,1.875,edges (A)
+s2.BENZ.inc.solute_depth.edges,196,1.9000000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,197,1.9250000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,198,1.9500000000000002,edges (A)
+s2.BENZ.inc.solute_depth.edges,199,1.9750000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,200,2.0,edges (A)
+s2.BENZ.inc.solute_depth.edges,201,2.0250000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,202,2.0500000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,203,2.075,edges (A)
+s2.BENZ.inc.solute_depth.edges,204,2.1000000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,205,2.125,edges (A)
+s2.BENZ.inc.solute_depth.edges,206,2.1500000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,207,2.1750000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,208,2.2,edges (A)
+s2.BENZ.inc.solute_depth.edges,209,2.2250000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,210,2.25,edges (A)
+s2.BENZ.inc.solute_depth.edges,211,2.2750000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,212,2.3000000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,213,2.325,edges (A)
+s2.BENZ.inc.solute_depth.edges,214,2.3500000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,215,2.375,edges (A)
+s2.BENZ.inc.solute_depth.edges,216,2.4000000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,217,2.4250000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,218,2.45,edges (A)
+s2.BENZ.inc.solute_depth.edges,219,2.4750000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,220,2.5,edges (A)
+s2.BENZ.inc.solute_depth.edges,221,2.5250000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,222,2.5500000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,223,2.575,edges (A)
+s2.BENZ.inc.solute_depth.edges,224,2.6000000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,225,2.625,edges (A)
+s2.BENZ.inc.solute_depth.edges,226,2.6500000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,227,2.6750000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,228,2.7,edges (A)
+s2.BENZ.inc.solute_depth.edges,229,2.7250000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,230,2.75,edges (A)
+s2.BENZ.inc.solute_depth.edges,231,2.7750000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,232,2.8000000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,233,2.825,edges (A)
+s2.BENZ.inc.solute_depth.edges,234,2.8500000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,235,2.875,edges (A)
+s2.BENZ.inc.solute_depth.edges,236,2.9000000000000004,edges (A)
+s2.BENZ.inc.solute_depth.edges,237,2.9250000000000007,edges (A)
+s2.BENZ.inc.solute_depth.edges,238,2.95,edges (A)
+s2.BENZ.inc.solute_depth.edges,239,2.9750000000000005,edges (A)
+s2.BENZ.inc.solute_depth.edges,240,3.0,edges (A)
+s2.BENZ.inc.solute_depth.counts,0,4251,counts
+s2.BENZ.inc.solute_depth.counts,1,4487,counts
+s2.BENZ.inc.solute_depth.counts,2,4884,counts
+s2.BENZ.inc.solute_depth.counts,3,5273,counts
+s2.BENZ.inc.solute_depth.counts,4,5555,counts
+s2.BENZ.inc.solute_depth.counts,5,5967,counts
+s2.BENZ.inc.solute_depth.counts,6,6416,counts
+s2.BENZ.inc.solute_depth.counts,7,6982,counts
+s2.BENZ.inc.solute_depth.counts,8,7371,counts
+s2.BENZ.inc.solute_depth.counts,9,8017,counts
+s2.BENZ.inc.solute_depth.counts,10,8477,counts
+s2.BENZ.inc.solute_depth.counts,11,8948,counts
+s2.BENZ.inc.solute_depth.counts,12,9627,counts
+s2.BENZ.inc.solute_depth.counts,13,10525,counts
+s2.BENZ.inc.solute_depth.counts,14,11085,counts
+s2.BENZ.inc.solute_depth.counts,15,11787,counts
+s2.BENZ.inc.solute_depth.counts,16,12458,counts
+s2.BENZ.inc.solute_depth.counts,17,13494,counts
+s2.BENZ.inc.solute_depth.counts,18,14508,counts
+s2.BENZ.inc.solute_depth.counts,19,15552,counts
+s2.BENZ.inc.solute_depth.counts,20,16517,counts
+s2.BENZ.inc.solute_depth.counts,21,17747,counts
+s2.BENZ.inc.solute_depth.counts,22,18845,counts
+s2.BENZ.inc.solute_depth.counts,23,20199,counts
+s2.BENZ.inc.solute_depth.counts,24,21431,counts
+s2.BENZ.inc.solute_depth.counts,25,23052,counts
+s2.BENZ.inc.solute_depth.counts,26,24677,counts
+s2.BENZ.inc.solute_depth.counts,27,26344,counts
+s2.BENZ.inc.solute_depth.counts,28,28224,counts
+s2.BENZ.inc.solute_depth.counts,29,30165,counts
+s2.BENZ.inc.solute_depth.counts,30,32322,counts
+s2.BENZ.inc.solute_depth.counts,31,33882,counts
+s2.BENZ.inc.solute_depth.counts,32,36199,counts
+s2.BENZ.inc.solute_depth.counts,33,38263,counts
+s2.BENZ.inc.solute_depth.counts,34,41387,counts
+s2.BENZ.inc.solute_depth.counts,35,43592,counts
+s2.BENZ.inc.solute_depth.counts,36,46481,counts
+s2.BENZ.inc.solute_depth.counts,37,49819,counts
+s2.BENZ.inc.solute_depth.counts,38,52453,counts
+s2.BENZ.inc.solute_depth.counts,39,56370,counts
+s2.BENZ.inc.solute_depth.counts,40,59888,counts
+s2.BENZ.inc.solute_depth.counts,41,63460,counts
+s2.BENZ.inc.solute_depth.counts,42,67947,counts
+s2.BENZ.inc.solute_depth.counts,43,72052,counts
+s2.BENZ.inc.solute_depth.counts,44,76213,counts
+s2.BENZ.inc.solute_depth.counts,45,81242,counts
+s2.BENZ.inc.solute_depth.counts,46,86271,counts
+s2.BENZ.inc.solute_depth.counts,47,91458,counts
+s2.BENZ.inc.solute_depth.counts,48,97251,counts
+s2.BENZ.inc.solute_depth.counts,49,103029,counts
+s2.BENZ.inc.solute_depth.counts,50,109281,counts
+s2.BENZ.inc.solute_depth.counts,51,116099,counts
+s2.BENZ.inc.solute_depth.counts,52,123077,counts
+s2.BENZ.inc.solute_depth.counts,53,131458,counts
+s2.BENZ.inc.solute_depth.counts,54,138152,counts
+s2.BENZ.inc.solute_depth.counts,55,147223,counts
+s2.BENZ.inc.solute_depth.counts,56,155670,counts
+s2.BENZ.inc.solute_depth.counts,57,164283,counts
+s2.BENZ.inc.solute_depth.counts,58,174527,counts
+s2.BENZ.inc.solute_depth.counts,59,184688,counts
+s2.BENZ.inc.solute_depth.counts,60,194806,counts
+s2.BENZ.inc.solute_depth.counts,61,206790,counts
+s2.BENZ.inc.solute_depth.counts,62,218964,counts
+s2.BENZ.inc.solute_depth.counts,63,230148,counts
+s2.BENZ.inc.solute_depth.counts,64,243226,counts
+s2.BENZ.inc.solute_depth.counts,65,257810,counts
+s2.BENZ.inc.solute_depth.counts,66,271349,counts
+s2.BENZ.inc.solute_depth.counts,67,286701,counts
+s2.BENZ.inc.solute_depth.counts,68,302514,counts
+s2.BENZ.inc.solute_depth.counts,69,317679,counts
+s2.BENZ.inc.solute_depth.counts,70,335865,counts
+s2.BENZ.inc.solute_depth.counts,71,353211,counts
+s2.BENZ.inc.solute_depth.counts,72,373882,counts
+s2.BENZ.inc.solute_depth.counts,73,390986,counts
+s2.BENZ.inc.solute_depth.counts,74,409470,counts
+s2.BENZ.inc.solute_depth.counts,75,433288,counts
+s2.BENZ.inc.solute_depth.counts,76,452553,counts
+s2.BENZ.inc.solute_depth.counts,77,475877,counts
+s2.BENZ.inc.solute_depth.counts,78,497940,counts
+s2.BENZ.inc.solute_depth.counts,79,521172,counts
+s2.BENZ.inc.solute_depth.counts,80,548732,counts
+s2.BENZ.inc.solute_depth.counts,81,571229,counts
+s2.BENZ.inc.solute_depth.counts,82,599054,counts
+s2.BENZ.inc.solute_depth.counts,83,625685,counts
+s2.BENZ.inc.solute_depth.counts,84,653566,counts
+s2.BENZ.inc.solute_depth.counts,85,685396,counts
+s2.BENZ.inc.solute_depth.counts,86,711604,counts
+s2.BENZ.inc.solute_depth.counts,87,743068,counts
+s2.BENZ.inc.solute_depth.counts,88,770594,counts
+s2.BENZ.inc.solute_depth.counts,89,802396,counts
+s2.BENZ.inc.solute_depth.counts,90,836708,counts
+s2.BENZ.inc.solute_depth.counts,91,865999,counts
+s2.BENZ.inc.solute_depth.counts,92,900070,counts
+s2.BENZ.inc.solute_depth.counts,93,929385,counts
+s2.BENZ.inc.solute_depth.counts,94,961685,counts
+s2.BENZ.inc.solute_depth.counts,95,1000753,counts
+s2.BENZ.inc.solute_depth.counts,96,1027836,counts
+s2.BENZ.inc.solute_depth.counts,97,1063472,counts
+s2.BENZ.inc.solute_depth.counts,98,1092036,counts
+s2.BENZ.inc.solute_depth.counts,99,1123383,counts
+s2.BENZ.inc.solute_depth.counts,100,1161954,counts
+s2.BENZ.inc.solute_depth.counts,101,1190262,counts
+s2.BENZ.inc.solute_depth.counts,102,1222405,counts
+s2.BENZ.inc.solute_depth.counts,103,1248262,counts
+s2.BENZ.inc.solute_depth.counts,104,1276289,counts
+s2.BENZ.inc.solute_depth.counts,105,1309216,counts
+s2.BENZ.inc.solute_depth.counts,106,1331074,counts
+s2.BENZ.inc.solute_depth.counts,107,1357829,counts
+s2.BENZ.inc.solute_depth.counts,108,1380920,counts
+s2.BENZ.inc.solute_depth.counts,109,1400658,counts
+s2.BENZ.inc.solute_depth.counts,110,1428835,counts
+s2.BENZ.inc.solute_depth.counts,111,1443869,counts
+s2.BENZ.inc.solute_depth.counts,112,1464658,counts
+s2.BENZ.inc.solute_depth.counts,113,1475221,counts
+s2.BENZ.inc.solute_depth.counts,114,1486436,counts
+s2.BENZ.inc.solute_depth.counts,115,1505452,counts
+s2.BENZ.inc.solute_depth.counts,116,1506570,counts
+s2.BENZ.inc.solute_depth.counts,117,1519623,counts
+s2.BENZ.inc.solute_depth.counts,118,1517469,counts
+s2.BENZ.inc.solute_depth.counts,119,1520603,counts
+s2.BENZ.inc.solute_depth.counts,120,1524519,counts
+s2.BENZ.inc.solute_depth.counts,121,1518163,counts
+s2.BENZ.inc.solute_depth.counts,122,1521135,counts
+s2.BENZ.inc.solute_depth.counts,123,1506461,counts
+s2.BENZ.inc.solute_depth.counts,124,1498409,counts
+s2.BENZ.inc.solute_depth.counts,125,1493174,counts
+s2.BENZ.inc.solute_depth.counts,126,1476270,counts
+s2.BENZ.inc.solute_depth.counts,127,1464800,counts
+s2.BENZ.inc.solute_depth.counts,128,1439347,counts
+s2.BENZ.inc.solute_depth.counts,129,1420811,counts
+s2.BENZ.inc.solute_depth.counts,130,1406991,counts
+s2.BENZ.inc.solute_depth.counts,131,1380404,counts
+s2.BENZ.inc.solute_depth.counts,132,1362315,counts
+s2.BENZ.inc.solute_depth.counts,133,1330657,counts
+s2.BENZ.inc.solute_depth.counts,134,1301802,counts
+s2.BENZ.inc.solute_depth.counts,135,1281338,counts
+s2.BENZ.inc.solute_depth.counts,136,1248337,counts
+s2.BENZ.inc.solute_depth.counts,137,1221563,counts
+s2.BENZ.inc.solute_depth.counts,138,1189694,counts
+s2.BENZ.inc.solute_depth.counts,139,1154888,counts
+s2.BENZ.inc.solute_depth.counts,140,1129569,counts
+s2.BENZ.inc.solute_depth.counts,141,1092907,counts
+s2.BENZ.inc.solute_depth.counts,142,1065139,counts
+s2.BENZ.inc.solute_depth.counts,143,1028712,counts
+s2.BENZ.inc.solute_depth.counts,144,993898,counts
+s2.BENZ.inc.solute_depth.counts,145,966951,counts
+s2.BENZ.inc.solute_depth.counts,146,930103,counts
+s2.BENZ.inc.solute_depth.counts,147,899681,counts
+s2.BENZ.inc.solute_depth.counts,148,864460,counts
+s2.BENZ.inc.solute_depth.counts,149,833491,counts
+s2.BENZ.inc.solute_depth.counts,150,805986,counts
+s2.BENZ.inc.solute_depth.counts,151,770938,counts
+s2.BENZ.inc.solute_depth.counts,152,743039,counts
+s2.BENZ.inc.solute_depth.counts,153,711172,counts
+s2.BENZ.inc.solute_depth.counts,154,680772,counts
+s2.BENZ.inc.solute_depth.counts,155,654888,counts
+s2.BENZ.inc.solute_depth.counts,156,624450,counts
+s2.BENZ.inc.solute_depth.counts,157,599841,counts
+s2.BENZ.inc.solute_depth.counts,158,572300,counts
+s2.BENZ.inc.solute_depth.counts,159,545507,counts
+s2.BENZ.inc.solute_depth.counts,160,524740,counts
+s2.BENZ.inc.solute_depth.counts,161,498744,counts
+s2.BENZ.inc.solute_depth.counts,162,474383,counts
+s2.BENZ.inc.solute_depth.counts,163,452480,counts
+s2.BENZ.inc.solute_depth.counts,164,432109,counts
+s2.BENZ.inc.solute_depth.counts,165,411523,counts
+s2.BENZ.inc.solute_depth.counts,166,390818,counts
+s2.BENZ.inc.solute_depth.counts,167,372653,counts
+s2.BENZ.inc.solute_depth.counts,168,352742,counts
+s2.BENZ.inc.solute_depth.counts,169,334083,counts
+s2.BENZ.inc.solute_depth.counts,170,319778,counts
+s2.BENZ.inc.solute_depth.counts,171,301353,counts
+s2.BENZ.inc.solute_depth.counts,172,286658,counts
+s2.BENZ.inc.solute_depth.counts,173,271655,counts
+s2.BENZ.inc.solute_depth.counts,174,256480,counts
+s2.BENZ.inc.solute_depth.counts,175,244039,counts
+s2.BENZ.inc.solute_depth.counts,176,230786,counts
+s2.BENZ.inc.solute_depth.counts,177,217977,counts
+s2.BENZ.inc.solute_depth.counts,178,206779,counts
+s2.BENZ.inc.solute_depth.counts,179,194707,counts
+s2.BENZ.inc.solute_depth.counts,180,184721,counts
+s2.BENZ.inc.solute_depth.counts,181,174048,counts
+s2.BENZ.inc.solute_depth.counts,182,165811,counts
+s2.BENZ.inc.solute_depth.counts,183,155111,counts
+s2.BENZ.inc.solute_depth.counts,184,146884,counts
+s2.BENZ.inc.solute_depth.counts,185,139242,counts
+s2.BENZ.inc.solute_depth.counts,186,130439,counts
+s2.BENZ.inc.solute_depth.counts,187,123892,counts
+s2.BENZ.inc.solute_depth.counts,188,116147,counts
+s2.BENZ.inc.solute_depth.counts,189,109819,counts
+s2.BENZ.inc.solute_depth.counts,190,103575,counts
+s2.BENZ.inc.solute_depth.counts,191,97160,counts
+s2.BENZ.inc.solute_depth.counts,192,92249,counts
+s2.BENZ.inc.solute_depth.counts,193,86280,counts
+s2.BENZ.inc.solute_depth.counts,194,81352,counts
+s2.BENZ.inc.solute_depth.counts,195,76644,counts
+s2.BENZ.inc.solute_depth.counts,196,71917,counts
+s2.BENZ.inc.solute_depth.counts,197,67874,counts
+s2.BENZ.inc.solute_depth.counts,198,63503,counts
+s2.BENZ.inc.solute_depth.counts,199,59413,counts
+s2.BENZ.inc.solute_depth.counts,200,56290,counts
+s2.BENZ.inc.solute_depth.counts,201,53061,counts
+s2.BENZ.inc.solute_depth.counts,202,49784,counts
+s2.BENZ.inc.solute_depth.counts,203,46644,counts
+s2.BENZ.inc.solute_depth.counts,204,43822,counts
+s2.BENZ.inc.solute_depth.counts,205,41203,counts
+s2.BENZ.inc.solute_depth.counts,206,38644,counts
+s2.BENZ.inc.solute_depth.counts,207,35727,counts
+s2.BENZ.inc.solute_depth.counts,208,33732,counts
+s2.BENZ.inc.solute_depth.counts,209,31765,counts
+s2.BENZ.inc.solute_depth.counts,210,29923,counts
+s2.BENZ.inc.solute_depth.counts,211,28010,counts
+s2.BENZ.inc.solute_depth.counts,212,26215,counts
+s2.BENZ.inc.solute_depth.counts,213,24634,counts
+s2.BENZ.inc.solute_depth.counts,214,23036,counts
+s2.BENZ.inc.solute_depth.counts,215,21622,counts
+s2.BENZ.inc.solute_depth.counts,216,20468,counts
+s2.BENZ.inc.solute_depth.counts,217,19005,counts
+s2.BENZ.inc.solute_depth.counts,218,17732,counts
+s2.BENZ.inc.solute_depth.counts,219,16568,counts
+s2.BENZ.inc.solute_depth.counts,220,15779,counts
+s2.BENZ.inc.solute_depth.counts,221,14491,counts
+s2.BENZ.inc.solute_depth.counts,222,13588,counts
+s2.BENZ.inc.solute_depth.counts,223,12730,counts
+s2.BENZ.inc.solute_depth.counts,224,11948,counts
+s2.BENZ.inc.solute_depth.counts,225,11091,counts
+s2.BENZ.inc.solute_depth.counts,226,10415,counts
+s2.BENZ.inc.solute_depth.counts,227,9734,counts
+s2.BENZ.inc.solute_depth.counts,228,9254,counts
+s2.BENZ.inc.solute_depth.counts,229,8494,counts
+s2.BENZ.inc.solute_depth.counts,230,7940,counts
+s2.BENZ.inc.solute_depth.counts,231,7404,counts
+s2.BENZ.inc.solute_depth.counts,232,6969,counts
+s2.BENZ.inc.solute_depth.counts,233,6357,counts
+s2.BENZ.inc.solute_depth.counts,234,5826,counts
+s2.BENZ.inc.solute_depth.counts,235,5642,counts
+s2.BENZ.inc.solute_depth.counts,236,5248,counts
+s2.BENZ.inc.solute_depth.counts,237,4797,counts
+s2.BENZ.inc.solute_depth.counts,238,4570,counts
+s2.BENZ.inc.solute_depth.counts,239,4240,counts
+s2.BENZ.inc.solute_depth.sd_A,0,0.776515166318014,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.solute_depth.sd_A,1,0.7770301245574655,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.solute_depth.sd_A,2,0.7774385817094507,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.solute_depth.sd_A,3,0.7755641306845359,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.solute_depth.sd_A,4,0.7755584893943318,SD of the 1 ps increments per replica (A; S11)
+s2.BENZ.inc.solute_depth.sd_A,5,0.7771860606487134,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.zmid.edges,0,-1.0,edges (A)
+s2.PHEN.inc.zmid.edges,1,-0.99,edges (A)
+s2.PHEN.inc.zmid.edges,2,-0.98,edges (A)
+s2.PHEN.inc.zmid.edges,3,-0.97,edges (A)
+s2.PHEN.inc.zmid.edges,4,-0.96,edges (A)
+s2.PHEN.inc.zmid.edges,5,-0.95,edges (A)
+s2.PHEN.inc.zmid.edges,6,-0.94,edges (A)
+s2.PHEN.inc.zmid.edges,7,-0.9299999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,8,-0.92,edges (A)
+s2.PHEN.inc.zmid.edges,9,-0.91,edges (A)
+s2.PHEN.inc.zmid.edges,10,-0.9,edges (A)
+s2.PHEN.inc.zmid.edges,11,-0.89,edges (A)
+s2.PHEN.inc.zmid.edges,12,-0.88,edges (A)
+s2.PHEN.inc.zmid.edges,13,-0.87,edges (A)
+s2.PHEN.inc.zmid.edges,14,-0.86,edges (A)
+s2.PHEN.inc.zmid.edges,15,-0.85,edges (A)
+s2.PHEN.inc.zmid.edges,16,-0.84,edges (A)
+s2.PHEN.inc.zmid.edges,17,-0.83,edges (A)
+s2.PHEN.inc.zmid.edges,18,-0.8200000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,19,-0.81,edges (A)
+s2.PHEN.inc.zmid.edges,20,-0.8,edges (A)
+s2.PHEN.inc.zmid.edges,21,-0.79,edges (A)
+s2.PHEN.inc.zmid.edges,22,-0.78,edges (A)
+s2.PHEN.inc.zmid.edges,23,-0.77,edges (A)
+s2.PHEN.inc.zmid.edges,24,-0.76,edges (A)
+s2.PHEN.inc.zmid.edges,25,-0.75,edges (A)
+s2.PHEN.inc.zmid.edges,26,-0.74,edges (A)
+s2.PHEN.inc.zmid.edges,27,-0.73,edges (A)
+s2.PHEN.inc.zmid.edges,28,-0.72,edges (A)
+s2.PHEN.inc.zmid.edges,29,-0.71,edges (A)
+s2.PHEN.inc.zmid.edges,30,-0.7,edges (A)
+s2.PHEN.inc.zmid.edges,31,-0.69,edges (A)
+s2.PHEN.inc.zmid.edges,32,-0.6799999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,33,-0.6699999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,34,-0.6599999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,35,-0.6499999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,36,-0.64,edges (A)
+s2.PHEN.inc.zmid.edges,37,-0.63,edges (A)
+s2.PHEN.inc.zmid.edges,38,-0.62,edges (A)
+s2.PHEN.inc.zmid.edges,39,-0.61,edges (A)
+s2.PHEN.inc.zmid.edges,40,-0.6,edges (A)
+s2.PHEN.inc.zmid.edges,41,-0.59,edges (A)
+s2.PHEN.inc.zmid.edges,42,-0.5800000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,43,-0.5700000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,44,-0.56,edges (A)
+s2.PHEN.inc.zmid.edges,45,-0.55,edges (A)
+s2.PHEN.inc.zmid.edges,46,-0.54,edges (A)
+s2.PHEN.inc.zmid.edges,47,-0.53,edges (A)
+s2.PHEN.inc.zmid.edges,48,-0.52,edges (A)
+s2.PHEN.inc.zmid.edges,49,-0.51,edges (A)
+s2.PHEN.inc.zmid.edges,50,-0.5,edges (A)
+s2.PHEN.inc.zmid.edges,51,-0.49,edges (A)
+s2.PHEN.inc.zmid.edges,52,-0.48,edges (A)
+s2.PHEN.inc.zmid.edges,53,-0.47,edges (A)
+s2.PHEN.inc.zmid.edges,54,-0.45999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,55,-0.44999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,56,-0.43999999999999995,edges (A)
+s2.PHEN.inc.zmid.edges,57,-0.42999999999999994,edges (A)
+s2.PHEN.inc.zmid.edges,58,-0.42000000000000004,edges (A)
+s2.PHEN.inc.zmid.edges,59,-0.41000000000000003,edges (A)
+s2.PHEN.inc.zmid.edges,60,-0.4,edges (A)
+s2.PHEN.inc.zmid.edges,61,-0.39,edges (A)
+s2.PHEN.inc.zmid.edges,62,-0.38,edges (A)
+s2.PHEN.inc.zmid.edges,63,-0.37,edges (A)
+s2.PHEN.inc.zmid.edges,64,-0.36,edges (A)
+s2.PHEN.inc.zmid.edges,65,-0.35,edges (A)
+s2.PHEN.inc.zmid.edges,66,-0.33999999999999997,edges (A)
+s2.PHEN.inc.zmid.edges,67,-0.32999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,68,-0.31999999999999995,edges (A)
+s2.PHEN.inc.zmid.edges,69,-0.30999999999999994,edges (A)
+s2.PHEN.inc.zmid.edges,70,-0.29999999999999993,edges (A)
+s2.PHEN.inc.zmid.edges,71,-0.29000000000000004,edges (A)
+s2.PHEN.inc.zmid.edges,72,-0.28,edges (A)
+s2.PHEN.inc.zmid.edges,73,-0.27,edges (A)
+s2.PHEN.inc.zmid.edges,74,-0.26,edges (A)
+s2.PHEN.inc.zmid.edges,75,-0.25,edges (A)
+s2.PHEN.inc.zmid.edges,76,-0.24,edges (A)
+s2.PHEN.inc.zmid.edges,77,-0.22999999999999998,edges (A)
+s2.PHEN.inc.zmid.edges,78,-0.21999999999999997,edges (A)
+s2.PHEN.inc.zmid.edges,79,-0.20999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,80,-0.19999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,81,-0.18999999999999995,edges (A)
+s2.PHEN.inc.zmid.edges,82,-0.17999999999999994,edges (A)
+s2.PHEN.inc.zmid.edges,83,-0.16999999999999993,edges (A)
+s2.PHEN.inc.zmid.edges,84,-0.16000000000000003,edges (A)
+s2.PHEN.inc.zmid.edges,85,-0.15000000000000002,edges (A)
+s2.PHEN.inc.zmid.edges,86,-0.14,edges (A)
+s2.PHEN.inc.zmid.edges,87,-0.13,edges (A)
+s2.PHEN.inc.zmid.edges,88,-0.12,edges (A)
+s2.PHEN.inc.zmid.edges,89,-0.10999999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,90,-0.09999999999999998,edges (A)
+s2.PHEN.inc.zmid.edges,91,-0.08999999999999997,edges (A)
+s2.PHEN.inc.zmid.edges,92,-0.07999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,93,-0.06999999999999995,edges (A)
+s2.PHEN.inc.zmid.edges,94,-0.05999999999999994,edges (A)
+s2.PHEN.inc.zmid.edges,95,-0.04999999999999993,edges (A)
+s2.PHEN.inc.zmid.edges,96,-0.040000000000000036,edges (A)
+s2.PHEN.inc.zmid.edges,97,-0.030000000000000027,edges (A)
+s2.PHEN.inc.zmid.edges,98,-0.020000000000000018,edges (A)
+s2.PHEN.inc.zmid.edges,99,-0.010000000000000009,edges (A)
+s2.PHEN.inc.zmid.edges,100,0.0,edges (A)
+s2.PHEN.inc.zmid.edges,101,0.010000000000000009,edges (A)
+s2.PHEN.inc.zmid.edges,102,0.020000000000000018,edges (A)
+s2.PHEN.inc.zmid.edges,103,0.030000000000000027,edges (A)
+s2.PHEN.inc.zmid.edges,104,0.040000000000000036,edges (A)
+s2.PHEN.inc.zmid.edges,105,0.050000000000000044,edges (A)
+s2.PHEN.inc.zmid.edges,106,0.06000000000000005,edges (A)
+s2.PHEN.inc.zmid.edges,107,0.07000000000000006,edges (A)
+s2.PHEN.inc.zmid.edges,108,0.08000000000000007,edges (A)
+s2.PHEN.inc.zmid.edges,109,0.09000000000000008,edges (A)
+s2.PHEN.inc.zmid.edges,110,0.10000000000000009,edges (A)
+s2.PHEN.inc.zmid.edges,111,0.1100000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,112,0.1200000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,113,0.13000000000000012,edges (A)
+s2.PHEN.inc.zmid.edges,114,0.14000000000000012,edges (A)
+s2.PHEN.inc.zmid.edges,115,0.15000000000000013,edges (A)
+s2.PHEN.inc.zmid.edges,116,0.15999999999999992,edges (A)
+s2.PHEN.inc.zmid.edges,117,0.16999999999999993,edges (A)
+s2.PHEN.inc.zmid.edges,118,0.17999999999999994,edges (A)
+s2.PHEN.inc.zmid.edges,119,0.18999999999999995,edges (A)
+s2.PHEN.inc.zmid.edges,120,0.19999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,121,0.20999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,122,0.21999999999999997,edges (A)
+s2.PHEN.inc.zmid.edges,123,0.22999999999999998,edges (A)
+s2.PHEN.inc.zmid.edges,124,0.24,edges (A)
+s2.PHEN.inc.zmid.edges,125,0.25,edges (A)
+s2.PHEN.inc.zmid.edges,126,0.26,edges (A)
+s2.PHEN.inc.zmid.edges,127,0.27,edges (A)
+s2.PHEN.inc.zmid.edges,128,0.28,edges (A)
+s2.PHEN.inc.zmid.edges,129,0.29000000000000004,edges (A)
+s2.PHEN.inc.zmid.edges,130,0.30000000000000004,edges (A)
+s2.PHEN.inc.zmid.edges,131,0.31000000000000005,edges (A)
+s2.PHEN.inc.zmid.edges,132,0.32000000000000006,edges (A)
+s2.PHEN.inc.zmid.edges,133,0.33000000000000007,edges (A)
+s2.PHEN.inc.zmid.edges,134,0.3400000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,135,0.3500000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,136,0.3600000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,137,0.3700000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,138,0.3800000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,139,0.3900000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,140,0.40000000000000013,edges (A)
+s2.PHEN.inc.zmid.edges,141,0.4099999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,142,0.41999999999999993,edges (A)
+s2.PHEN.inc.zmid.edges,143,0.42999999999999994,edges (A)
+s2.PHEN.inc.zmid.edges,144,0.43999999999999995,edges (A)
+s2.PHEN.inc.zmid.edges,145,0.44999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,146,0.45999999999999996,edges (A)
+s2.PHEN.inc.zmid.edges,147,0.47,edges (A)
+s2.PHEN.inc.zmid.edges,148,0.48,edges (A)
+s2.PHEN.inc.zmid.edges,149,0.49,edges (A)
+s2.PHEN.inc.zmid.edges,150,0.5,edges (A)
+s2.PHEN.inc.zmid.edges,151,0.51,edges (A)
+s2.PHEN.inc.zmid.edges,152,0.52,edges (A)
+s2.PHEN.inc.zmid.edges,153,0.53,edges (A)
+s2.PHEN.inc.zmid.edges,154,0.54,edges (A)
+s2.PHEN.inc.zmid.edges,155,0.55,edges (A)
+s2.PHEN.inc.zmid.edges,156,0.56,edges (A)
+s2.PHEN.inc.zmid.edges,157,0.5700000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,158,0.5800000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,159,0.5900000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,160,0.6000000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,161,0.6100000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,162,0.6200000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,163,0.6300000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,164,0.6400000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,165,0.6500000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,166,0.6600000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,167,0.6699999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,168,0.6799999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,169,0.69,edges (A)
+s2.PHEN.inc.zmid.edges,170,0.7,edges (A)
+s2.PHEN.inc.zmid.edges,171,0.71,edges (A)
+s2.PHEN.inc.zmid.edges,172,0.72,edges (A)
+s2.PHEN.inc.zmid.edges,173,0.73,edges (A)
+s2.PHEN.inc.zmid.edges,174,0.74,edges (A)
+s2.PHEN.inc.zmid.edges,175,0.75,edges (A)
+s2.PHEN.inc.zmid.edges,176,0.76,edges (A)
+s2.PHEN.inc.zmid.edges,177,0.77,edges (A)
+s2.PHEN.inc.zmid.edges,178,0.78,edges (A)
+s2.PHEN.inc.zmid.edges,179,0.79,edges (A)
+s2.PHEN.inc.zmid.edges,180,0.8,edges (A)
+s2.PHEN.inc.zmid.edges,181,0.81,edges (A)
+s2.PHEN.inc.zmid.edges,182,0.8200000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,183,0.8300000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,184,0.8400000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,185,0.8500000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,186,0.8600000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,187,0.8700000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,188,0.8800000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,189,0.8900000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,190,0.9000000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,191,0.9100000000000001,edges (A)
+s2.PHEN.inc.zmid.edges,192,0.9199999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,193,0.9299999999999999,edges (A)
+s2.PHEN.inc.zmid.edges,194,0.94,edges (A)
+s2.PHEN.inc.zmid.edges,195,0.95,edges (A)
+s2.PHEN.inc.zmid.edges,196,0.96,edges (A)
+s2.PHEN.inc.zmid.edges,197,0.97,edges (A)
+s2.PHEN.inc.zmid.edges,198,0.98,edges (A)
+s2.PHEN.inc.zmid.edges,199,0.99,edges (A)
+s2.PHEN.inc.zmid.edges,200,1.0,edges (A)
+s2.PHEN.inc.zmid.counts,0,0,counts
+s2.PHEN.inc.zmid.counts,1,0,counts
+s2.PHEN.inc.zmid.counts,2,0,counts
+s2.PHEN.inc.zmid.counts,3,0,counts
+s2.PHEN.inc.zmid.counts,4,0,counts
+s2.PHEN.inc.zmid.counts,5,0,counts
+s2.PHEN.inc.zmid.counts,6,0,counts
+s2.PHEN.inc.zmid.counts,7,0,counts
+s2.PHEN.inc.zmid.counts,8,0,counts
+s2.PHEN.inc.zmid.counts,9,0,counts
+s2.PHEN.inc.zmid.counts,10,0,counts
+s2.PHEN.inc.zmid.counts,11,0,counts
+s2.PHEN.inc.zmid.counts,12,0,counts
+s2.PHEN.inc.zmid.counts,13,0,counts
+s2.PHEN.inc.zmid.counts,14,0,counts
+s2.PHEN.inc.zmid.counts,15,0,counts
+s2.PHEN.inc.zmid.counts,16,0,counts
+s2.PHEN.inc.zmid.counts,17,0,counts
+s2.PHEN.inc.zmid.counts,18,0,counts
+s2.PHEN.inc.zmid.counts,19,0,counts
+s2.PHEN.inc.zmid.counts,20,0,counts
+s2.PHEN.inc.zmid.counts,21,0,counts
+s2.PHEN.inc.zmid.counts,22,0,counts
+s2.PHEN.inc.zmid.counts,23,0,counts
+s2.PHEN.inc.zmid.counts,24,0,counts
+s2.PHEN.inc.zmid.counts,25,0,counts
+s2.PHEN.inc.zmid.counts,26,0,counts
+s2.PHEN.inc.zmid.counts,27,0,counts
+s2.PHEN.inc.zmid.counts,28,0,counts
+s2.PHEN.inc.zmid.counts,29,0,counts
+s2.PHEN.inc.zmid.counts,30,0,counts
+s2.PHEN.inc.zmid.counts,31,0,counts
+s2.PHEN.inc.zmid.counts,32,0,counts
+s2.PHEN.inc.zmid.counts,33,0,counts
+s2.PHEN.inc.zmid.counts,34,0,counts
+s2.PHEN.inc.zmid.counts,35,0,counts
+s2.PHEN.inc.zmid.counts,36,0,counts
+s2.PHEN.inc.zmid.counts,37,0,counts
+s2.PHEN.inc.zmid.counts,38,0,counts
+s2.PHEN.inc.zmid.counts,39,0,counts
+s2.PHEN.inc.zmid.counts,40,0,counts
+s2.PHEN.inc.zmid.counts,41,0,counts
+s2.PHEN.inc.zmid.counts,42,0,counts
+s2.PHEN.inc.zmid.counts,43,0,counts
+s2.PHEN.inc.zmid.counts,44,0,counts
+s2.PHEN.inc.zmid.counts,45,0,counts
+s2.PHEN.inc.zmid.counts,46,0,counts
+s2.PHEN.inc.zmid.counts,47,0,counts
+s2.PHEN.inc.zmid.counts,48,0,counts
+s2.PHEN.inc.zmid.counts,49,0,counts
+s2.PHEN.inc.zmid.counts,50,0,counts
+s2.PHEN.inc.zmid.counts,51,0,counts
+s2.PHEN.inc.zmid.counts,52,0,counts
+s2.PHEN.inc.zmid.counts,53,0,counts
+s2.PHEN.inc.zmid.counts,54,0,counts
+s2.PHEN.inc.zmid.counts,55,0,counts
+s2.PHEN.inc.zmid.counts,56,0,counts
+s2.PHEN.inc.zmid.counts,57,0,counts
+s2.PHEN.inc.zmid.counts,58,0,counts
+s2.PHEN.inc.zmid.counts,59,0,counts
+s2.PHEN.inc.zmid.counts,60,0,counts
+s2.PHEN.inc.zmid.counts,61,0,counts
+s2.PHEN.inc.zmid.counts,62,0,counts
+s2.PHEN.inc.zmid.counts,63,0,counts
+s2.PHEN.inc.zmid.counts,64,0,counts
+s2.PHEN.inc.zmid.counts,65,1,counts
+s2.PHEN.inc.zmid.counts,66,2,counts
+s2.PHEN.inc.zmid.counts,67,1,counts
+s2.PHEN.inc.zmid.counts,68,6,counts
+s2.PHEN.inc.zmid.counts,69,7,counts
+s2.PHEN.inc.zmid.counts,70,11,counts
+s2.PHEN.inc.zmid.counts,71,21,counts
+s2.PHEN.inc.zmid.counts,72,42,counts
+s2.PHEN.inc.zmid.counts,73,71,counts
+s2.PHEN.inc.zmid.counts,74,108,counts
+s2.PHEN.inc.zmid.counts,75,187,counts
+s2.PHEN.inc.zmid.counts,76,256,counts
+s2.PHEN.inc.zmid.counts,77,422,counts
+s2.PHEN.inc.zmid.counts,78,628,counts
+s2.PHEN.inc.zmid.counts,79,910,counts
+s2.PHEN.inc.zmid.counts,80,1435,counts
+s2.PHEN.inc.zmid.counts,81,2018,counts
+s2.PHEN.inc.zmid.counts,82,3067,counts
+s2.PHEN.inc.zmid.counts,83,4072,counts
+s2.PHEN.inc.zmid.counts,84,5857,counts
+s2.PHEN.inc.zmid.counts,85,7596,counts
+s2.PHEN.inc.zmid.counts,86,10606,counts
+s2.PHEN.inc.zmid.counts,87,13344,counts
+s2.PHEN.inc.zmid.counts,88,17329,counts
+s2.PHEN.inc.zmid.counts,89,21431,counts
+s2.PHEN.inc.zmid.counts,90,27720,counts
+s2.PHEN.inc.zmid.counts,91,31517,counts
+s2.PHEN.inc.zmid.counts,92,38937,counts
+s2.PHEN.inc.zmid.counts,93,43108,counts
+s2.PHEN.inc.zmid.counts,94,51250,counts
+s2.PHEN.inc.zmid.counts,95,54886,counts
+s2.PHEN.inc.zmid.counts,96,61728,counts
+s2.PHEN.inc.zmid.counts,97,63647,counts
+s2.PHEN.inc.zmid.counts,98,68849,counts
+s2.PHEN.inc.zmid.counts,99,67640,counts
+s2.PHEN.inc.zmid.counts,100,70269,counts
+s2.PHEN.inc.zmid.counts,101,69281,counts
+s2.PHEN.inc.zmid.counts,102,63084,counts
+s2.PHEN.inc.zmid.counts,103,61869,counts
+s2.PHEN.inc.zmid.counts,104,54575,counts
+s2.PHEN.inc.zmid.counts,105,51329,counts
+s2.PHEN.inc.zmid.counts,106,43553,counts
+s2.PHEN.inc.zmid.counts,107,38717,counts
+s2.PHEN.inc.zmid.counts,108,31786,counts
+s2.PHEN.inc.zmid.counts,109,27285,counts
+s2.PHEN.inc.zmid.counts,110,21259,counts
+s2.PHEN.inc.zmid.counts,111,17640,counts
+s2.PHEN.inc.zmid.counts,112,13179,counts
+s2.PHEN.inc.zmid.counts,113,10607,counts
+s2.PHEN.inc.zmid.counts,114,7689,counts
+s2.PHEN.inc.zmid.counts,115,5907,counts
+s2.PHEN.inc.zmid.counts,116,4016,counts
+s2.PHEN.inc.zmid.counts,117,3015,counts
+s2.PHEN.inc.zmid.counts,118,1999,counts
+s2.PHEN.inc.zmid.counts,119,1447,counts
+s2.PHEN.inc.zmid.counts,120,941,counts
+s2.PHEN.inc.zmid.counts,121,687,counts
+s2.PHEN.inc.zmid.counts,122,391,counts
+s2.PHEN.inc.zmid.counts,123,295,counts
+s2.PHEN.inc.zmid.counts,124,183,counts
+s2.PHEN.inc.zmid.counts,125,101,counts
+s2.PHEN.inc.zmid.counts,126,63,counts
+s2.PHEN.inc.zmid.counts,127,47,counts
+s2.PHEN.inc.zmid.counts,128,35,counts
+s2.PHEN.inc.zmid.counts,129,24,counts
+s2.PHEN.inc.zmid.counts,130,10,counts
+s2.PHEN.inc.zmid.counts,131,6,counts
+s2.PHEN.inc.zmid.counts,132,1,counts
+s2.PHEN.inc.zmid.counts,133,0,counts
+s2.PHEN.inc.zmid.counts,134,0,counts
+s2.PHEN.inc.zmid.counts,135,0,counts
+s2.PHEN.inc.zmid.counts,136,0,counts
+s2.PHEN.inc.zmid.counts,137,0,counts
+s2.PHEN.inc.zmid.counts,138,0,counts
+s2.PHEN.inc.zmid.counts,139,0,counts
+s2.PHEN.inc.zmid.counts,140,0,counts
+s2.PHEN.inc.zmid.counts,141,0,counts
+s2.PHEN.inc.zmid.counts,142,0,counts
+s2.PHEN.inc.zmid.counts,143,0,counts
+s2.PHEN.inc.zmid.counts,144,0,counts
+s2.PHEN.inc.zmid.counts,145,0,counts
+s2.PHEN.inc.zmid.counts,146,0,counts
+s2.PHEN.inc.zmid.counts,147,0,counts
+s2.PHEN.inc.zmid.counts,148,0,counts
+s2.PHEN.inc.zmid.counts,149,0,counts
+s2.PHEN.inc.zmid.counts,150,0,counts
+s2.PHEN.inc.zmid.counts,151,0,counts
+s2.PHEN.inc.zmid.counts,152,0,counts
+s2.PHEN.inc.zmid.counts,153,0,counts
+s2.PHEN.inc.zmid.counts,154,0,counts
+s2.PHEN.inc.zmid.counts,155,0,counts
+s2.PHEN.inc.zmid.counts,156,0,counts
+s2.PHEN.inc.zmid.counts,157,0,counts
+s2.PHEN.inc.zmid.counts,158,0,counts
+s2.PHEN.inc.zmid.counts,159,0,counts
+s2.PHEN.inc.zmid.counts,160,0,counts
+s2.PHEN.inc.zmid.counts,161,0,counts
+s2.PHEN.inc.zmid.counts,162,0,counts
+s2.PHEN.inc.zmid.counts,163,0,counts
+s2.PHEN.inc.zmid.counts,164,0,counts
+s2.PHEN.inc.zmid.counts,165,0,counts
+s2.PHEN.inc.zmid.counts,166,0,counts
+s2.PHEN.inc.zmid.counts,167,0,counts
+s2.PHEN.inc.zmid.counts,168,0,counts
+s2.PHEN.inc.zmid.counts,169,0,counts
+s2.PHEN.inc.zmid.counts,170,0,counts
+s2.PHEN.inc.zmid.counts,171,0,counts
+s2.PHEN.inc.zmid.counts,172,0,counts
+s2.PHEN.inc.zmid.counts,173,0,counts
+s2.PHEN.inc.zmid.counts,174,0,counts
+s2.PHEN.inc.zmid.counts,175,0,counts
+s2.PHEN.inc.zmid.counts,176,0,counts
+s2.PHEN.inc.zmid.counts,177,0,counts
+s2.PHEN.inc.zmid.counts,178,0,counts
+s2.PHEN.inc.zmid.counts,179,0,counts
+s2.PHEN.inc.zmid.counts,180,0,counts
+s2.PHEN.inc.zmid.counts,181,0,counts
+s2.PHEN.inc.zmid.counts,182,0,counts
+s2.PHEN.inc.zmid.counts,183,0,counts
+s2.PHEN.inc.zmid.counts,184,0,counts
+s2.PHEN.inc.zmid.counts,185,0,counts
+s2.PHEN.inc.zmid.counts,186,0,counts
+s2.PHEN.inc.zmid.counts,187,0,counts
+s2.PHEN.inc.zmid.counts,188,0,counts
+s2.PHEN.inc.zmid.counts,189,0,counts
+s2.PHEN.inc.zmid.counts,190,0,counts
+s2.PHEN.inc.zmid.counts,191,0,counts
+s2.PHEN.inc.zmid.counts,192,0,counts
+s2.PHEN.inc.zmid.counts,193,0,counts
+s2.PHEN.inc.zmid.counts,194,0,counts
+s2.PHEN.inc.zmid.counts,195,0,counts
+s2.PHEN.inc.zmid.counts,196,0,counts
+s2.PHEN.inc.zmid.counts,197,0,counts
+s2.PHEN.inc.zmid.counts,198,0,counts
+s2.PHEN.inc.zmid.counts,199,0,counts
+s2.PHEN.inc.zmid.sd_A,0,0.0696893163725532,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.zmid.sd_A,1,0.069636091308093,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.zmid.sd_A,2,0.06926188785938676,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.zmid.sd_A,3,0.06998037130227469,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.zmid.sd_A,4,0.06961443181669853,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.zmid.sd_A,5,0.06939068164500885,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.solute_depth.edges,0,-3.0,edges (A)
+s2.PHEN.inc.solute_depth.edges,1,-2.975,edges (A)
+s2.PHEN.inc.solute_depth.edges,2,-2.95,edges (A)
+s2.PHEN.inc.solute_depth.edges,3,-2.925,edges (A)
+s2.PHEN.inc.solute_depth.edges,4,-2.9,edges (A)
+s2.PHEN.inc.solute_depth.edges,5,-2.875,edges (A)
+s2.PHEN.inc.solute_depth.edges,6,-2.85,edges (A)
+s2.PHEN.inc.solute_depth.edges,7,-2.825,edges (A)
+s2.PHEN.inc.solute_depth.edges,8,-2.8,edges (A)
+s2.PHEN.inc.solute_depth.edges,9,-2.775,edges (A)
+s2.PHEN.inc.solute_depth.edges,10,-2.75,edges (A)
+s2.PHEN.inc.solute_depth.edges,11,-2.725,edges (A)
+s2.PHEN.inc.solute_depth.edges,12,-2.7,edges (A)
+s2.PHEN.inc.solute_depth.edges,13,-2.675,edges (A)
+s2.PHEN.inc.solute_depth.edges,14,-2.65,edges (A)
+s2.PHEN.inc.solute_depth.edges,15,-2.625,edges (A)
+s2.PHEN.inc.solute_depth.edges,16,-2.6,edges (A)
+s2.PHEN.inc.solute_depth.edges,17,-2.575,edges (A)
+s2.PHEN.inc.solute_depth.edges,18,-2.55,edges (A)
+s2.PHEN.inc.solute_depth.edges,19,-2.525,edges (A)
+s2.PHEN.inc.solute_depth.edges,20,-2.5,edges (A)
+s2.PHEN.inc.solute_depth.edges,21,-2.475,edges (A)
+s2.PHEN.inc.solute_depth.edges,22,-2.45,edges (A)
+s2.PHEN.inc.solute_depth.edges,23,-2.425,edges (A)
+s2.PHEN.inc.solute_depth.edges,24,-2.4,edges (A)
+s2.PHEN.inc.solute_depth.edges,25,-2.375,edges (A)
+s2.PHEN.inc.solute_depth.edges,26,-2.35,edges (A)
+s2.PHEN.inc.solute_depth.edges,27,-2.325,edges (A)
+s2.PHEN.inc.solute_depth.edges,28,-2.3,edges (A)
+s2.PHEN.inc.solute_depth.edges,29,-2.275,edges (A)
+s2.PHEN.inc.solute_depth.edges,30,-2.25,edges (A)
+s2.PHEN.inc.solute_depth.edges,31,-2.225,edges (A)
+s2.PHEN.inc.solute_depth.edges,32,-2.2,edges (A)
+s2.PHEN.inc.solute_depth.edges,33,-2.175,edges (A)
+s2.PHEN.inc.solute_depth.edges,34,-2.15,edges (A)
+s2.PHEN.inc.solute_depth.edges,35,-2.125,edges (A)
+s2.PHEN.inc.solute_depth.edges,36,-2.1,edges (A)
+s2.PHEN.inc.solute_depth.edges,37,-2.075,edges (A)
+s2.PHEN.inc.solute_depth.edges,38,-2.05,edges (A)
+s2.PHEN.inc.solute_depth.edges,39,-2.025,edges (A)
+s2.PHEN.inc.solute_depth.edges,40,-2.0,edges (A)
+s2.PHEN.inc.solute_depth.edges,41,-1.9749999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,42,-1.95,edges (A)
+s2.PHEN.inc.solute_depth.edges,43,-1.925,edges (A)
+s2.PHEN.inc.solute_depth.edges,44,-1.9,edges (A)
+s2.PHEN.inc.solute_depth.edges,45,-1.875,edges (A)
+s2.PHEN.inc.solute_depth.edges,46,-1.8499999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,47,-1.825,edges (A)
+s2.PHEN.inc.solute_depth.edges,48,-1.7999999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,49,-1.775,edges (A)
+s2.PHEN.inc.solute_depth.edges,50,-1.75,edges (A)
+s2.PHEN.inc.solute_depth.edges,51,-1.7249999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,52,-1.7,edges (A)
+s2.PHEN.inc.solute_depth.edges,53,-1.6749999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,54,-1.65,edges (A)
+s2.PHEN.inc.solute_depth.edges,55,-1.625,edges (A)
+s2.PHEN.inc.solute_depth.edges,56,-1.5999999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,57,-1.575,edges (A)
+s2.PHEN.inc.solute_depth.edges,58,-1.5499999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,59,-1.525,edges (A)
+s2.PHEN.inc.solute_depth.edges,60,-1.5,edges (A)
+s2.PHEN.inc.solute_depth.edges,61,-1.4749999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,62,-1.45,edges (A)
+s2.PHEN.inc.solute_depth.edges,63,-1.4249999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,64,-1.4,edges (A)
+s2.PHEN.inc.solute_depth.edges,65,-1.375,edges (A)
+s2.PHEN.inc.solute_depth.edges,66,-1.3499999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,67,-1.325,edges (A)
+s2.PHEN.inc.solute_depth.edges,68,-1.2999999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,69,-1.275,edges (A)
+s2.PHEN.inc.solute_depth.edges,70,-1.25,edges (A)
+s2.PHEN.inc.solute_depth.edges,71,-1.2249999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,72,-1.2,edges (A)
+s2.PHEN.inc.solute_depth.edges,73,-1.1749999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,74,-1.15,edges (A)
+s2.PHEN.inc.solute_depth.edges,75,-1.125,edges (A)
+s2.PHEN.inc.solute_depth.edges,76,-1.0999999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,77,-1.075,edges (A)
+s2.PHEN.inc.solute_depth.edges,78,-1.0499999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,79,-1.025,edges (A)
+s2.PHEN.inc.solute_depth.edges,80,-1.0,edges (A)
+s2.PHEN.inc.solute_depth.edges,81,-0.9750000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,82,-0.9499999999999997,edges (A)
+s2.PHEN.inc.solute_depth.edges,83,-0.9249999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,84,-0.8999999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,85,-0.875,edges (A)
+s2.PHEN.inc.solute_depth.edges,86,-0.8500000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,87,-0.8249999999999997,edges (A)
+s2.PHEN.inc.solute_depth.edges,88,-0.7999999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,89,-0.7749999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,90,-0.75,edges (A)
+s2.PHEN.inc.solute_depth.edges,91,-0.7250000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,92,-0.6999999999999997,edges (A)
+s2.PHEN.inc.solute_depth.edges,93,-0.6749999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,94,-0.6499999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,95,-0.625,edges (A)
+s2.PHEN.inc.solute_depth.edges,96,-0.5999999999999996,edges (A)
+s2.PHEN.inc.solute_depth.edges,97,-0.5749999999999997,edges (A)
+s2.PHEN.inc.solute_depth.edges,98,-0.5499999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,99,-0.5249999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,100,-0.5,edges (A)
+s2.PHEN.inc.solute_depth.edges,101,-0.47499999999999964,edges (A)
+s2.PHEN.inc.solute_depth.edges,102,-0.44999999999999973,edges (A)
+s2.PHEN.inc.solute_depth.edges,103,-0.4249999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,104,-0.3999999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,105,-0.375,edges (A)
+s2.PHEN.inc.solute_depth.edges,106,-0.34999999999999964,edges (A)
+s2.PHEN.inc.solute_depth.edges,107,-0.32499999999999973,edges (A)
+s2.PHEN.inc.solute_depth.edges,108,-0.2999999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,109,-0.2749999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,110,-0.25,edges (A)
+s2.PHEN.inc.solute_depth.edges,111,-0.22499999999999964,edges (A)
+s2.PHEN.inc.solute_depth.edges,112,-0.19999999999999973,edges (A)
+s2.PHEN.inc.solute_depth.edges,113,-0.17499999999999982,edges (A)
+s2.PHEN.inc.solute_depth.edges,114,-0.1499999999999999,edges (A)
+s2.PHEN.inc.solute_depth.edges,115,-0.125,edges (A)
+s2.PHEN.inc.solute_depth.edges,116,-0.09999999999999964,edges (A)
+s2.PHEN.inc.solute_depth.edges,117,-0.07499999999999973,edges (A)
+s2.PHEN.inc.solute_depth.edges,118,-0.04999999999999982,edges (A)
+s2.PHEN.inc.solute_depth.edges,119,-0.02499999999999991,edges (A)
+s2.PHEN.inc.solute_depth.edges,120,0.0,edges (A)
+s2.PHEN.inc.solute_depth.edges,121,0.025000000000000355,edges (A)
+s2.PHEN.inc.solute_depth.edges,122,0.050000000000000266,edges (A)
+s2.PHEN.inc.solute_depth.edges,123,0.07500000000000018,edges (A)
+s2.PHEN.inc.solute_depth.edges,124,0.10000000000000009,edges (A)
+s2.PHEN.inc.solute_depth.edges,125,0.125,edges (A)
+s2.PHEN.inc.solute_depth.edges,126,0.15000000000000036,edges (A)
+s2.PHEN.inc.solute_depth.edges,127,0.17500000000000027,edges (A)
+s2.PHEN.inc.solute_depth.edges,128,0.20000000000000018,edges (A)
+s2.PHEN.inc.solute_depth.edges,129,0.2250000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,130,0.25,edges (A)
+s2.PHEN.inc.solute_depth.edges,131,0.27500000000000036,edges (A)
+s2.PHEN.inc.solute_depth.edges,132,0.30000000000000027,edges (A)
+s2.PHEN.inc.solute_depth.edges,133,0.3250000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,134,0.3500000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,135,0.375,edges (A)
+s2.PHEN.inc.solute_depth.edges,136,0.40000000000000036,edges (A)
+s2.PHEN.inc.solute_depth.edges,137,0.42500000000000027,edges (A)
+s2.PHEN.inc.solute_depth.edges,138,0.4500000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,139,0.4750000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,140,0.5,edges (A)
+s2.PHEN.inc.solute_depth.edges,141,0.5250000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,142,0.5500000000000003,edges (A)
+s2.PHEN.inc.solute_depth.edges,143,0.5750000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,144,0.6000000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,145,0.625,edges (A)
+s2.PHEN.inc.solute_depth.edges,146,0.6500000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,147,0.6750000000000003,edges (A)
+s2.PHEN.inc.solute_depth.edges,148,0.7000000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,149,0.7250000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,150,0.75,edges (A)
+s2.PHEN.inc.solute_depth.edges,151,0.7750000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,152,0.8000000000000003,edges (A)
+s2.PHEN.inc.solute_depth.edges,153,0.8250000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,154,0.8500000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,155,0.875,edges (A)
+s2.PHEN.inc.solute_depth.edges,156,0.9000000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,157,0.9250000000000003,edges (A)
+s2.PHEN.inc.solute_depth.edges,158,0.9500000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,159,0.9750000000000001,edges (A)
+s2.PHEN.inc.solute_depth.edges,160,1.0,edges (A)
+s2.PHEN.inc.solute_depth.edges,161,1.0250000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,162,1.0499999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,163,1.0750000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,164,1.1000000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,165,1.125,edges (A)
+s2.PHEN.inc.solute_depth.edges,166,1.1500000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,167,1.1749999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,168,1.2000000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,169,1.2250000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,170,1.25,edges (A)
+s2.PHEN.inc.solute_depth.edges,171,1.2750000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,172,1.2999999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,173,1.3250000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,174,1.3500000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,175,1.375,edges (A)
+s2.PHEN.inc.solute_depth.edges,176,1.4000000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,177,1.4249999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,178,1.4500000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,179,1.4750000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,180,1.5,edges (A)
+s2.PHEN.inc.solute_depth.edges,181,1.5250000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,182,1.5499999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,183,1.5750000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,184,1.6000000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,185,1.625,edges (A)
+s2.PHEN.inc.solute_depth.edges,186,1.6500000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,187,1.6749999999999998,edges (A)
+s2.PHEN.inc.solute_depth.edges,188,1.7000000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,189,1.7250000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,190,1.75,edges (A)
+s2.PHEN.inc.solute_depth.edges,191,1.7750000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,192,1.8000000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,193,1.8250000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,194,1.8500000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,195,1.875,edges (A)
+s2.PHEN.inc.solute_depth.edges,196,1.9000000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,197,1.9250000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,198,1.9500000000000002,edges (A)
+s2.PHEN.inc.solute_depth.edges,199,1.9750000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,200,2.0,edges (A)
+s2.PHEN.inc.solute_depth.edges,201,2.0250000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,202,2.0500000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,203,2.075,edges (A)
+s2.PHEN.inc.solute_depth.edges,204,2.1000000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,205,2.125,edges (A)
+s2.PHEN.inc.solute_depth.edges,206,2.1500000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,207,2.1750000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,208,2.2,edges (A)
+s2.PHEN.inc.solute_depth.edges,209,2.2250000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,210,2.25,edges (A)
+s2.PHEN.inc.solute_depth.edges,211,2.2750000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,212,2.3000000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,213,2.325,edges (A)
+s2.PHEN.inc.solute_depth.edges,214,2.3500000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,215,2.375,edges (A)
+s2.PHEN.inc.solute_depth.edges,216,2.4000000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,217,2.4250000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,218,2.45,edges (A)
+s2.PHEN.inc.solute_depth.edges,219,2.4750000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,220,2.5,edges (A)
+s2.PHEN.inc.solute_depth.edges,221,2.5250000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,222,2.5500000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,223,2.575,edges (A)
+s2.PHEN.inc.solute_depth.edges,224,2.6000000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,225,2.625,edges (A)
+s2.PHEN.inc.solute_depth.edges,226,2.6500000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,227,2.6750000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,228,2.7,edges (A)
+s2.PHEN.inc.solute_depth.edges,229,2.7250000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,230,2.75,edges (A)
+s2.PHEN.inc.solute_depth.edges,231,2.7750000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,232,2.8000000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,233,2.825,edges (A)
+s2.PHEN.inc.solute_depth.edges,234,2.8500000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,235,2.875,edges (A)
+s2.PHEN.inc.solute_depth.edges,236,2.9000000000000004,edges (A)
+s2.PHEN.inc.solute_depth.edges,237,2.9250000000000007,edges (A)
+s2.PHEN.inc.solute_depth.edges,238,2.95,edges (A)
+s2.PHEN.inc.solute_depth.edges,239,2.9750000000000005,edges (A)
+s2.PHEN.inc.solute_depth.edges,240,3.0,edges (A)
+s2.PHEN.inc.solute_depth.counts,0,212,counts
+s2.PHEN.inc.solute_depth.counts,1,224,counts
+s2.PHEN.inc.solute_depth.counts,2,245,counts
+s2.PHEN.inc.solute_depth.counts,3,269,counts
+s2.PHEN.inc.solute_depth.counts,4,302,counts
+s2.PHEN.inc.solute_depth.counts,5,396,counts
+s2.PHEN.inc.solute_depth.counts,6,416,counts
+s2.PHEN.inc.solute_depth.counts,7,397,counts
+s2.PHEN.inc.solute_depth.counts,8,457,counts
+s2.PHEN.inc.solute_depth.counts,9,558,counts
+s2.PHEN.inc.solute_depth.counts,10,565,counts
+s2.PHEN.inc.solute_depth.counts,11,647,counts
+s2.PHEN.inc.solute_depth.counts,12,710,counts
+s2.PHEN.inc.solute_depth.counts,13,784,counts
+s2.PHEN.inc.solute_depth.counts,14,845,counts
+s2.PHEN.inc.solute_depth.counts,15,998,counts
+s2.PHEN.inc.solute_depth.counts,16,1101,counts
+s2.PHEN.inc.solute_depth.counts,17,1120,counts
+s2.PHEN.inc.solute_depth.counts,18,1287,counts
+s2.PHEN.inc.solute_depth.counts,19,1437,counts
+s2.PHEN.inc.solute_depth.counts,20,1632,counts
+s2.PHEN.inc.solute_depth.counts,21,1711,counts
+s2.PHEN.inc.solute_depth.counts,22,2010,counts
+s2.PHEN.inc.solute_depth.counts,23,2184,counts
+s2.PHEN.inc.solute_depth.counts,24,2323,counts
+s2.PHEN.inc.solute_depth.counts,25,2680,counts
+s2.PHEN.inc.solute_depth.counts,26,2871,counts
+s2.PHEN.inc.solute_depth.counts,27,3244,counts
+s2.PHEN.inc.solute_depth.counts,28,3536,counts
+s2.PHEN.inc.solute_depth.counts,29,3845,counts
+s2.PHEN.inc.solute_depth.counts,30,4213,counts
+s2.PHEN.inc.solute_depth.counts,31,4743,counts
+s2.PHEN.inc.solute_depth.counts,32,5257,counts
+s2.PHEN.inc.solute_depth.counts,33,5857,counts
+s2.PHEN.inc.solute_depth.counts,34,6258,counts
+s2.PHEN.inc.solute_depth.counts,35,6959,counts
+s2.PHEN.inc.solute_depth.counts,36,7569,counts
+s2.PHEN.inc.solute_depth.counts,37,8422,counts
+s2.PHEN.inc.solute_depth.counts,38,9230,counts
+s2.PHEN.inc.solute_depth.counts,39,10278,counts
+s2.PHEN.inc.solute_depth.counts,40,11482,counts
+s2.PHEN.inc.solute_depth.counts,41,12676,counts
+s2.PHEN.inc.solute_depth.counts,42,13613,counts
+s2.PHEN.inc.solute_depth.counts,43,14970,counts
+s2.PHEN.inc.solute_depth.counts,44,16548,counts
+s2.PHEN.inc.solute_depth.counts,45,18453,counts
+s2.PHEN.inc.solute_depth.counts,46,19787,counts
+s2.PHEN.inc.solute_depth.counts,47,21990,counts
+s2.PHEN.inc.solute_depth.counts,48,24235,counts
+s2.PHEN.inc.solute_depth.counts,49,26188,counts
+s2.PHEN.inc.solute_depth.counts,50,28731,counts
+s2.PHEN.inc.solute_depth.counts,51,31687,counts
+s2.PHEN.inc.solute_depth.counts,52,35044,counts
+s2.PHEN.inc.solute_depth.counts,53,38105,counts
+s2.PHEN.inc.solute_depth.counts,54,41740,counts
+s2.PHEN.inc.solute_depth.counts,55,45823,counts
+s2.PHEN.inc.solute_depth.counts,56,50167,counts
+s2.PHEN.inc.solute_depth.counts,57,55017,counts
+s2.PHEN.inc.solute_depth.counts,58,59815,counts
+s2.PHEN.inc.solute_depth.counts,59,65710,counts
+s2.PHEN.inc.solute_depth.counts,60,71964,counts
+s2.PHEN.inc.solute_depth.counts,61,78088,counts
+s2.PHEN.inc.solute_depth.counts,62,86135,counts
+s2.PHEN.inc.solute_depth.counts,63,93133,counts
+s2.PHEN.inc.solute_depth.counts,64,101492,counts
+s2.PHEN.inc.solute_depth.counts,65,111672,counts
+s2.PHEN.inc.solute_depth.counts,66,121090,counts
+s2.PHEN.inc.solute_depth.counts,67,132144,counts
+s2.PHEN.inc.solute_depth.counts,68,143973,counts
+s2.PHEN.inc.solute_depth.counts,69,156913,counts
+s2.PHEN.inc.solute_depth.counts,70,170377,counts
+s2.PHEN.inc.solute_depth.counts,71,183351,counts
+s2.PHEN.inc.solute_depth.counts,72,200980,counts
+s2.PHEN.inc.solute_depth.counts,73,217095,counts
+s2.PHEN.inc.solute_depth.counts,74,234581,counts
+s2.PHEN.inc.solute_depth.counts,75,255466,counts
+s2.PHEN.inc.solute_depth.counts,76,276583,counts
+s2.PHEN.inc.solute_depth.counts,77,299412,counts
+s2.PHEN.inc.solute_depth.counts,78,323162,counts
+s2.PHEN.inc.solute_depth.counts,79,347664,counts
+s2.PHEN.inc.solute_depth.counts,80,377677,counts
+s2.PHEN.inc.solute_depth.counts,81,405309,counts
+s2.PHEN.inc.solute_depth.counts,82,435876,counts
+s2.PHEN.inc.solute_depth.counts,83,466223,counts
+s2.PHEN.inc.solute_depth.counts,84,501293,counts
+s2.PHEN.inc.solute_depth.counts,85,538997,counts
+s2.PHEN.inc.solute_depth.counts,86,574997,counts
+s2.PHEN.inc.solute_depth.counts,87,617516,counts
+s2.PHEN.inc.solute_depth.counts,88,657493,counts
+s2.PHEN.inc.solute_depth.counts,89,701269,counts
+s2.PHEN.inc.solute_depth.counts,90,748234,counts
+s2.PHEN.inc.solute_depth.counts,91,792136,counts
+s2.PHEN.inc.solute_depth.counts,92,845616,counts
+s2.PHEN.inc.solute_depth.counts,93,889927,counts
+s2.PHEN.inc.solute_depth.counts,94,941501,counts
+s2.PHEN.inc.solute_depth.counts,95,999225,counts
+s2.PHEN.inc.solute_depth.counts,96,1048850,counts
+s2.PHEN.inc.solute_depth.counts,97,1105548,counts
+s2.PHEN.inc.solute_depth.counts,98,1161738,counts
+s2.PHEN.inc.solute_depth.counts,99,1216850,counts
+s2.PHEN.inc.solute_depth.counts,100,1278271,counts
+s2.PHEN.inc.solute_depth.counts,101,1329986,counts
+s2.PHEN.inc.solute_depth.counts,102,1388532,counts
+s2.PHEN.inc.solute_depth.counts,103,1440672,counts
+s2.PHEN.inc.solute_depth.counts,104,1494866,counts
+s2.PHEN.inc.solute_depth.counts,105,1552764,counts
+s2.PHEN.inc.solute_depth.counts,106,1600298,counts
+s2.PHEN.inc.solute_depth.counts,107,1652524,counts
+s2.PHEN.inc.solute_depth.counts,108,1697679,counts
+s2.PHEN.inc.solute_depth.counts,109,1741011,counts
+s2.PHEN.inc.solute_depth.counts,110,1791471,counts
+s2.PHEN.inc.solute_depth.counts,111,1823697,counts
+s2.PHEN.inc.solute_depth.counts,112,1860740,counts
+s2.PHEN.inc.solute_depth.counts,113,1891460,counts
+s2.PHEN.inc.solute_depth.counts,114,1917234,counts
+s2.PHEN.inc.solute_depth.counts,115,1947091,counts
+s2.PHEN.inc.solute_depth.counts,116,1958886,counts
+s2.PHEN.inc.solute_depth.counts,117,1977734,counts
+s2.PHEN.inc.solute_depth.counts,118,1986736,counts
+s2.PHEN.inc.solute_depth.counts,119,1985394,counts
+s2.PHEN.inc.solute_depth.counts,120,1993758,counts
+s2.PHEN.inc.solute_depth.counts,121,1982102,counts
+s2.PHEN.inc.solute_depth.counts,122,1980565,counts
+s2.PHEN.inc.solute_depth.counts,123,1960685,counts
+s2.PHEN.inc.solute_depth.counts,124,1940147,counts
+s2.PHEN.inc.solute_depth.counts,125,1920614,counts
+s2.PHEN.inc.solute_depth.counts,126,1891332,counts
+s2.PHEN.inc.solute_depth.counts,127,1865358,counts
+s2.PHEN.inc.solute_depth.counts,128,1823842,counts
+s2.PHEN.inc.solute_depth.counts,129,1783484,counts
+s2.PHEN.inc.solute_depth.counts,130,1749296,counts
+s2.PHEN.inc.solute_depth.counts,131,1698408,counts
+s2.PHEN.inc.solute_depth.counts,132,1654888,counts
+s2.PHEN.inc.solute_depth.counts,133,1599655,counts
+s2.PHEN.inc.solute_depth.counts,134,1548393,counts
+s2.PHEN.inc.solute_depth.counts,135,1501073,counts
+s2.PHEN.inc.solute_depth.counts,136,1438261,counts
+s2.PHEN.inc.solute_depth.counts,137,1390444,counts
+s2.PHEN.inc.solute_depth.counts,138,1329683,counts
+s2.PHEN.inc.solute_depth.counts,139,1274095,counts
+s2.PHEN.inc.solute_depth.counts,140,1221005,counts
+s2.PHEN.inc.solute_depth.counts,141,1161950,counts
+s2.PHEN.inc.solute_depth.counts,142,1108220,counts
+s2.PHEN.inc.solute_depth.counts,143,1049200,counts
+s2.PHEN.inc.solute_depth.counts,144,997033,counts
+s2.PHEN.inc.solute_depth.counts,145,946556,counts
+s2.PHEN.inc.solute_depth.counts,146,892025,counts
+s2.PHEN.inc.solute_depth.counts,147,843364,counts
+s2.PHEN.inc.solute_depth.counts,148,794033,counts
+s2.PHEN.inc.solute_depth.counts,149,745371,counts
+s2.PHEN.inc.solute_depth.counts,150,701735,counts
+s2.PHEN.inc.solute_depth.counts,151,657474,counts
+s2.PHEN.inc.solute_depth.counts,152,615630,counts
+s2.PHEN.inc.solute_depth.counts,153,574555,counts
+s2.PHEN.inc.solute_depth.counts,154,537434,counts
+s2.PHEN.inc.solute_depth.counts,155,503567,counts
+s2.PHEN.inc.solute_depth.counts,156,466616,counts
+s2.PHEN.inc.solute_depth.counts,157,434913,counts
+s2.PHEN.inc.solute_depth.counts,158,403436,counts
+s2.PHEN.inc.solute_depth.counts,159,375090,counts
+s2.PHEN.inc.solute_depth.counts,160,349566,counts
+s2.PHEN.inc.solute_depth.counts,161,322706,counts
+s2.PHEN.inc.solute_depth.counts,162,299258,counts
+s2.PHEN.inc.solute_depth.counts,163,275358,counts
+s2.PHEN.inc.solute_depth.counts,164,254188,counts
+s2.PHEN.inc.solute_depth.counts,165,236005,counts
+s2.PHEN.inc.solute_depth.counts,166,216962,counts
+s2.PHEN.inc.solute_depth.counts,167,200416,counts
+s2.PHEN.inc.solute_depth.counts,168,184473,counts
+s2.PHEN.inc.solute_depth.counts,169,169381,counts
+s2.PHEN.inc.solute_depth.counts,170,157712,counts
+s2.PHEN.inc.solute_depth.counts,171,143489,counts
+s2.PHEN.inc.solute_depth.counts,172,132055,counts
+s2.PHEN.inc.solute_depth.counts,173,121281,counts
+s2.PHEN.inc.solute_depth.counts,174,111034,counts
+s2.PHEN.inc.solute_depth.counts,175,102226,counts
+s2.PHEN.inc.solute_depth.counts,176,93702,counts
+s2.PHEN.inc.solute_depth.counts,177,86146,counts
+s2.PHEN.inc.solute_depth.counts,178,78114,counts
+s2.PHEN.inc.solute_depth.counts,179,71667,counts
+s2.PHEN.inc.solute_depth.counts,180,65919,counts
+s2.PHEN.inc.solute_depth.counts,181,60169,counts
+s2.PHEN.inc.solute_depth.counts,182,54829,counts
+s2.PHEN.inc.solute_depth.counts,183,49929,counts
+s2.PHEN.inc.solute_depth.counts,184,45462,counts
+s2.PHEN.inc.solute_depth.counts,185,41507,counts
+s2.PHEN.inc.solute_depth.counts,186,38341,counts
+s2.PHEN.inc.solute_depth.counts,187,34787,counts
+s2.PHEN.inc.solute_depth.counts,188,31713,counts
+s2.PHEN.inc.solute_depth.counts,189,28750,counts
+s2.PHEN.inc.solute_depth.counts,190,26338,counts
+s2.PHEN.inc.solute_depth.counts,191,24058,counts
+s2.PHEN.inc.solute_depth.counts,192,21824,counts
+s2.PHEN.inc.solute_depth.counts,193,19916,counts
+s2.PHEN.inc.solute_depth.counts,194,17945,counts
+s2.PHEN.inc.solute_depth.counts,195,16695,counts
+s2.PHEN.inc.solute_depth.counts,196,15291,counts
+s2.PHEN.inc.solute_depth.counts,197,13871,counts
+s2.PHEN.inc.solute_depth.counts,198,12456,counts
+s2.PHEN.inc.solute_depth.counts,199,11357,counts
+s2.PHEN.inc.solute_depth.counts,200,10437,counts
+s2.PHEN.inc.solute_depth.counts,201,9415,counts
+s2.PHEN.inc.solute_depth.counts,202,8496,counts
+s2.PHEN.inc.solute_depth.counts,203,7498,counts
+s2.PHEN.inc.solute_depth.counts,204,7080,counts
+s2.PHEN.inc.solute_depth.counts,205,6474,counts
+s2.PHEN.inc.solute_depth.counts,206,5710,counts
+s2.PHEN.inc.solute_depth.counts,207,5303,counts
+s2.PHEN.inc.solute_depth.counts,208,4724,counts
+s2.PHEN.inc.solute_depth.counts,209,4256,counts
+s2.PHEN.inc.solute_depth.counts,210,3934,counts
+s2.PHEN.inc.solute_depth.counts,211,3565,counts
+s2.PHEN.inc.solute_depth.counts,212,3234,counts
+s2.PHEN.inc.solute_depth.counts,213,2790,counts
+s2.PHEN.inc.solute_depth.counts,214,2608,counts
+s2.PHEN.inc.solute_depth.counts,215,2341,counts
+s2.PHEN.inc.solute_depth.counts,216,2198,counts
+s2.PHEN.inc.solute_depth.counts,217,1964,counts
+s2.PHEN.inc.solute_depth.counts,218,1788,counts
+s2.PHEN.inc.solute_depth.counts,219,1601,counts
+s2.PHEN.inc.solute_depth.counts,220,1422,counts
+s2.PHEN.inc.solute_depth.counts,221,1279,counts
+s2.PHEN.inc.solute_depth.counts,222,1193,counts
+s2.PHEN.inc.solute_depth.counts,223,1084,counts
+s2.PHEN.inc.solute_depth.counts,224,977,counts
+s2.PHEN.inc.solute_depth.counts,225,936,counts
+s2.PHEN.inc.solute_depth.counts,226,772,counts
+s2.PHEN.inc.solute_depth.counts,227,750,counts
+s2.PHEN.inc.solute_depth.counts,228,610,counts
+s2.PHEN.inc.solute_depth.counts,229,576,counts
+s2.PHEN.inc.solute_depth.counts,230,514,counts
+s2.PHEN.inc.solute_depth.counts,231,472,counts
+s2.PHEN.inc.solute_depth.counts,232,399,counts
+s2.PHEN.inc.solute_depth.counts,233,393,counts
+s2.PHEN.inc.solute_depth.counts,234,372,counts
+s2.PHEN.inc.solute_depth.counts,235,319,counts
+s2.PHEN.inc.solute_depth.counts,236,282,counts
+s2.PHEN.inc.solute_depth.counts,237,285,counts
+s2.PHEN.inc.solute_depth.counts,238,240,counts
+s2.PHEN.inc.solute_depth.counts,239,201,counts
+s2.PHEN.inc.solute_depth.sd_A,0,0.5740002210756371,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.solute_depth.sd_A,1,0.5738090269890458,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.solute_depth.sd_A,2,0.5735440509491838,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.solute_depth.sd_A,3,0.5728266830734577,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.solute_depth.sd_A,4,0.5726131859272523,SD of the 1 ps increments per replica (A; S11)
+s2.PHEN.inc.solute_depth.sd_A,5,0.5730453107893092,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.zmid.edges,0,-1.0,edges (A)
+s2.PRO2.inc.zmid.edges,1,-0.99,edges (A)
+s2.PRO2.inc.zmid.edges,2,-0.98,edges (A)
+s2.PRO2.inc.zmid.edges,3,-0.97,edges (A)
+s2.PRO2.inc.zmid.edges,4,-0.96,edges (A)
+s2.PRO2.inc.zmid.edges,5,-0.95,edges (A)
+s2.PRO2.inc.zmid.edges,6,-0.94,edges (A)
+s2.PRO2.inc.zmid.edges,7,-0.9299999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,8,-0.92,edges (A)
+s2.PRO2.inc.zmid.edges,9,-0.91,edges (A)
+s2.PRO2.inc.zmid.edges,10,-0.9,edges (A)
+s2.PRO2.inc.zmid.edges,11,-0.89,edges (A)
+s2.PRO2.inc.zmid.edges,12,-0.88,edges (A)
+s2.PRO2.inc.zmid.edges,13,-0.87,edges (A)
+s2.PRO2.inc.zmid.edges,14,-0.86,edges (A)
+s2.PRO2.inc.zmid.edges,15,-0.85,edges (A)
+s2.PRO2.inc.zmid.edges,16,-0.84,edges (A)
+s2.PRO2.inc.zmid.edges,17,-0.83,edges (A)
+s2.PRO2.inc.zmid.edges,18,-0.8200000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,19,-0.81,edges (A)
+s2.PRO2.inc.zmid.edges,20,-0.8,edges (A)
+s2.PRO2.inc.zmid.edges,21,-0.79,edges (A)
+s2.PRO2.inc.zmid.edges,22,-0.78,edges (A)
+s2.PRO2.inc.zmid.edges,23,-0.77,edges (A)
+s2.PRO2.inc.zmid.edges,24,-0.76,edges (A)
+s2.PRO2.inc.zmid.edges,25,-0.75,edges (A)
+s2.PRO2.inc.zmid.edges,26,-0.74,edges (A)
+s2.PRO2.inc.zmid.edges,27,-0.73,edges (A)
+s2.PRO2.inc.zmid.edges,28,-0.72,edges (A)
+s2.PRO2.inc.zmid.edges,29,-0.71,edges (A)
+s2.PRO2.inc.zmid.edges,30,-0.7,edges (A)
+s2.PRO2.inc.zmid.edges,31,-0.69,edges (A)
+s2.PRO2.inc.zmid.edges,32,-0.6799999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,33,-0.6699999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,34,-0.6599999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,35,-0.6499999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,36,-0.64,edges (A)
+s2.PRO2.inc.zmid.edges,37,-0.63,edges (A)
+s2.PRO2.inc.zmid.edges,38,-0.62,edges (A)
+s2.PRO2.inc.zmid.edges,39,-0.61,edges (A)
+s2.PRO2.inc.zmid.edges,40,-0.6,edges (A)
+s2.PRO2.inc.zmid.edges,41,-0.59,edges (A)
+s2.PRO2.inc.zmid.edges,42,-0.5800000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,43,-0.5700000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,44,-0.56,edges (A)
+s2.PRO2.inc.zmid.edges,45,-0.55,edges (A)
+s2.PRO2.inc.zmid.edges,46,-0.54,edges (A)
+s2.PRO2.inc.zmid.edges,47,-0.53,edges (A)
+s2.PRO2.inc.zmid.edges,48,-0.52,edges (A)
+s2.PRO2.inc.zmid.edges,49,-0.51,edges (A)
+s2.PRO2.inc.zmid.edges,50,-0.5,edges (A)
+s2.PRO2.inc.zmid.edges,51,-0.49,edges (A)
+s2.PRO2.inc.zmid.edges,52,-0.48,edges (A)
+s2.PRO2.inc.zmid.edges,53,-0.47,edges (A)
+s2.PRO2.inc.zmid.edges,54,-0.45999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,55,-0.44999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,56,-0.43999999999999995,edges (A)
+s2.PRO2.inc.zmid.edges,57,-0.42999999999999994,edges (A)
+s2.PRO2.inc.zmid.edges,58,-0.42000000000000004,edges (A)
+s2.PRO2.inc.zmid.edges,59,-0.41000000000000003,edges (A)
+s2.PRO2.inc.zmid.edges,60,-0.4,edges (A)
+s2.PRO2.inc.zmid.edges,61,-0.39,edges (A)
+s2.PRO2.inc.zmid.edges,62,-0.38,edges (A)
+s2.PRO2.inc.zmid.edges,63,-0.37,edges (A)
+s2.PRO2.inc.zmid.edges,64,-0.36,edges (A)
+s2.PRO2.inc.zmid.edges,65,-0.35,edges (A)
+s2.PRO2.inc.zmid.edges,66,-0.33999999999999997,edges (A)
+s2.PRO2.inc.zmid.edges,67,-0.32999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,68,-0.31999999999999995,edges (A)
+s2.PRO2.inc.zmid.edges,69,-0.30999999999999994,edges (A)
+s2.PRO2.inc.zmid.edges,70,-0.29999999999999993,edges (A)
+s2.PRO2.inc.zmid.edges,71,-0.29000000000000004,edges (A)
+s2.PRO2.inc.zmid.edges,72,-0.28,edges (A)
+s2.PRO2.inc.zmid.edges,73,-0.27,edges (A)
+s2.PRO2.inc.zmid.edges,74,-0.26,edges (A)
+s2.PRO2.inc.zmid.edges,75,-0.25,edges (A)
+s2.PRO2.inc.zmid.edges,76,-0.24,edges (A)
+s2.PRO2.inc.zmid.edges,77,-0.22999999999999998,edges (A)
+s2.PRO2.inc.zmid.edges,78,-0.21999999999999997,edges (A)
+s2.PRO2.inc.zmid.edges,79,-0.20999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,80,-0.19999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,81,-0.18999999999999995,edges (A)
+s2.PRO2.inc.zmid.edges,82,-0.17999999999999994,edges (A)
+s2.PRO2.inc.zmid.edges,83,-0.16999999999999993,edges (A)
+s2.PRO2.inc.zmid.edges,84,-0.16000000000000003,edges (A)
+s2.PRO2.inc.zmid.edges,85,-0.15000000000000002,edges (A)
+s2.PRO2.inc.zmid.edges,86,-0.14,edges (A)
+s2.PRO2.inc.zmid.edges,87,-0.13,edges (A)
+s2.PRO2.inc.zmid.edges,88,-0.12,edges (A)
+s2.PRO2.inc.zmid.edges,89,-0.10999999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,90,-0.09999999999999998,edges (A)
+s2.PRO2.inc.zmid.edges,91,-0.08999999999999997,edges (A)
+s2.PRO2.inc.zmid.edges,92,-0.07999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,93,-0.06999999999999995,edges (A)
+s2.PRO2.inc.zmid.edges,94,-0.05999999999999994,edges (A)
+s2.PRO2.inc.zmid.edges,95,-0.04999999999999993,edges (A)
+s2.PRO2.inc.zmid.edges,96,-0.040000000000000036,edges (A)
+s2.PRO2.inc.zmid.edges,97,-0.030000000000000027,edges (A)
+s2.PRO2.inc.zmid.edges,98,-0.020000000000000018,edges (A)
+s2.PRO2.inc.zmid.edges,99,-0.010000000000000009,edges (A)
+s2.PRO2.inc.zmid.edges,100,0.0,edges (A)
+s2.PRO2.inc.zmid.edges,101,0.010000000000000009,edges (A)
+s2.PRO2.inc.zmid.edges,102,0.020000000000000018,edges (A)
+s2.PRO2.inc.zmid.edges,103,0.030000000000000027,edges (A)
+s2.PRO2.inc.zmid.edges,104,0.040000000000000036,edges (A)
+s2.PRO2.inc.zmid.edges,105,0.050000000000000044,edges (A)
+s2.PRO2.inc.zmid.edges,106,0.06000000000000005,edges (A)
+s2.PRO2.inc.zmid.edges,107,0.07000000000000006,edges (A)
+s2.PRO2.inc.zmid.edges,108,0.08000000000000007,edges (A)
+s2.PRO2.inc.zmid.edges,109,0.09000000000000008,edges (A)
+s2.PRO2.inc.zmid.edges,110,0.10000000000000009,edges (A)
+s2.PRO2.inc.zmid.edges,111,0.1100000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,112,0.1200000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,113,0.13000000000000012,edges (A)
+s2.PRO2.inc.zmid.edges,114,0.14000000000000012,edges (A)
+s2.PRO2.inc.zmid.edges,115,0.15000000000000013,edges (A)
+s2.PRO2.inc.zmid.edges,116,0.15999999999999992,edges (A)
+s2.PRO2.inc.zmid.edges,117,0.16999999999999993,edges (A)
+s2.PRO2.inc.zmid.edges,118,0.17999999999999994,edges (A)
+s2.PRO2.inc.zmid.edges,119,0.18999999999999995,edges (A)
+s2.PRO2.inc.zmid.edges,120,0.19999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,121,0.20999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,122,0.21999999999999997,edges (A)
+s2.PRO2.inc.zmid.edges,123,0.22999999999999998,edges (A)
+s2.PRO2.inc.zmid.edges,124,0.24,edges (A)
+s2.PRO2.inc.zmid.edges,125,0.25,edges (A)
+s2.PRO2.inc.zmid.edges,126,0.26,edges (A)
+s2.PRO2.inc.zmid.edges,127,0.27,edges (A)
+s2.PRO2.inc.zmid.edges,128,0.28,edges (A)
+s2.PRO2.inc.zmid.edges,129,0.29000000000000004,edges (A)
+s2.PRO2.inc.zmid.edges,130,0.30000000000000004,edges (A)
+s2.PRO2.inc.zmid.edges,131,0.31000000000000005,edges (A)
+s2.PRO2.inc.zmid.edges,132,0.32000000000000006,edges (A)
+s2.PRO2.inc.zmid.edges,133,0.33000000000000007,edges (A)
+s2.PRO2.inc.zmid.edges,134,0.3400000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,135,0.3500000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,136,0.3600000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,137,0.3700000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,138,0.3800000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,139,0.3900000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,140,0.40000000000000013,edges (A)
+s2.PRO2.inc.zmid.edges,141,0.4099999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,142,0.41999999999999993,edges (A)
+s2.PRO2.inc.zmid.edges,143,0.42999999999999994,edges (A)
+s2.PRO2.inc.zmid.edges,144,0.43999999999999995,edges (A)
+s2.PRO2.inc.zmid.edges,145,0.44999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,146,0.45999999999999996,edges (A)
+s2.PRO2.inc.zmid.edges,147,0.47,edges (A)
+s2.PRO2.inc.zmid.edges,148,0.48,edges (A)
+s2.PRO2.inc.zmid.edges,149,0.49,edges (A)
+s2.PRO2.inc.zmid.edges,150,0.5,edges (A)
+s2.PRO2.inc.zmid.edges,151,0.51,edges (A)
+s2.PRO2.inc.zmid.edges,152,0.52,edges (A)
+s2.PRO2.inc.zmid.edges,153,0.53,edges (A)
+s2.PRO2.inc.zmid.edges,154,0.54,edges (A)
+s2.PRO2.inc.zmid.edges,155,0.55,edges (A)
+s2.PRO2.inc.zmid.edges,156,0.56,edges (A)
+s2.PRO2.inc.zmid.edges,157,0.5700000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,158,0.5800000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,159,0.5900000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,160,0.6000000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,161,0.6100000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,162,0.6200000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,163,0.6300000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,164,0.6400000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,165,0.6500000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,166,0.6600000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,167,0.6699999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,168,0.6799999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,169,0.69,edges (A)
+s2.PRO2.inc.zmid.edges,170,0.7,edges (A)
+s2.PRO2.inc.zmid.edges,171,0.71,edges (A)
+s2.PRO2.inc.zmid.edges,172,0.72,edges (A)
+s2.PRO2.inc.zmid.edges,173,0.73,edges (A)
+s2.PRO2.inc.zmid.edges,174,0.74,edges (A)
+s2.PRO2.inc.zmid.edges,175,0.75,edges (A)
+s2.PRO2.inc.zmid.edges,176,0.76,edges (A)
+s2.PRO2.inc.zmid.edges,177,0.77,edges (A)
+s2.PRO2.inc.zmid.edges,178,0.78,edges (A)
+s2.PRO2.inc.zmid.edges,179,0.79,edges (A)
+s2.PRO2.inc.zmid.edges,180,0.8,edges (A)
+s2.PRO2.inc.zmid.edges,181,0.81,edges (A)
+s2.PRO2.inc.zmid.edges,182,0.8200000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,183,0.8300000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,184,0.8400000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,185,0.8500000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,186,0.8600000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,187,0.8700000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,188,0.8800000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,189,0.8900000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,190,0.9000000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,191,0.9100000000000001,edges (A)
+s2.PRO2.inc.zmid.edges,192,0.9199999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,193,0.9299999999999999,edges (A)
+s2.PRO2.inc.zmid.edges,194,0.94,edges (A)
+s2.PRO2.inc.zmid.edges,195,0.95,edges (A)
+s2.PRO2.inc.zmid.edges,196,0.96,edges (A)
+s2.PRO2.inc.zmid.edges,197,0.97,edges (A)
+s2.PRO2.inc.zmid.edges,198,0.98,edges (A)
+s2.PRO2.inc.zmid.edges,199,0.99,edges (A)
+s2.PRO2.inc.zmid.edges,200,1.0,edges (A)
+s2.PRO2.inc.zmid.counts,0,0,counts
+s2.PRO2.inc.zmid.counts,1,0,counts
+s2.PRO2.inc.zmid.counts,2,0,counts
+s2.PRO2.inc.zmid.counts,3,0,counts
+s2.PRO2.inc.zmid.counts,4,0,counts
+s2.PRO2.inc.zmid.counts,5,0,counts
+s2.PRO2.inc.zmid.counts,6,0,counts
+s2.PRO2.inc.zmid.counts,7,0,counts
+s2.PRO2.inc.zmid.counts,8,0,counts
+s2.PRO2.inc.zmid.counts,9,0,counts
+s2.PRO2.inc.zmid.counts,10,0,counts
+s2.PRO2.inc.zmid.counts,11,0,counts
+s2.PRO2.inc.zmid.counts,12,0,counts
+s2.PRO2.inc.zmid.counts,13,0,counts
+s2.PRO2.inc.zmid.counts,14,0,counts
+s2.PRO2.inc.zmid.counts,15,0,counts
+s2.PRO2.inc.zmid.counts,16,0,counts
+s2.PRO2.inc.zmid.counts,17,0,counts
+s2.PRO2.inc.zmid.counts,18,0,counts
+s2.PRO2.inc.zmid.counts,19,0,counts
+s2.PRO2.inc.zmid.counts,20,0,counts
+s2.PRO2.inc.zmid.counts,21,0,counts
+s2.PRO2.inc.zmid.counts,22,0,counts
+s2.PRO2.inc.zmid.counts,23,0,counts
+s2.PRO2.inc.zmid.counts,24,0,counts
+s2.PRO2.inc.zmid.counts,25,0,counts
+s2.PRO2.inc.zmid.counts,26,0,counts
+s2.PRO2.inc.zmid.counts,27,0,counts
+s2.PRO2.inc.zmid.counts,28,0,counts
+s2.PRO2.inc.zmid.counts,29,0,counts
+s2.PRO2.inc.zmid.counts,30,0,counts
+s2.PRO2.inc.zmid.counts,31,0,counts
+s2.PRO2.inc.zmid.counts,32,0,counts
+s2.PRO2.inc.zmid.counts,33,0,counts
+s2.PRO2.inc.zmid.counts,34,0,counts
+s2.PRO2.inc.zmid.counts,35,0,counts
+s2.PRO2.inc.zmid.counts,36,0,counts
+s2.PRO2.inc.zmid.counts,37,0,counts
+s2.PRO2.inc.zmid.counts,38,0,counts
+s2.PRO2.inc.zmid.counts,39,0,counts
+s2.PRO2.inc.zmid.counts,40,0,counts
+s2.PRO2.inc.zmid.counts,41,0,counts
+s2.PRO2.inc.zmid.counts,42,0,counts
+s2.PRO2.inc.zmid.counts,43,0,counts
+s2.PRO2.inc.zmid.counts,44,0,counts
+s2.PRO2.inc.zmid.counts,45,0,counts
+s2.PRO2.inc.zmid.counts,46,0,counts
+s2.PRO2.inc.zmid.counts,47,0,counts
+s2.PRO2.inc.zmid.counts,48,0,counts
+s2.PRO2.inc.zmid.counts,49,0,counts
+s2.PRO2.inc.zmid.counts,50,0,counts
+s2.PRO2.inc.zmid.counts,51,0,counts
+s2.PRO2.inc.zmid.counts,52,0,counts
+s2.PRO2.inc.zmid.counts,53,0,counts
+s2.PRO2.inc.zmid.counts,54,0,counts
+s2.PRO2.inc.zmid.counts,55,0,counts
+s2.PRO2.inc.zmid.counts,56,0,counts
+s2.PRO2.inc.zmid.counts,57,0,counts
+s2.PRO2.inc.zmid.counts,58,0,counts
+s2.PRO2.inc.zmid.counts,59,0,counts
+s2.PRO2.inc.zmid.counts,60,0,counts
+s2.PRO2.inc.zmid.counts,61,0,counts
+s2.PRO2.inc.zmid.counts,62,1,counts
+s2.PRO2.inc.zmid.counts,63,2,counts
+s2.PRO2.inc.zmid.counts,64,1,counts
+s2.PRO2.inc.zmid.counts,65,2,counts
+s2.PRO2.inc.zmid.counts,66,3,counts
+s2.PRO2.inc.zmid.counts,67,2,counts
+s2.PRO2.inc.zmid.counts,68,6,counts
+s2.PRO2.inc.zmid.counts,69,9,counts
+s2.PRO2.inc.zmid.counts,70,14,counts
+s2.PRO2.inc.zmid.counts,71,27,counts
+s2.PRO2.inc.zmid.counts,72,35,counts
+s2.PRO2.inc.zmid.counts,73,62,counts
+s2.PRO2.inc.zmid.counts,74,104,counts
+s2.PRO2.inc.zmid.counts,75,193,counts
+s2.PRO2.inc.zmid.counts,76,286,counts
+s2.PRO2.inc.zmid.counts,77,392,counts
+s2.PRO2.inc.zmid.counts,78,633,counts
+s2.PRO2.inc.zmid.counts,79,926,counts
+s2.PRO2.inc.zmid.counts,80,1470,counts
+s2.PRO2.inc.zmid.counts,81,2092,counts
+s2.PRO2.inc.zmid.counts,82,3008,counts
+s2.PRO2.inc.zmid.counts,83,4122,counts
+s2.PRO2.inc.zmid.counts,84,5890,counts
+s2.PRO2.inc.zmid.counts,85,7759,counts
+s2.PRO2.inc.zmid.counts,86,10685,counts
+s2.PRO2.inc.zmid.counts,87,13204,counts
+s2.PRO2.inc.zmid.counts,88,17770,counts
+s2.PRO2.inc.zmid.counts,89,21284,counts
+s2.PRO2.inc.zmid.counts,90,27482,counts
+s2.PRO2.inc.zmid.counts,91,31693,counts
+s2.PRO2.inc.zmid.counts,92,38927,counts
+s2.PRO2.inc.zmid.counts,93,43389,counts
+s2.PRO2.inc.zmid.counts,94,51520,counts
+s2.PRO2.inc.zmid.counts,95,54587,counts
+s2.PRO2.inc.zmid.counts,96,62203,counts
+s2.PRO2.inc.zmid.counts,97,62887,counts
+s2.PRO2.inc.zmid.counts,98,68759,counts
+s2.PRO2.inc.zmid.counts,99,67375,counts
+s2.PRO2.inc.zmid.counts,100,70196,counts
+s2.PRO2.inc.zmid.counts,101,69087,counts
+s2.PRO2.inc.zmid.counts,102,63006,counts
+s2.PRO2.inc.zmid.counts,103,61696,counts
+s2.PRO2.inc.zmid.counts,104,54434,counts
+s2.PRO2.inc.zmid.counts,105,51018,counts
+s2.PRO2.inc.zmid.counts,106,43321,counts
+s2.PRO2.inc.zmid.counts,107,39029,counts
+s2.PRO2.inc.zmid.counts,108,31503,counts
+s2.PRO2.inc.zmid.counts,109,27484,counts
+s2.PRO2.inc.zmid.counts,110,21660,counts
+s2.PRO2.inc.zmid.counts,111,17790,counts
+s2.PRO2.inc.zmid.counts,112,13111,counts
+s2.PRO2.inc.zmid.counts,113,10861,counts
+s2.PRO2.inc.zmid.counts,114,7634,counts
+s2.PRO2.inc.zmid.counts,115,5853,counts
+s2.PRO2.inc.zmid.counts,116,4131,counts
+s2.PRO2.inc.zmid.counts,117,3034,counts
+s2.PRO2.inc.zmid.counts,118,2047,counts
+s2.PRO2.inc.zmid.counts,119,1530,counts
+s2.PRO2.inc.zmid.counts,120,938,counts
+s2.PRO2.inc.zmid.counts,121,672,counts
+s2.PRO2.inc.zmid.counts,122,432,counts
+s2.PRO2.inc.zmid.counts,123,261,counts
+s2.PRO2.inc.zmid.counts,124,198,counts
+s2.PRO2.inc.zmid.counts,125,99,counts
+s2.PRO2.inc.zmid.counts,126,71,counts
+s2.PRO2.inc.zmid.counts,127,47,counts
+s2.PRO2.inc.zmid.counts,128,19,counts
+s2.PRO2.inc.zmid.counts,129,14,counts
+s2.PRO2.inc.zmid.counts,130,6,counts
+s2.PRO2.inc.zmid.counts,131,5,counts
+s2.PRO2.inc.zmid.counts,132,3,counts
+s2.PRO2.inc.zmid.counts,133,1,counts
+s2.PRO2.inc.zmid.counts,134,3,counts
+s2.PRO2.inc.zmid.counts,135,1,counts
+s2.PRO2.inc.zmid.counts,136,0,counts
+s2.PRO2.inc.zmid.counts,137,0,counts
+s2.PRO2.inc.zmid.counts,138,0,counts
+s2.PRO2.inc.zmid.counts,139,1,counts
+s2.PRO2.inc.zmid.counts,140,0,counts
+s2.PRO2.inc.zmid.counts,141,0,counts
+s2.PRO2.inc.zmid.counts,142,0,counts
+s2.PRO2.inc.zmid.counts,143,0,counts
+s2.PRO2.inc.zmid.counts,144,0,counts
+s2.PRO2.inc.zmid.counts,145,0,counts
+s2.PRO2.inc.zmid.counts,146,0,counts
+s2.PRO2.inc.zmid.counts,147,0,counts
+s2.PRO2.inc.zmid.counts,148,0,counts
+s2.PRO2.inc.zmid.counts,149,0,counts
+s2.PRO2.inc.zmid.counts,150,0,counts
+s2.PRO2.inc.zmid.counts,151,0,counts
+s2.PRO2.inc.zmid.counts,152,0,counts
+s2.PRO2.inc.zmid.counts,153,0,counts
+s2.PRO2.inc.zmid.counts,154,0,counts
+s2.PRO2.inc.zmid.counts,155,0,counts
+s2.PRO2.inc.zmid.counts,156,0,counts
+s2.PRO2.inc.zmid.counts,157,0,counts
+s2.PRO2.inc.zmid.counts,158,0,counts
+s2.PRO2.inc.zmid.counts,159,0,counts
+s2.PRO2.inc.zmid.counts,160,0,counts
+s2.PRO2.inc.zmid.counts,161,0,counts
+s2.PRO2.inc.zmid.counts,162,0,counts
+s2.PRO2.inc.zmid.counts,163,0,counts
+s2.PRO2.inc.zmid.counts,164,0,counts
+s2.PRO2.inc.zmid.counts,165,0,counts
+s2.PRO2.inc.zmid.counts,166,0,counts
+s2.PRO2.inc.zmid.counts,167,0,counts
+s2.PRO2.inc.zmid.counts,168,0,counts
+s2.PRO2.inc.zmid.counts,169,0,counts
+s2.PRO2.inc.zmid.counts,170,0,counts
+s2.PRO2.inc.zmid.counts,171,0,counts
+s2.PRO2.inc.zmid.counts,172,0,counts
+s2.PRO2.inc.zmid.counts,173,0,counts
+s2.PRO2.inc.zmid.counts,174,0,counts
+s2.PRO2.inc.zmid.counts,175,0,counts
+s2.PRO2.inc.zmid.counts,176,0,counts
+s2.PRO2.inc.zmid.counts,177,0,counts
+s2.PRO2.inc.zmid.counts,178,0,counts
+s2.PRO2.inc.zmid.counts,179,0,counts
+s2.PRO2.inc.zmid.counts,180,0,counts
+s2.PRO2.inc.zmid.counts,181,0,counts
+s2.PRO2.inc.zmid.counts,182,0,counts
+s2.PRO2.inc.zmid.counts,183,0,counts
+s2.PRO2.inc.zmid.counts,184,0,counts
+s2.PRO2.inc.zmid.counts,185,0,counts
+s2.PRO2.inc.zmid.counts,186,0,counts
+s2.PRO2.inc.zmid.counts,187,0,counts
+s2.PRO2.inc.zmid.counts,188,0,counts
+s2.PRO2.inc.zmid.counts,189,0,counts
+s2.PRO2.inc.zmid.counts,190,0,counts
+s2.PRO2.inc.zmid.counts,191,0,counts
+s2.PRO2.inc.zmid.counts,192,0,counts
+s2.PRO2.inc.zmid.counts,193,0,counts
+s2.PRO2.inc.zmid.counts,194,0,counts
+s2.PRO2.inc.zmid.counts,195,0,counts
+s2.PRO2.inc.zmid.counts,196,0,counts
+s2.PRO2.inc.zmid.counts,197,0,counts
+s2.PRO2.inc.zmid.counts,198,0,counts
+s2.PRO2.inc.zmid.counts,199,0,counts
+s2.PRO2.inc.zmid.sd_A,0,0.06973316231296292,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.zmid.sd_A,1,0.06995447116024357,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.zmid.sd_A,2,0.06972976379609483,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.zmid.sd_A,3,0.06979760568239358,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.zmid.sd_A,4,0.06947364365567833,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.zmid.sd_A,5,0.06987041776377338,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.solute_depth.edges,0,-3.0,edges (A)
+s2.PRO2.inc.solute_depth.edges,1,-2.975,edges (A)
+s2.PRO2.inc.solute_depth.edges,2,-2.95,edges (A)
+s2.PRO2.inc.solute_depth.edges,3,-2.925,edges (A)
+s2.PRO2.inc.solute_depth.edges,4,-2.9,edges (A)
+s2.PRO2.inc.solute_depth.edges,5,-2.875,edges (A)
+s2.PRO2.inc.solute_depth.edges,6,-2.85,edges (A)
+s2.PRO2.inc.solute_depth.edges,7,-2.825,edges (A)
+s2.PRO2.inc.solute_depth.edges,8,-2.8,edges (A)
+s2.PRO2.inc.solute_depth.edges,9,-2.775,edges (A)
+s2.PRO2.inc.solute_depth.edges,10,-2.75,edges (A)
+s2.PRO2.inc.solute_depth.edges,11,-2.725,edges (A)
+s2.PRO2.inc.solute_depth.edges,12,-2.7,edges (A)
+s2.PRO2.inc.solute_depth.edges,13,-2.675,edges (A)
+s2.PRO2.inc.solute_depth.edges,14,-2.65,edges (A)
+s2.PRO2.inc.solute_depth.edges,15,-2.625,edges (A)
+s2.PRO2.inc.solute_depth.edges,16,-2.6,edges (A)
+s2.PRO2.inc.solute_depth.edges,17,-2.575,edges (A)
+s2.PRO2.inc.solute_depth.edges,18,-2.55,edges (A)
+s2.PRO2.inc.solute_depth.edges,19,-2.525,edges (A)
+s2.PRO2.inc.solute_depth.edges,20,-2.5,edges (A)
+s2.PRO2.inc.solute_depth.edges,21,-2.475,edges (A)
+s2.PRO2.inc.solute_depth.edges,22,-2.45,edges (A)
+s2.PRO2.inc.solute_depth.edges,23,-2.425,edges (A)
+s2.PRO2.inc.solute_depth.edges,24,-2.4,edges (A)
+s2.PRO2.inc.solute_depth.edges,25,-2.375,edges (A)
+s2.PRO2.inc.solute_depth.edges,26,-2.35,edges (A)
+s2.PRO2.inc.solute_depth.edges,27,-2.325,edges (A)
+s2.PRO2.inc.solute_depth.edges,28,-2.3,edges (A)
+s2.PRO2.inc.solute_depth.edges,29,-2.275,edges (A)
+s2.PRO2.inc.solute_depth.edges,30,-2.25,edges (A)
+s2.PRO2.inc.solute_depth.edges,31,-2.225,edges (A)
+s2.PRO2.inc.solute_depth.edges,32,-2.2,edges (A)
+s2.PRO2.inc.solute_depth.edges,33,-2.175,edges (A)
+s2.PRO2.inc.solute_depth.edges,34,-2.15,edges (A)
+s2.PRO2.inc.solute_depth.edges,35,-2.125,edges (A)
+s2.PRO2.inc.solute_depth.edges,36,-2.1,edges (A)
+s2.PRO2.inc.solute_depth.edges,37,-2.075,edges (A)
+s2.PRO2.inc.solute_depth.edges,38,-2.05,edges (A)
+s2.PRO2.inc.solute_depth.edges,39,-2.025,edges (A)
+s2.PRO2.inc.solute_depth.edges,40,-2.0,edges (A)
+s2.PRO2.inc.solute_depth.edges,41,-1.9749999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,42,-1.95,edges (A)
+s2.PRO2.inc.solute_depth.edges,43,-1.925,edges (A)
+s2.PRO2.inc.solute_depth.edges,44,-1.9,edges (A)
+s2.PRO2.inc.solute_depth.edges,45,-1.875,edges (A)
+s2.PRO2.inc.solute_depth.edges,46,-1.8499999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,47,-1.825,edges (A)
+s2.PRO2.inc.solute_depth.edges,48,-1.7999999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,49,-1.775,edges (A)
+s2.PRO2.inc.solute_depth.edges,50,-1.75,edges (A)
+s2.PRO2.inc.solute_depth.edges,51,-1.7249999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,52,-1.7,edges (A)
+s2.PRO2.inc.solute_depth.edges,53,-1.6749999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,54,-1.65,edges (A)
+s2.PRO2.inc.solute_depth.edges,55,-1.625,edges (A)
+s2.PRO2.inc.solute_depth.edges,56,-1.5999999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,57,-1.575,edges (A)
+s2.PRO2.inc.solute_depth.edges,58,-1.5499999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,59,-1.525,edges (A)
+s2.PRO2.inc.solute_depth.edges,60,-1.5,edges (A)
+s2.PRO2.inc.solute_depth.edges,61,-1.4749999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,62,-1.45,edges (A)
+s2.PRO2.inc.solute_depth.edges,63,-1.4249999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,64,-1.4,edges (A)
+s2.PRO2.inc.solute_depth.edges,65,-1.375,edges (A)
+s2.PRO2.inc.solute_depth.edges,66,-1.3499999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,67,-1.325,edges (A)
+s2.PRO2.inc.solute_depth.edges,68,-1.2999999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,69,-1.275,edges (A)
+s2.PRO2.inc.solute_depth.edges,70,-1.25,edges (A)
+s2.PRO2.inc.solute_depth.edges,71,-1.2249999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,72,-1.2,edges (A)
+s2.PRO2.inc.solute_depth.edges,73,-1.1749999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,74,-1.15,edges (A)
+s2.PRO2.inc.solute_depth.edges,75,-1.125,edges (A)
+s2.PRO2.inc.solute_depth.edges,76,-1.0999999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,77,-1.075,edges (A)
+s2.PRO2.inc.solute_depth.edges,78,-1.0499999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,79,-1.025,edges (A)
+s2.PRO2.inc.solute_depth.edges,80,-1.0,edges (A)
+s2.PRO2.inc.solute_depth.edges,81,-0.9750000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,82,-0.9499999999999997,edges (A)
+s2.PRO2.inc.solute_depth.edges,83,-0.9249999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,84,-0.8999999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,85,-0.875,edges (A)
+s2.PRO2.inc.solute_depth.edges,86,-0.8500000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,87,-0.8249999999999997,edges (A)
+s2.PRO2.inc.solute_depth.edges,88,-0.7999999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,89,-0.7749999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,90,-0.75,edges (A)
+s2.PRO2.inc.solute_depth.edges,91,-0.7250000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,92,-0.6999999999999997,edges (A)
+s2.PRO2.inc.solute_depth.edges,93,-0.6749999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,94,-0.6499999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,95,-0.625,edges (A)
+s2.PRO2.inc.solute_depth.edges,96,-0.5999999999999996,edges (A)
+s2.PRO2.inc.solute_depth.edges,97,-0.5749999999999997,edges (A)
+s2.PRO2.inc.solute_depth.edges,98,-0.5499999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,99,-0.5249999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,100,-0.5,edges (A)
+s2.PRO2.inc.solute_depth.edges,101,-0.47499999999999964,edges (A)
+s2.PRO2.inc.solute_depth.edges,102,-0.44999999999999973,edges (A)
+s2.PRO2.inc.solute_depth.edges,103,-0.4249999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,104,-0.3999999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,105,-0.375,edges (A)
+s2.PRO2.inc.solute_depth.edges,106,-0.34999999999999964,edges (A)
+s2.PRO2.inc.solute_depth.edges,107,-0.32499999999999973,edges (A)
+s2.PRO2.inc.solute_depth.edges,108,-0.2999999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,109,-0.2749999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,110,-0.25,edges (A)
+s2.PRO2.inc.solute_depth.edges,111,-0.22499999999999964,edges (A)
+s2.PRO2.inc.solute_depth.edges,112,-0.19999999999999973,edges (A)
+s2.PRO2.inc.solute_depth.edges,113,-0.17499999999999982,edges (A)
+s2.PRO2.inc.solute_depth.edges,114,-0.1499999999999999,edges (A)
+s2.PRO2.inc.solute_depth.edges,115,-0.125,edges (A)
+s2.PRO2.inc.solute_depth.edges,116,-0.09999999999999964,edges (A)
+s2.PRO2.inc.solute_depth.edges,117,-0.07499999999999973,edges (A)
+s2.PRO2.inc.solute_depth.edges,118,-0.04999999999999982,edges (A)
+s2.PRO2.inc.solute_depth.edges,119,-0.02499999999999991,edges (A)
+s2.PRO2.inc.solute_depth.edges,120,0.0,edges (A)
+s2.PRO2.inc.solute_depth.edges,121,0.025000000000000355,edges (A)
+s2.PRO2.inc.solute_depth.edges,122,0.050000000000000266,edges (A)
+s2.PRO2.inc.solute_depth.edges,123,0.07500000000000018,edges (A)
+s2.PRO2.inc.solute_depth.edges,124,0.10000000000000009,edges (A)
+s2.PRO2.inc.solute_depth.edges,125,0.125,edges (A)
+s2.PRO2.inc.solute_depth.edges,126,0.15000000000000036,edges (A)
+s2.PRO2.inc.solute_depth.edges,127,0.17500000000000027,edges (A)
+s2.PRO2.inc.solute_depth.edges,128,0.20000000000000018,edges (A)
+s2.PRO2.inc.solute_depth.edges,129,0.2250000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,130,0.25,edges (A)
+s2.PRO2.inc.solute_depth.edges,131,0.27500000000000036,edges (A)
+s2.PRO2.inc.solute_depth.edges,132,0.30000000000000027,edges (A)
+s2.PRO2.inc.solute_depth.edges,133,0.3250000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,134,0.3500000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,135,0.375,edges (A)
+s2.PRO2.inc.solute_depth.edges,136,0.40000000000000036,edges (A)
+s2.PRO2.inc.solute_depth.edges,137,0.42500000000000027,edges (A)
+s2.PRO2.inc.solute_depth.edges,138,0.4500000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,139,0.4750000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,140,0.5,edges (A)
+s2.PRO2.inc.solute_depth.edges,141,0.5250000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,142,0.5500000000000003,edges (A)
+s2.PRO2.inc.solute_depth.edges,143,0.5750000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,144,0.6000000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,145,0.625,edges (A)
+s2.PRO2.inc.solute_depth.edges,146,0.6500000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,147,0.6750000000000003,edges (A)
+s2.PRO2.inc.solute_depth.edges,148,0.7000000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,149,0.7250000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,150,0.75,edges (A)
+s2.PRO2.inc.solute_depth.edges,151,0.7750000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,152,0.8000000000000003,edges (A)
+s2.PRO2.inc.solute_depth.edges,153,0.8250000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,154,0.8500000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,155,0.875,edges (A)
+s2.PRO2.inc.solute_depth.edges,156,0.9000000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,157,0.9250000000000003,edges (A)
+s2.PRO2.inc.solute_depth.edges,158,0.9500000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,159,0.9750000000000001,edges (A)
+s2.PRO2.inc.solute_depth.edges,160,1.0,edges (A)
+s2.PRO2.inc.solute_depth.edges,161,1.0250000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,162,1.0499999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,163,1.0750000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,164,1.1000000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,165,1.125,edges (A)
+s2.PRO2.inc.solute_depth.edges,166,1.1500000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,167,1.1749999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,168,1.2000000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,169,1.2250000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,170,1.25,edges (A)
+s2.PRO2.inc.solute_depth.edges,171,1.2750000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,172,1.2999999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,173,1.3250000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,174,1.3500000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,175,1.375,edges (A)
+s2.PRO2.inc.solute_depth.edges,176,1.4000000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,177,1.4249999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,178,1.4500000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,179,1.4750000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,180,1.5,edges (A)
+s2.PRO2.inc.solute_depth.edges,181,1.5250000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,182,1.5499999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,183,1.5750000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,184,1.6000000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,185,1.625,edges (A)
+s2.PRO2.inc.solute_depth.edges,186,1.6500000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,187,1.6749999999999998,edges (A)
+s2.PRO2.inc.solute_depth.edges,188,1.7000000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,189,1.7250000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,190,1.75,edges (A)
+s2.PRO2.inc.solute_depth.edges,191,1.7750000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,192,1.8000000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,193,1.8250000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,194,1.8500000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,195,1.875,edges (A)
+s2.PRO2.inc.solute_depth.edges,196,1.9000000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,197,1.9250000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,198,1.9500000000000002,edges (A)
+s2.PRO2.inc.solute_depth.edges,199,1.9750000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,200,2.0,edges (A)
+s2.PRO2.inc.solute_depth.edges,201,2.0250000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,202,2.0500000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,203,2.075,edges (A)
+s2.PRO2.inc.solute_depth.edges,204,2.1000000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,205,2.125,edges (A)
+s2.PRO2.inc.solute_depth.edges,206,2.1500000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,207,2.1750000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,208,2.2,edges (A)
+s2.PRO2.inc.solute_depth.edges,209,2.2250000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,210,2.25,edges (A)
+s2.PRO2.inc.solute_depth.edges,211,2.2750000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,212,2.3000000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,213,2.325,edges (A)
+s2.PRO2.inc.solute_depth.edges,214,2.3500000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,215,2.375,edges (A)
+s2.PRO2.inc.solute_depth.edges,216,2.4000000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,217,2.4250000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,218,2.45,edges (A)
+s2.PRO2.inc.solute_depth.edges,219,2.4750000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,220,2.5,edges (A)
+s2.PRO2.inc.solute_depth.edges,221,2.5250000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,222,2.5500000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,223,2.575,edges (A)
+s2.PRO2.inc.solute_depth.edges,224,2.6000000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,225,2.625,edges (A)
+s2.PRO2.inc.solute_depth.edges,226,2.6500000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,227,2.6750000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,228,2.7,edges (A)
+s2.PRO2.inc.solute_depth.edges,229,2.7250000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,230,2.75,edges (A)
+s2.PRO2.inc.solute_depth.edges,231,2.7750000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,232,2.8000000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,233,2.825,edges (A)
+s2.PRO2.inc.solute_depth.edges,234,2.8500000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,235,2.875,edges (A)
+s2.PRO2.inc.solute_depth.edges,236,2.9000000000000004,edges (A)
+s2.PRO2.inc.solute_depth.edges,237,2.9250000000000007,edges (A)
+s2.PRO2.inc.solute_depth.edges,238,2.95,edges (A)
+s2.PRO2.inc.solute_depth.edges,239,2.9750000000000005,edges (A)
+s2.PRO2.inc.solute_depth.edges,240,3.0,edges (A)
+s2.PRO2.inc.solute_depth.counts,0,216,counts
+s2.PRO2.inc.solute_depth.counts,1,215,counts
+s2.PRO2.inc.solute_depth.counts,2,279,counts
+s2.PRO2.inc.solute_depth.counts,3,282,counts
+s2.PRO2.inc.solute_depth.counts,4,288,counts
+s2.PRO2.inc.solute_depth.counts,5,354,counts
+s2.PRO2.inc.solute_depth.counts,6,338,counts
+s2.PRO2.inc.solute_depth.counts,7,435,counts
+s2.PRO2.inc.solute_depth.counts,8,434,counts
+s2.PRO2.inc.solute_depth.counts,9,495,counts
+s2.PRO2.inc.solute_depth.counts,10,539,counts
+s2.PRO2.inc.solute_depth.counts,11,576,counts
+s2.PRO2.inc.solute_depth.counts,12,646,counts
+s2.PRO2.inc.solute_depth.counts,13,709,counts
+s2.PRO2.inc.solute_depth.counts,14,776,counts
+s2.PRO2.inc.solute_depth.counts,15,877,counts
+s2.PRO2.inc.solute_depth.counts,16,976,counts
+s2.PRO2.inc.solute_depth.counts,17,1052,counts
+s2.PRO2.inc.solute_depth.counts,18,1122,counts
+s2.PRO2.inc.solute_depth.counts,19,1265,counts
+s2.PRO2.inc.solute_depth.counts,20,1431,counts
+s2.PRO2.inc.solute_depth.counts,21,1583,counts
+s2.PRO2.inc.solute_depth.counts,22,1693,counts
+s2.PRO2.inc.solute_depth.counts,23,1796,counts
+s2.PRO2.inc.solute_depth.counts,24,2007,counts
+s2.PRO2.inc.solute_depth.counts,25,2257,counts
+s2.PRO2.inc.solute_depth.counts,26,2412,counts
+s2.PRO2.inc.solute_depth.counts,27,2783,counts
+s2.PRO2.inc.solute_depth.counts,28,2931,counts
+s2.PRO2.inc.solute_depth.counts,29,3121,counts
+s2.PRO2.inc.solute_depth.counts,30,3630,counts
+s2.PRO2.inc.solute_depth.counts,31,3935,counts
+s2.PRO2.inc.solute_depth.counts,32,4331,counts
+s2.PRO2.inc.solute_depth.counts,33,4740,counts
+s2.PRO2.inc.solute_depth.counts,34,5122,counts
+s2.PRO2.inc.solute_depth.counts,35,5747,counts
+s2.PRO2.inc.solute_depth.counts,36,6284,counts
+s2.PRO2.inc.solute_depth.counts,37,6901,counts
+s2.PRO2.inc.solute_depth.counts,38,7464,counts
+s2.PRO2.inc.solute_depth.counts,39,8109,counts
+s2.PRO2.inc.solute_depth.counts,40,9285,counts
+s2.PRO2.inc.solute_depth.counts,41,9998,counts
+s2.PRO2.inc.solute_depth.counts,42,10985,counts
+s2.PRO2.inc.solute_depth.counts,43,11950,counts
+s2.PRO2.inc.solute_depth.counts,44,12815,counts
+s2.PRO2.inc.solute_depth.counts,45,14680,counts
+s2.PRO2.inc.solute_depth.counts,46,15614,counts
+s2.PRO2.inc.solute_depth.counts,47,17288,counts
+s2.PRO2.inc.solute_depth.counts,48,18498,counts
+s2.PRO2.inc.solute_depth.counts,49,20264,counts
+s2.PRO2.inc.solute_depth.counts,50,23055,counts
+s2.PRO2.inc.solute_depth.counts,51,24364,counts
+s2.PRO2.inc.solute_depth.counts,52,27219,counts
+s2.PRO2.inc.solute_depth.counts,53,29580,counts
+s2.PRO2.inc.solute_depth.counts,54,31661,counts
+s2.PRO2.inc.solute_depth.counts,55,35959,counts
+s2.PRO2.inc.solute_depth.counts,56,38222,counts
+s2.PRO2.inc.solute_depth.counts,57,42096,counts
+s2.PRO2.inc.solute_depth.counts,58,45099,counts
+s2.PRO2.inc.solute_depth.counts,59,49319,counts
+s2.PRO2.inc.solute_depth.counts,60,56178,counts
+s2.PRO2.inc.solute_depth.counts,61,58783,counts
+s2.PRO2.inc.solute_depth.counts,62,64744,counts
+s2.PRO2.inc.solute_depth.counts,63,69330,counts
+s2.PRO2.inc.solute_depth.counts,64,76008,counts
+s2.PRO2.inc.solute_depth.counts,65,85160,counts
+s2.PRO2.inc.solute_depth.counts,66,89994,counts
+s2.PRO2.inc.solute_depth.counts,67,98467,counts
+s2.PRO2.inc.solute_depth.counts,68,105121,counts
+s2.PRO2.inc.solute_depth.counts,69,113832,counts
+s2.PRO2.inc.solute_depth.counts,70,127584,counts
+s2.PRO2.inc.solute_depth.counts,71,133293,counts
+s2.PRO2.inc.solute_depth.counts,72,146601,counts
+s2.PRO2.inc.solute_depth.counts,73,157105,counts
+s2.PRO2.inc.solute_depth.counts,74,168301,counts
+s2.PRO2.inc.solute_depth.counts,75,187605,counts
+s2.PRO2.inc.solute_depth.counts,76,196531,counts
+s2.PRO2.inc.solute_depth.counts,77,213384,counts
+s2.PRO2.inc.solute_depth.counts,78,227093,counts
+s2.PRO2.inc.solute_depth.counts,79,244299,counts
+s2.PRO2.inc.solute_depth.counts,80,270529,counts
+s2.PRO2.inc.solute_depth.counts,81,281550,counts
+s2.PRO2.inc.solute_depth.counts,82,304524,counts
+s2.PRO2.inc.solute_depth.counts,83,321374,counts
+s2.PRO2.inc.solute_depth.counts,84,344287,counts
+s2.PRO2.inc.solute_depth.counts,85,378097,counts
+s2.PRO2.inc.solute_depth.counts,86,391224,counts
+s2.PRO2.inc.solute_depth.counts,87,418908,counts
+s2.PRO2.inc.solute_depth.counts,88,442126,counts
+s2.PRO2.inc.solute_depth.counts,89,468020,counts
+s2.PRO2.inc.solute_depth.counts,90,511240,counts
+s2.PRO2.inc.solute_depth.counts,91,526191,counts
+s2.PRO2.inc.solute_depth.counts,92,560314,counts
+s2.PRO2.inc.solute_depth.counts,93,586229,counts
+s2.PRO2.inc.solute_depth.counts,94,615843,counts
+s2.PRO2.inc.solute_depth.counts,95,667884,counts
+s2.PRO2.inc.solute_depth.counts,96,679920,counts
+s2.PRO2.inc.solute_depth.counts,97,720562,counts
+s2.PRO2.inc.solute_depth.counts,98,744183,counts
+s2.PRO2.inc.solute_depth.counts,99,777213,counts
+s2.PRO2.inc.solute_depth.counts,100,836512,counts
+s2.PRO2.inc.solute_depth.counts,101,843374,counts
+s2.PRO2.inc.solute_depth.counts,102,885098,counts
+s2.PRO2.inc.solute_depth.counts,103,907688,counts
+s2.PRO2.inc.solute_depth.counts,104,937375,counts
+s2.PRO2.inc.solute_depth.counts,105,998156,counts
+s2.PRO2.inc.solute_depth.counts,106,997135,counts
+s2.PRO2.inc.solute_depth.counts,107,1037349,counts
+s2.PRO2.inc.solute_depth.counts,108,1053138,counts
+s2.PRO2.inc.solute_depth.counts,109,1075631,counts
+s2.PRO2.inc.solute_depth.counts,110,1133151,counts
+s2.PRO2.inc.solute_depth.counts,111,1123212,counts
+s2.PRO2.inc.solute_depth.counts,112,1155035,counts
+s2.PRO2.inc.solute_depth.counts,113,1157427,counts
+s2.PRO2.inc.solute_depth.counts,114,1172724,counts
+s2.PRO2.inc.solute_depth.counts,115,1223168,counts
+s2.PRO2.inc.solute_depth.counts,116,1197237,counts
+s2.PRO2.inc.solute_depth.counts,117,1219955,counts
+s2.PRO2.inc.solute_depth.counts,118,1210377,counts
+s2.PRO2.inc.solute_depth.counts,119,1212506,counts
+s2.PRO2.inc.solute_depth.counts,120,1252847,counts
+s2.PRO2.inc.solute_depth.counts,121,1211325,counts
+s2.PRO2.inc.solute_depth.counts,122,1217953,counts
+s2.PRO2.inc.solute_depth.counts,123,1196806,counts
+s2.PRO2.inc.solute_depth.counts,124,1186430,counts
+s2.PRO2.inc.solute_depth.counts,125,1211656,counts
+s2.PRO2.inc.solute_depth.counts,126,1158436,counts
+s2.PRO2.inc.solute_depth.counts,127,1152646,counts
+s2.PRO2.inc.solute_depth.counts,128,1122989,counts
+s2.PRO2.inc.solute_depth.counts,129,1100258,counts
+s2.PRO2.inc.solute_depth.counts,130,1111782,counts
+s2.PRO2.inc.solute_depth.counts,131,1053170,counts
+s2.PRO2.inc.solute_depth.counts,132,1039064,counts
+s2.PRO2.inc.solute_depth.counts,133,998108,counts
+s2.PRO2.inc.solute_depth.counts,134,965953,counts
+s2.PRO2.inc.solute_depth.counts,135,966371,counts
+s2.PRO2.inc.solute_depth.counts,136,906370,counts
+s2.PRO2.inc.solute_depth.counts,137,886101,counts
+s2.PRO2.inc.solute_depth.counts,138,844627,counts
+s2.PRO2.inc.solute_depth.counts,139,809593,counts
+s2.PRO2.inc.solute_depth.counts,140,801771,counts
+s2.PRO2.inc.solute_depth.counts,141,746048,counts
+s2.PRO2.inc.solute_depth.counts,142,720892,counts
+s2.PRO2.inc.solute_depth.counts,143,680572,counts
+s2.PRO2.inc.solute_depth.counts,144,646213,counts
+s2.PRO2.inc.solute_depth.counts,145,634958,counts
+s2.PRO2.inc.solute_depth.counts,146,584051,counts
+s2.PRO2.inc.solute_depth.counts,147,562104,counts
+s2.PRO2.inc.solute_depth.counts,148,525681,counts
+s2.PRO2.inc.solute_depth.counts,149,496522,counts
+s2.PRO2.inc.solute_depth.counts,150,482007,counts
+s2.PRO2.inc.solute_depth.counts,151,441832,counts
+s2.PRO2.inc.solute_depth.counts,152,419509,counts
+s2.PRO2.inc.solute_depth.counts,153,390858,counts
+s2.PRO2.inc.solute_depth.counts,154,366113,counts
+s2.PRO2.inc.solute_depth.counts,155,355296,counts
+s2.PRO2.inc.solute_depth.counts,156,321941,counts
+s2.PRO2.inc.solute_depth.counts,157,303392,counts
+s2.PRO2.inc.solute_depth.counts,158,280611,counts
+s2.PRO2.inc.solute_depth.counts,159,262458,counts
+s2.PRO2.inc.solute_depth.counts,160,251053,counts
+s2.PRO2.inc.solute_depth.counts,161,227081,counts
+s2.PRO2.inc.solute_depth.counts,162,214335,counts
+s2.PRO2.inc.solute_depth.counts,163,195752,counts
+s2.PRO2.inc.solute_depth.counts,164,181385,counts
+s2.PRO2.inc.solute_depth.counts,165,173739,counts
+s2.PRO2.inc.solute_depth.counts,166,156876,counts
+s2.PRO2.inc.solute_depth.counts,167,146707,counts
+s2.PRO2.inc.solute_depth.counts,168,134035,counts
+s2.PRO2.inc.solute_depth.counts,169,124268,counts
+s2.PRO2.inc.solute_depth.counts,170,117461,counts
+s2.PRO2.inc.solute_depth.counts,171,105377,counts
+s2.PRO2.inc.solute_depth.counts,172,98345,counts
+s2.PRO2.inc.solute_depth.counts,173,89771,counts
+s2.PRO2.inc.solute_depth.counts,174,82568,counts
+s2.PRO2.inc.solute_depth.counts,175,77942,counts
+s2.PRO2.inc.solute_depth.counts,176,69974,counts
+s2.PRO2.inc.solute_depth.counts,177,64736,counts
+s2.PRO2.inc.solute_depth.counts,178,58753,counts
+s2.PRO2.inc.solute_depth.counts,179,54141,counts
+s2.PRO2.inc.solute_depth.counts,180,51156,counts
+s2.PRO2.inc.solute_depth.counts,181,45269,counts
+s2.PRO2.inc.solute_depth.counts,182,42142,counts
+s2.PRO2.inc.solute_depth.counts,183,38345,counts
+s2.PRO2.inc.solute_depth.counts,184,34823,counts
+s2.PRO2.inc.solute_depth.counts,185,32987,counts
+s2.PRO2.inc.solute_depth.counts,186,29399,counts
+s2.PRO2.inc.solute_depth.counts,187,26907,counts
+s2.PRO2.inc.solute_depth.counts,188,24490,counts
+s2.PRO2.inc.solute_depth.counts,189,22509,counts
+s2.PRO2.inc.solute_depth.counts,190,20961,counts
+s2.PRO2.inc.solute_depth.counts,191,18628,counts
+s2.PRO2.inc.solute_depth.counts,192,17310,counts
+s2.PRO2.inc.solute_depth.counts,193,15666,counts
+s2.PRO2.inc.solute_depth.counts,194,14363,counts
+s2.PRO2.inc.solute_depth.counts,195,13170,counts
+s2.PRO2.inc.solute_depth.counts,196,11771,counts
+s2.PRO2.inc.solute_depth.counts,197,10794,counts
+s2.PRO2.inc.solute_depth.counts,198,9729,counts
+s2.PRO2.inc.solute_depth.counts,199,8959,counts
+s2.PRO2.inc.solute_depth.counts,200,8424,counts
+s2.PRO2.inc.solute_depth.counts,201,7386,counts
+s2.PRO2.inc.solute_depth.counts,202,7034,counts
+s2.PRO2.inc.solute_depth.counts,203,6132,counts
+s2.PRO2.inc.solute_depth.counts,204,5675,counts
+s2.PRO2.inc.solute_depth.counts,205,5437,counts
+s2.PRO2.inc.solute_depth.counts,206,4652,counts
+s2.PRO2.inc.solute_depth.counts,207,4370,counts
+s2.PRO2.inc.solute_depth.counts,208,3898,counts
+s2.PRO2.inc.solute_depth.counts,209,3478,counts
+s2.PRO2.inc.solute_depth.counts,210,3291,counts
+s2.PRO2.inc.solute_depth.counts,211,2914,counts
+s2.PRO2.inc.solute_depth.counts,212,2699,counts
+s2.PRO2.inc.solute_depth.counts,213,2374,counts
+s2.PRO2.inc.solute_depth.counts,214,2203,counts
+s2.PRO2.inc.solute_depth.counts,215,2002,counts
+s2.PRO2.inc.solute_depth.counts,216,1836,counts
+s2.PRO2.inc.solute_depth.counts,217,1702,counts
+s2.PRO2.inc.solute_depth.counts,218,1445,counts
+s2.PRO2.inc.solute_depth.counts,219,1371,counts
+s2.PRO2.inc.solute_depth.counts,220,1213,counts
+s2.PRO2.inc.solute_depth.counts,221,1154,counts
+s2.PRO2.inc.solute_depth.counts,222,1033,counts
+s2.PRO2.inc.solute_depth.counts,223,899,counts
+s2.PRO2.inc.solute_depth.counts,224,855,counts
+s2.PRO2.inc.solute_depth.counts,225,821,counts
+s2.PRO2.inc.solute_depth.counts,226,669,counts
+s2.PRO2.inc.solute_depth.counts,227,597,counts
+s2.PRO2.inc.solute_depth.counts,228,592,counts
+s2.PRO2.inc.solute_depth.counts,229,513,counts
+s2.PRO2.inc.solute_depth.counts,230,507,counts
+s2.PRO2.inc.solute_depth.counts,231,450,counts
+s2.PRO2.inc.solute_depth.counts,232,377,counts
+s2.PRO2.inc.solute_depth.counts,233,359,counts
+s2.PRO2.inc.solute_depth.counts,234,311,counts
+s2.PRO2.inc.solute_depth.counts,235,360,counts
+s2.PRO2.inc.solute_depth.counts,236,256,counts
+s2.PRO2.inc.solute_depth.counts,237,258,counts
+s2.PRO2.inc.solute_depth.counts,238,210,counts
+s2.PRO2.inc.solute_depth.counts,239,202,counts
+s2.PRO2.inc.solute_depth.sd_A,0,0.5987980644376575,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.solute_depth.sd_A,1,0.5967236637524633,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.solute_depth.sd_A,2,0.5958472038184248,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.solute_depth.sd_A,3,0.5983175624198148,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.solute_depth.sd_A,4,0.597580223259799,SD of the 1 ps increments per replica (A; S11)
+s2.PRO2.inc.solute_depth.sd_A,5,0.5973513883733214,SD of the 1 ps increments per replica (A; S11)

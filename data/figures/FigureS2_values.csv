@@ -1,0 +1,53 @@
+key,index,value,note
+s12.ala.dt_ps,0,0.2,saved-frame interval (ps)
+s12.ala.dt_ps,1,0.4,saved-frame interval (ps)
+s12.ala.dt_ps,2,1.0,saved-frame interval (ps)
+s12.ala.dt_ps,3,2.0,saved-frame interval (ps)
+s12.ala.dt_ps,4,5.0,saved-frame interval (ps)
+s12.ala.dt_ps,5,10.0,saved-frame interval (ps)
+s12.ala.dt_ps,6,20.0,saved-frame interval (ps)
+s12.ala.dt_ps,7,50.0,saved-frame interval (ps)
+s12.ala.dt_ps,8,100.0,saved-frame interval (ps)
+s12.ala.k.pc_hill,0,0.006975379936862319,k distance-difference
+s12.ala.k.pc_hill,1,0.00678038347140376,k distance-difference
+s12.ala.k.pc_hill,2,0.006438348976345511,k distance-difference
+s12.ala.k.pc_hill,3,0.006091078695898255,k distance-difference
+s12.ala.k.pc_hill,4,0.005437507405480073,k distance-difference
+s12.ala.k.pc_hill,5,0.004653273379811064,k distance-difference
+s12.ala.k.pc_hill,6,0.003559362743125787,k distance-difference
+s12.ala.k.pc_hill,7,0.00203325268440943,k distance-difference
+s12.ala.k.pc_hill,8,0.0011721149747542438,k distance-difference
+s12.ala.k.ang_hill,0,0.006521360801655202,k angular cores
+s12.ala.k.ang_hill,1,0.00634019490778197,k angular cores
+s12.ala.k.ang_hill,2,0.006027107007501322,k angular cores
+s12.ala.k.ang_hill,3,0.005683950902572981,k angular cores
+s12.ala.k.ang_hill,4,0.004987888802474375,k angular cores
+s12.ala.k.ang_hill,5,0.0041306973710496615,k angular cores
+s12.ala.k.ang_hill,6,0.003011775043936731,k angular cores
+s12.ala.k.ang_hill,7,0.0016140397202031242,k angular cores
+s12.ala.k.ang_hill,8,0.0008992072281108826,k angular cores
+s12.ala.k.pc_core,0,0.006936628033268033,k distance-difference
+s12.ala.k.pc_core,1,0.006775357527616278,k distance-difference
+s12.ala.k.pc_core,2,0.006477629118792558,k distance-difference
+s12.ala.k.pc_core,3,0.006166196269360311,k distance-difference
+s12.ala.k.pc_core,4,0.005589471365184625,k distance-difference
+s12.ala.k.pc_core,5,0.004880370354346039,k distance-difference
+s12.ala.k.pc_core,6,0.003832163976818519,k distance-difference
+s12.ala.k.pc_core,7,0.0022633508989633126,k distance-difference
+s12.ala.k.pc_core,8,0.0013277415501020459,k distance-difference
+s12.ala.k.ang_core,0,0.00651636589601472,k angular cores
+s12.ala.k.ang_core,1,0.006350200566643964,k angular cores
+s12.ala.k.ang_core,2,0.0060632578924089625,k angular cores
+s12.ala.k.ang_core,3,0.005749308476784561,k angular cores
+s12.ala.k.ang_core,4,0.005115465672203505,k angular cores
+s12.ala.k.ang_core,5,0.004308675725990194,k angular cores
+s12.ala.k.ang_core,6,0.003204818916604018,k angular cores
+s12.ala.k.ang_core,7,0.0017557306723616566,k angular cores
+s12.ala.k.ang_core,8,0.0009880537340531354,k angular cores
+const.B,,1.074,B
+s12.frame.alphaR.phi_deg,,-70.09,phi
+s12.frame.alphaR.psi_deg,,-17.87,psi
+s12.frame.alphaR.time_ps,,5000.000014907028,time
+s12.frame.beta.phi_deg,,-122.27,phi
+s12.frame.beta.psi_deg,,154.85,psi
+s12.frame.beta.time_ps,,14000.00004173968,time

@@ -1,0 +1,130 @@
+key,index,value,note
+const.B,,1.074,band top
+const.Binv,,0.9310986964618249,band bottom (exact 1/B)
+f1b.in.PHEN.env.lo,,1.54334618902304,model envelope
+f1b.in.PHEN.env.hi,,1.6987471114432944,model envelope
+f1b.in.PHEN.full.ratio,,1.7713453343296341,full window
+f1b.in.PHEN.full.lo,,1.6666910003359194,
+f1b.in.PHEN.full.hi,,1.8825710901534665,
+f1b.in.PHEN.core.ratio,,1.7714869808377334,core-set point estimate (open ring)
+f1b.in.PHEN.half1.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.in.PHEN.half1.ratio,,1.875113189175614,half window
+f1b.in.PHEN.half1.lo,,1.7494074907984902,
+f1b.in.PHEN.half1.hi,,2.00985161588367,
+f1b.in.PHEN.half2.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.in.PHEN.half2.ratio,,1.686464921062246,half window
+f1b.in.PHEN.half2.lo,,1.5116972277972467,
+f1b.in.PHEN.half2.hi,,1.8814375509028551,
+f1b.in.PRO2.env.lo,,1.4793281812391468,model envelope
+f1b.in.PRO2.env.hi,,1.6557663479717686,model envelope
+f1b.in.PRO2.full.ratio,,1.6012511388760184,full window
+f1b.in.PRO2.full.lo,,1.5693624286970034,
+f1b.in.PRO2.full.hi,,1.6337878127237733,
+f1b.in.PRO2.core.ratio,,1.6012876430779186,core-set point estimate (open ring)
+f1b.in.PRO2.half1.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.in.PRO2.half1.ratio,,1.6313802067998693,half window
+f1b.in.PRO2.half1.lo,,1.566983950807592,
+f1b.in.PRO2.half1.hi,,1.6984228701045414,
+f1b.in.PRO2.half2.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.in.PRO2.half2.ratio,,1.5937872784232123,half window
+f1b.in.PRO2.half2.lo,,1.5522564681333375,
+f1b.in.PRO2.half2.hi,,1.6364292505853308,
+f1b.in.BENZ.env.lo,,1.2453907024361295,model envelope
+f1b.in.BENZ.env.hi,,1.4593644824554577,model envelope
+f1b.in.BENZ.full.ratio,,1.4845508387863129,full window
+f1b.in.BENZ.full.lo,,1.2572621538539477,
+f1b.in.BENZ.full.hi,,1.7529289227274112,
+f1b.in.BENZ.core.ratio,,1.4846018996616672,core-set point estimate (open ring)
+f1b.in.BENZ.half1.status,,SI,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.in.BENZ.half2.status,,SI,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.out.PHEN.env.lo,,1.2432739709129013,model envelope
+f1b.out.PHEN.env.hi,,1.4204388138010247,model envelope
+f1b.out.PHEN.full.ratio,,1.6298540636539611,full window
+f1b.out.PHEN.full.lo,,1.4928638991796577,
+f1b.out.PHEN.full.hi,,1.7794149019673258,
+f1b.out.PHEN.half1.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.out.PHEN.half1.ratio,,1.7108269815019992,half window
+f1b.out.PHEN.half1.lo,,1.59480708836633,
+f1b.out.PHEN.half1.hi,,1.8352871529016686,
+f1b.out.PHEN.half2.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.out.PHEN.half2.ratio,,1.560234432079915,half window
+f1b.out.PHEN.half2.lo,,1.3459975338429444,
+f1b.out.PHEN.half2.hi,,1.8085705373452647,
+f1b.out.PRO2.env.lo,,1.1464476799455185,model envelope
+f1b.out.PRO2.env.hi,,1.2085504059606615,model envelope
+f1b.out.PRO2.full.ratio,,1.4344029542030838,full window
+f1b.out.PRO2.full.lo,,1.4097669393468288,
+f1b.out.PRO2.full.hi,,1.4594694893184386,
+f1b.out.PRO2.half1.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.out.PRO2.half1.ratio,,1.450862950083807,half window
+f1b.out.PRO2.half1.lo,,1.403427960438726,
+f1b.out.PRO2.half1.hi,,1.499901212790318,
+f1b.out.PRO2.half2.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.out.PRO2.half2.ratio,,1.4216305512725917,half window
+f1b.out.PRO2.half2.lo,,1.3849290310358036,
+f1b.out.PRO2.half2.hi,,1.459304685670471,
+f1b.out.BENZ.env.lo,,1.1400428874758304,model envelope
+f1b.out.BENZ.env.hi,,1.3176639417923368,model envelope
+f1b.out.BENZ.full.ratio,,1.5285337637527305,full window
+f1b.out.BENZ.full.lo,,1.2938720108455095,
+f1b.out.BENZ.full.hi,,1.8057547016611832,
+f1b.out.BENZ.half1.status,,SI,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.out.BENZ.half2.status,,SI,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1b.wateredge.PRO2.ratio,,1.0961234147748273,"2-propanol water-edge ratio, point estimate (hollow triangle)"
+const.lnB,,0.071389996086673,reference line
+f1c.PHEN.Lwater,,0.25429378720277646,segment height
+f1c.PHEN.pct_water,,44.477224529474356,"share label, %"
+f1c.PHEN.Lcore,,0.22773648694449744,segment height
+f1c.PHEN.pct_core,,39.83222309441276,"share label, %"
+f1c.PHEN.inter,,0.0897090596195172,segment height
+f1c.PHEN.pct_inter,,15.690552376112882,"share label, %"
+f1c.PHEN.lnD,,0.5717393337667911,bar total (label)
+f1c.PRO2.Lwater,,0.09177978690794582,segment height
+f1c.PRO2.pct_water,,19.495041527527697,"share label, %"
+f1c.PRO2.Lcore,,0.3531821553747103,segment height
+f1c.PRO2.pct_core,,75.01979485654726,"share label, %"
+f1c.PRO2.inter,,0.0258233431877517,segment height
+f1c.PRO2.pct_inter,,5.485163615925052,"share label, %"
+f1c.PRO2.lnD,,0.4707852854704078,bar total (label)
+f1d.BENZ.env.lo,,2.4820999960462715,model envelope
+f1d.BENZ.env.hi,,3.06431905527636,model envelope
+f1d.BENZ.full.status,,main,event count of the full window (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.BENZ.full.ratio,,4.486007057056148,full window
+f1d.BENZ.full.lo,,4.45518817407074,
+f1d.BENZ.full.hi,,4.517039130486351,
+f1d.BENZ.half1.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.BENZ.half1.ratio,,4.4687200534012845,half window
+f1d.BENZ.half1.lo,,4.4067955925389395,
+f1d.BENZ.half1.hi,,4.531514679165215,
+f1d.BENZ.half2.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.BENZ.half2.ratio,,4.509487165469179,half window
+f1d.BENZ.half2.lo,,4.463475687905399,
+f1d.BENZ.half2.hi,,4.555972949653098,
+f1d.PHEN.env.lo,,1.4780718434026117,model envelope
+f1d.PHEN.env.hi,,1.8233193248315982,model envelope
+f1d.PHEN.full.status,,main,event count of the full window (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.PHEN.full.ratio,,5.010964706269501,full window
+f1d.PHEN.full.lo,,4.437430294278953,
+f1d.PHEN.full.hi,,5.658627994641823,
+f1d.PHEN.half1.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.PHEN.half1.ratio,,5.494371133965955,half window
+f1d.PHEN.half1.lo,,4.386817630214557,
+f1d.PHEN.half1.hi,,6.8815521187466935,
+f1d.PHEN.half2.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.PHEN.half2.ratio,,4.537217357479923,half window
+f1d.PHEN.half2.lo,,4.060091310340106,
+f1d.PHEN.half2.hi,,5.070413391095043,
+f1d.PRO2.env.lo,,2.083173653222196,model envelope
+f1d.PRO2.env.hi,,2.885451696213825,model envelope
+f1d.PRO2.full.status,,main,event count of the full window (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.PRO2.full.ratio,,5.050680309721786,full window
+f1d.PRO2.full.lo,,4.6807806264769845,
+f1d.PRO2.full.hi,,5.4498113940048345,
+f1d.PRO2.half1.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.PRO2.half1.ratio,,4.926144642199095,half window
+f1d.PRO2.half1.lo,,4.014844068428582,
+f1d.PRO2.half1.hi,,6.044294777646236,
+f1d.PRO2.half2.status,,main,event count of the half (S9): 'main' = each cell holds 50 or more Hill events; any other value = a cell holds fewer than 50
+f1d.PRO2.half2.ratio,,5.175785971876769,half window
+f1d.PRO2.half2.lo,,4.006570463581337,
+f1d.PRO2.half2.hi,,6.686207236383107,

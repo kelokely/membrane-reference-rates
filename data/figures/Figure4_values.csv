@@ -1,0 +1,1518 @@
+key,index,value,note
+bas.BENZ.classes,0,water,partner classes
+bas.BENZ.classes,1,choline,partner classes
+bas.BENZ.classes,2,phosphate,partner classes
+bas.BENZ.classes,3,glycerol_ester,partner classes
+bas.BENZ.classes,4,upper_chain,partner classes
+bas.BENZ.classes,5,lower_chain,partner classes
+bas.BENZ.classes,6,other_solute,partner classes
+bas.BENZ.classes,7,ions,partner classes
+bas.BENZ.share,"0,0",0.00023,"contact shares, bin x class"
+bas.BENZ.share,"0,1",0.0,"contact shares, bin x class"
+bas.BENZ.share,"0,2",0.0,"contact shares, bin x class"
+bas.BENZ.share,"0,3",0.00037,"contact shares, bin x class"
+bas.BENZ.share,"0,4",0.03399,"contact shares, bin x class"
+bas.BENZ.share,"0,5",0.91126,"contact shares, bin x class"
+bas.BENZ.share,"0,6",0.05415,"contact shares, bin x class"
+bas.BENZ.share,"0,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"1,0",0.00061,"contact shares, bin x class"
+bas.BENZ.share,"1,1",0.0,"contact shares, bin x class"
+bas.BENZ.share,"1,2",0.0,"contact shares, bin x class"
+bas.BENZ.share,"1,3",0.00098,"contact shares, bin x class"
+bas.BENZ.share,"1,4",0.04867,"contact shares, bin x class"
+bas.BENZ.share,"1,5",0.89344,"contact shares, bin x class"
+bas.BENZ.share,"1,6",0.05631,"contact shares, bin x class"
+bas.BENZ.share,"1,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"2,0",0.00133,"contact shares, bin x class"
+bas.BENZ.share,"2,1",0.0,"contact shares, bin x class"
+bas.BENZ.share,"2,2",4e-05,"contact shares, bin x class"
+bas.BENZ.share,"2,3",0.0026,"contact shares, bin x class"
+bas.BENZ.share,"2,4",0.0758,"contact shares, bin x class"
+bas.BENZ.share,"2,5",0.86949,"contact shares, bin x class"
+bas.BENZ.share,"2,6",0.05075,"contact shares, bin x class"
+bas.BENZ.share,"2,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"3,0",0.00293,"contact shares, bin x class"
+bas.BENZ.share,"3,1",0.00011,"contact shares, bin x class"
+bas.BENZ.share,"3,2",2e-05,"contact shares, bin x class"
+bas.BENZ.share,"3,3",0.00575,"contact shares, bin x class"
+bas.BENZ.share,"3,4",0.12052,"contact shares, bin x class"
+bas.BENZ.share,"3,5",0.81961,"contact shares, bin x class"
+bas.BENZ.share,"3,6",0.05106,"contact shares, bin x class"
+bas.BENZ.share,"3,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"4,0",0.00634,"contact shares, bin x class"
+bas.BENZ.share,"4,1",0.00017,"contact shares, bin x class"
+bas.BENZ.share,"4,2",2e-05,"contact shares, bin x class"
+bas.BENZ.share,"4,3",0.01491,"contact shares, bin x class"
+bas.BENZ.share,"4,4",0.174,"contact shares, bin x class"
+bas.BENZ.share,"4,5",0.75253,"contact shares, bin x class"
+bas.BENZ.share,"4,6",0.05203,"contact shares, bin x class"
+bas.BENZ.share,"4,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"5,0",0.01443,"contact shares, bin x class"
+bas.BENZ.share,"5,1",0.00091,"contact shares, bin x class"
+bas.BENZ.share,"5,2",9e-05,"contact shares, bin x class"
+bas.BENZ.share,"5,3",0.03062,"contact shares, bin x class"
+bas.BENZ.share,"5,4",0.24318,"contact shares, bin x class"
+bas.BENZ.share,"5,5",0.66241,"contact shares, bin x class"
+bas.BENZ.share,"5,6",0.04836,"contact shares, bin x class"
+bas.BENZ.share,"5,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"6,0",0.03013,"contact shares, bin x class"
+bas.BENZ.share,"6,1",0.00249,"contact shares, bin x class"
+bas.BENZ.share,"6,2",0.00029,"contact shares, bin x class"
+bas.BENZ.share,"6,3",0.05707,"contact shares, bin x class"
+bas.BENZ.share,"6,4",0.32299,"contact shares, bin x class"
+bas.BENZ.share,"6,5",0.53918,"contact shares, bin x class"
+bas.BENZ.share,"6,6",0.04786,"contact shares, bin x class"
+bas.BENZ.share,"6,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"7,0",0.04892,"contact shares, bin x class"
+bas.BENZ.share,"7,1",0.00446,"contact shares, bin x class"
+bas.BENZ.share,"7,2",0.00084,"contact shares, bin x class"
+bas.BENZ.share,"7,3",0.08865,"contact shares, bin x class"
+bas.BENZ.share,"7,4",0.37683,"contact shares, bin x class"
+bas.BENZ.share,"7,5",0.43893,"contact shares, bin x class"
+bas.BENZ.share,"7,6",0.04137,"contact shares, bin x class"
+bas.BENZ.share,"7,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"8,0",0.06769,"contact shares, bin x class"
+bas.BENZ.share,"8,1",0.0072,"contact shares, bin x class"
+bas.BENZ.share,"8,2",0.00176,"contact shares, bin x class"
+bas.BENZ.share,"8,3",0.1191,"contact shares, bin x class"
+bas.BENZ.share,"8,4",0.41918,"contact shares, bin x class"
+bas.BENZ.share,"8,5",0.3446,"contact shares, bin x class"
+bas.BENZ.share,"8,6",0.04044,"contact shares, bin x class"
+bas.BENZ.share,"8,7",3e-05,"contact shares, bin x class"
+bas.BENZ.share,"9,0",0.09039,"contact shares, bin x class"
+bas.BENZ.share,"9,1",0.01134,"contact shares, bin x class"
+bas.BENZ.share,"9,2",0.00311,"contact shares, bin x class"
+bas.BENZ.share,"9,3",0.14852,"contact shares, bin x class"
+bas.BENZ.share,"9,4",0.44113,"contact shares, bin x class"
+bas.BENZ.share,"9,5",0.27259,"contact shares, bin x class"
+bas.BENZ.share,"9,6",0.03285,"contact shares, bin x class"
+bas.BENZ.share,"9,7",8e-05,"contact shares, bin x class"
+bas.BENZ.share,"10,0",0.11405,"contact shares, bin x class"
+bas.BENZ.share,"10,1",0.01502,"contact shares, bin x class"
+bas.BENZ.share,"10,2",0.00481,"contact shares, bin x class"
+bas.BENZ.share,"10,3",0.17731,"contact shares, bin x class"
+bas.BENZ.share,"10,4",0.44313,"contact shares, bin x class"
+bas.BENZ.share,"10,5",0.2168,"contact shares, bin x class"
+bas.BENZ.share,"10,6",0.02882,"contact shares, bin x class"
+bas.BENZ.share,"10,7",6e-05,"contact shares, bin x class"
+bas.BENZ.share,"11,0",0.13346,"contact shares, bin x class"
+bas.BENZ.share,"11,1",0.02202,"contact shares, bin x class"
+bas.BENZ.share,"11,2",0.00584,"contact shares, bin x class"
+bas.BENZ.share,"11,3",0.19933,"contact shares, bin x class"
+bas.BENZ.share,"11,4",0.43887,"contact shares, bin x class"
+bas.BENZ.share,"11,5",0.17461,"contact shares, bin x class"
+bas.BENZ.share,"11,6",0.02578,"contact shares, bin x class"
+bas.BENZ.share,"11,7",7e-05,"contact shares, bin x class"
+bas.BENZ.share,"12,0",0.1588,"contact shares, bin x class"
+bas.BENZ.share,"12,1",0.02642,"contact shares, bin x class"
+bas.BENZ.share,"12,2",0.00761,"contact shares, bin x class"
+bas.BENZ.share,"12,3",0.21881,"contact shares, bin x class"
+bas.BENZ.share,"12,4",0.42228,"contact shares, bin x class"
+bas.BENZ.share,"12,5",0.14153,"contact shares, bin x class"
+bas.BENZ.share,"12,6",0.02438,"contact shares, bin x class"
+bas.BENZ.share,"12,7",0.00016,"contact shares, bin x class"
+bas.BENZ.share,"13,0",0.1835,"contact shares, bin x class"
+bas.BENZ.share,"13,1",0.03285,"contact shares, bin x class"
+bas.BENZ.share,"13,2",0.01082,"contact shares, bin x class"
+bas.BENZ.share,"13,3",0.23167,"contact shares, bin x class"
+bas.BENZ.share,"13,4",0.40439,"contact shares, bin x class"
+bas.BENZ.share,"13,5",0.11638,"contact shares, bin x class"
+bas.BENZ.share,"13,6",0.02038,"contact shares, bin x class"
+bas.BENZ.share,"13,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"14,0",0.20627,"contact shares, bin x class"
+bas.BENZ.share,"14,1",0.0399,"contact shares, bin x class"
+bas.BENZ.share,"14,2",0.01463,"contact shares, bin x class"
+bas.BENZ.share,"14,3",0.23854,"contact shares, bin x class"
+bas.BENZ.share,"14,4",0.38059,"contact shares, bin x class"
+bas.BENZ.share,"14,5",0.09982,"contact shares, bin x class"
+bas.BENZ.share,"14,6",0.02021,"contact shares, bin x class"
+bas.BENZ.share,"14,7",5e-05,"contact shares, bin x class"
+bas.BENZ.share,"15,0",0.23576,"contact shares, bin x class"
+bas.BENZ.share,"15,1",0.04702,"contact shares, bin x class"
+bas.BENZ.share,"15,2",0.02065,"contact shares, bin x class"
+bas.BENZ.share,"15,3",0.25244,"contact shares, bin x class"
+bas.BENZ.share,"15,4",0.34969,"contact shares, bin x class"
+bas.BENZ.share,"15,5",0.07714,"contact shares, bin x class"
+bas.BENZ.share,"15,6",0.0171,"contact shares, bin x class"
+bas.BENZ.share,"15,7",0.00019,"contact shares, bin x class"
+bas.BENZ.share,"16,0",0.2591,"contact shares, bin x class"
+bas.BENZ.share,"16,1",0.05714,"contact shares, bin x class"
+bas.BENZ.share,"16,2",0.02201,"contact shares, bin x class"
+bas.BENZ.share,"16,3",0.25856,"contact shares, bin x class"
+bas.BENZ.share,"16,4",0.32743,"contact shares, bin x class"
+bas.BENZ.share,"16,5",0.06143,"contact shares, bin x class"
+bas.BENZ.share,"16,6",0.01427,"contact shares, bin x class"
+bas.BENZ.share,"16,7",6e-05,"contact shares, bin x class"
+bas.BENZ.share,"17,0",0.29064,"contact shares, bin x class"
+bas.BENZ.share,"17,1",0.0664,"contact shares, bin x class"
+bas.BENZ.share,"17,2",0.02876,"contact shares, bin x class"
+bas.BENZ.share,"17,3",0.25613,"contact shares, bin x class"
+bas.BENZ.share,"17,4",0.29569,"contact shares, bin x class"
+bas.BENZ.share,"17,5",0.04945,"contact shares, bin x class"
+bas.BENZ.share,"17,6",0.01282,"contact shares, bin x class"
+bas.BENZ.share,"17,7",0.0001,"contact shares, bin x class"
+bas.BENZ.share,"18,0",0.31198,"contact shares, bin x class"
+bas.BENZ.share,"18,1",0.0658,"contact shares, bin x class"
+bas.BENZ.share,"18,2",0.03619,"contact shares, bin x class"
+bas.BENZ.share,"18,3",0.26495,"contact shares, bin x class"
+bas.BENZ.share,"18,4",0.26863,"contact shares, bin x class"
+bas.BENZ.share,"18,5",0.042,"contact shares, bin x class"
+bas.BENZ.share,"18,6",0.01026,"contact shares, bin x class"
+bas.BENZ.share,"18,7",0.00019,"contact shares, bin x class"
+bas.BENZ.share,"19,0",0.35523,"contact shares, bin x class"
+bas.BENZ.share,"19,1",0.08086,"contact shares, bin x class"
+bas.BENZ.share,"19,2",0.04202,"contact shares, bin x class"
+bas.BENZ.share,"19,3",0.26871,"contact shares, bin x class"
+bas.BENZ.share,"19,4",0.21645,"contact shares, bin x class"
+bas.BENZ.share,"19,5",0.03178,"contact shares, bin x class"
+bas.BENZ.share,"19,6",0.00494,"contact shares, bin x class"
+bas.BENZ.share,"19,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"20,0",0.4281,"contact shares, bin x class"
+bas.BENZ.share,"20,1",0.10177,"contact shares, bin x class"
+bas.BENZ.share,"20,2",0.05121,"contact shares, bin x class"
+bas.BENZ.share,"20,3",0.22915,"contact shares, bin x class"
+bas.BENZ.share,"20,4",0.16612,"contact shares, bin x class"
+bas.BENZ.share,"20,5",0.01904,"contact shares, bin x class"
+bas.BENZ.share,"20,6",0.0046,"contact shares, bin x class"
+bas.BENZ.share,"20,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"21,0",0.50551,"contact shares, bin x class"
+bas.BENZ.share,"21,1",0.10511,"contact shares, bin x class"
+bas.BENZ.share,"21,2",0.05405,"contact shares, bin x class"
+bas.BENZ.share,"21,3",0.2022,"contact shares, bin x class"
+bas.BENZ.share,"21,4",0.11512,"contact shares, bin x class"
+bas.BENZ.share,"21,5",0.00701,"contact shares, bin x class"
+bas.BENZ.share,"21,6",0.01101,"contact shares, bin x class"
+bas.BENZ.share,"21,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"22,0",0.67423,"contact shares, bin x class"
+bas.BENZ.share,"22,1",0.09072,"contact shares, bin x class"
+bas.BENZ.share,"22,2",0.03505,"contact shares, bin x class"
+bas.BENZ.share,"22,3",0.10103,"contact shares, bin x class"
+bas.BENZ.share,"22,4",0.09072,"contact shares, bin x class"
+bas.BENZ.share,"22,5",0.00825,"contact shares, bin x class"
+bas.BENZ.share,"22,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"22,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"23,0",0.78782,"contact shares, bin x class"
+bas.BENZ.share,"23,1",0.09234,"contact shares, bin x class"
+bas.BENZ.share,"23,2",0.04912,"contact shares, bin x class"
+bas.BENZ.share,"23,3",0.04322,"contact shares, bin x class"
+bas.BENZ.share,"23,4",0.0275,"contact shares, bin x class"
+bas.BENZ.share,"23,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"23,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"23,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"24,0",0.88056,"contact shares, bin x class"
+bas.BENZ.share,"24,1",0.08194,"contact shares, bin x class"
+bas.BENZ.share,"24,2",0.03056,"contact shares, bin x class"
+bas.BENZ.share,"24,3",0.00556,"contact shares, bin x class"
+bas.BENZ.share,"24,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"24,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"24,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"24,7",0.00139,"contact shares, bin x class"
+bas.BENZ.share,"25,0",0.90709,"contact shares, bin x class"
+bas.BENZ.share,"25,1",0.07264,"contact shares, bin x class"
+bas.BENZ.share,"25,2",0.01689,"contact shares, bin x class"
+bas.BENZ.share,"25,3",0.00169,"contact shares, bin x class"
+bas.BENZ.share,"25,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"25,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"25,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"25,7",0.00169,"contact shares, bin x class"
+bas.BENZ.share,"26,0",0.91367,"contact shares, bin x class"
+bas.BENZ.share,"26,1",0.06187,"contact shares, bin x class"
+bas.BENZ.share,"26,2",0.02302,"contact shares, bin x class"
+bas.BENZ.share,"26,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"26,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"26,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"26,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"26,7",0.00144,"contact shares, bin x class"
+bas.BENZ.share,"27,0",0.91247,"contact shares, bin x class"
+bas.BENZ.share,"27,1",0.07294,"contact shares, bin x class"
+bas.BENZ.share,"27,2",0.01459,"contact shares, bin x class"
+bas.BENZ.share,"27,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"27,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"27,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"27,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"27,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"28,0",0.95695,"contact shares, bin x class"
+bas.BENZ.share,"28,1",0.03813,"contact shares, bin x class"
+bas.BENZ.share,"28,2",0.00492,"contact shares, bin x class"
+bas.BENZ.share,"28,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"28,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"28,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"28,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"28,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"29,0",0.9398,"contact shares, bin x class"
+bas.BENZ.share,"29,1",0.04013,"contact shares, bin x class"
+bas.BENZ.share,"29,2",0.02007,"contact shares, bin x class"
+bas.BENZ.share,"29,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"29,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"29,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"29,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"29,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"30,0",0.97655,"contact shares, bin x class"
+bas.BENZ.share,"30,1",0.02207,"contact shares, bin x class"
+bas.BENZ.share,"30,2",0.00138,"contact shares, bin x class"
+bas.BENZ.share,"30,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"30,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"30,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"30,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"30,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"31,0",0.99018,"contact shares, bin x class"
+bas.BENZ.share,"31,1",0.00982,"contact shares, bin x class"
+bas.BENZ.share,"31,2",0.0,"contact shares, bin x class"
+bas.BENZ.share,"31,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"31,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"31,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"31,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"31,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"32,0",0.99725,"contact shares, bin x class"
+bas.BENZ.share,"32,1",0.00183,"contact shares, bin x class"
+bas.BENZ.share,"32,2",0.0,"contact shares, bin x class"
+bas.BENZ.share,"32,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"32,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"32,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"32,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"32,7",0.00092,"contact shares, bin x class"
+bas.BENZ.share,"33,0",1.0,"contact shares, bin x class"
+bas.BENZ.share,"33,1",0.0,"contact shares, bin x class"
+bas.BENZ.share,"33,2",0.0,"contact shares, bin x class"
+bas.BENZ.share,"33,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"33,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"33,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"33,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"33,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"34,0",1.0,"contact shares, bin x class"
+bas.BENZ.share,"34,1",0.0,"contact shares, bin x class"
+bas.BENZ.share,"34,2",0.0,"contact shares, bin x class"
+bas.BENZ.share,"34,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"34,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"34,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"34,6",0.0,"contact shares, bin x class"
+bas.BENZ.share,"34,7",0.0,"contact shares, bin x class"
+bas.BENZ.share,"35,0",0.9981,"contact shares, bin x class"
+bas.BENZ.share,"35,1",0.00038,"contact shares, bin x class"
+bas.BENZ.share,"35,2",0.0,"contact shares, bin x class"
+bas.BENZ.share,"35,3",0.0,"contact shares, bin x class"
+bas.BENZ.share,"35,4",0.0,"contact shares, bin x class"
+bas.BENZ.share,"35,5",0.0,"contact shares, bin x class"
+bas.BENZ.share,"35,6",0.00057,"contact shares, bin x class"
+bas.BENZ.share,"35,7",0.00095,"contact shares, bin x class"
+bas.BENZ.reliable,0,true,>= 500 molecule-frames
+bas.BENZ.reliable,1,true,>= 500 molecule-frames
+bas.BENZ.reliable,2,true,>= 500 molecule-frames
+bas.BENZ.reliable,3,true,>= 500 molecule-frames
+bas.BENZ.reliable,4,true,>= 500 molecule-frames
+bas.BENZ.reliable,5,true,>= 500 molecule-frames
+bas.BENZ.reliable,6,true,>= 500 molecule-frames
+bas.BENZ.reliable,7,true,>= 500 molecule-frames
+bas.BENZ.reliable,8,true,>= 500 molecule-frames
+bas.BENZ.reliable,9,true,>= 500 molecule-frames
+bas.BENZ.reliable,10,true,>= 500 molecule-frames
+bas.BENZ.reliable,11,true,>= 500 molecule-frames
+bas.BENZ.reliable,12,true,>= 500 molecule-frames
+bas.BENZ.reliable,13,true,>= 500 molecule-frames
+bas.BENZ.reliable,14,true,>= 500 molecule-frames
+bas.BENZ.reliable,15,true,>= 500 molecule-frames
+bas.BENZ.reliable,16,true,>= 500 molecule-frames
+bas.BENZ.reliable,17,true,>= 500 molecule-frames
+bas.BENZ.reliable,18,false,>= 500 molecule-frames
+bas.BENZ.reliable,19,false,>= 500 molecule-frames
+bas.BENZ.reliable,20,false,>= 500 molecule-frames
+bas.BENZ.reliable,21,false,>= 500 molecule-frames
+bas.BENZ.reliable,22,false,>= 500 molecule-frames
+bas.BENZ.reliable,23,false,>= 500 molecule-frames
+bas.BENZ.reliable,24,false,>= 500 molecule-frames
+bas.BENZ.reliable,25,false,>= 500 molecule-frames
+bas.BENZ.reliable,26,false,>= 500 molecule-frames
+bas.BENZ.reliable,27,false,>= 500 molecule-frames
+bas.BENZ.reliable,28,false,>= 500 molecule-frames
+bas.BENZ.reliable,29,false,>= 500 molecule-frames
+bas.BENZ.reliable,30,false,>= 500 molecule-frames
+bas.BENZ.reliable,31,false,>= 500 molecule-frames
+bas.BENZ.reliable,32,false,>= 500 molecule-frames
+bas.BENZ.reliable,33,false,>= 500 molecule-frames
+bas.BENZ.reliable,34,false,>= 500 molecule-frames
+bas.BENZ.reliable,35,false,>= 500 molecule-frames
+bas.BENZ.bin_A,,1.0,bin width (A)
+f1a.def.N.water,,30.0,N water edge
+f1a.def.N.core,,10.0,N core edge
+f1a.def.W.water,,26.0,W water edge
+f1a.def.W.core,,15.0,W core edge
+f1a.cp.BENZ,,15.0,1 kT basin edge (A)
+bas.BENZ.mf,0,8194,molecule-frames per bin
+bas.BENZ.mf,1,8070,molecule-frames per bin
+bas.BENZ.mf,2,7852,molecule-frames per bin
+bas.BENZ.mf,3,7199,molecule-frames per bin
+bas.BENZ.mf,4,6916,molecule-frames per bin
+bas.BENZ.mf,5,6456,molecule-frames per bin
+bas.BENZ.mf,6,6650,molecule-frames per bin
+bas.BENZ.mf,7,6788,molecule-frames per bin
+bas.BENZ.mf,8,7392,molecule-frames per bin
+bas.BENZ.mf,9,7751,molecule-frames per bin
+bas.BENZ.mf,10,7725,molecule-frames per bin
+bas.BENZ.mf,11,7135,molecule-frames per bin
+bas.BENZ.mf,12,6375,molecule-frames per bin
+bas.BENZ.mf,13,4932,molecule-frames per bin
+bas.BENZ.mf,14,3697,molecule-frames per bin
+bas.BENZ.mf,15,2414,molecule-frames per bin
+bas.BENZ.mf,16,1482,molecule-frames per bin
+bas.BENZ.mf,17,847,molecule-frames per bin
+bas.BENZ.mf,18,431,molecule-frames per bin
+bas.BENZ.mf,19,224,molecule-frames per bin
+bas.BENZ.mf,20,117,molecule-frames per bin
+bas.BENZ.mf,21,70,molecule-frames per bin
+bas.BENZ.mf,22,36,molecule-frames per bin
+bas.BENZ.mf,23,35,molecule-frames per bin
+bas.BENZ.mf,24,50,molecule-frames per bin
+bas.BENZ.mf,25,41,molecule-frames per bin
+bas.BENZ.mf,26,50,molecule-frames per bin
+bas.BENZ.mf,27,54,molecule-frames per bin
+bas.BENZ.mf,28,58,molecule-frames per bin
+bas.BENZ.mf,29,42,molecule-frames per bin
+bas.BENZ.mf,30,52,molecule-frames per bin
+bas.BENZ.mf,31,59,molecule-frames per bin
+bas.BENZ.mf,32,83,molecule-frames per bin
+bas.BENZ.mf,33,39,molecule-frames per bin
+bas.BENZ.mf,34,44,molecule-frames per bin
+bas.BENZ.mf,35,386,molecule-frames per bin
+bas.PHEN.classes,0,water,partner classes
+bas.PHEN.classes,1,choline,partner classes
+bas.PHEN.classes,2,phosphate,partner classes
+bas.PHEN.classes,3,glycerol_ester,partner classes
+bas.PHEN.classes,4,upper_chain,partner classes
+bas.PHEN.classes,5,lower_chain,partner classes
+bas.PHEN.classes,6,other_solute,partner classes
+bas.PHEN.classes,7,ions,partner classes
+bas.PHEN.share,"0,0",0.0416,"contact shares, bin x class"
+bas.PHEN.share,"0,1",0.00082,"contact shares, bin x class"
+bas.PHEN.share,"0,2",0.00245,"contact shares, bin x class"
+bas.PHEN.share,"0,3",0.05302,"contact shares, bin x class"
+bas.PHEN.share,"0,4",0.14682,"contact shares, bin x class"
+bas.PHEN.share,"0,5",0.73409,"contact shares, bin x class"
+bas.PHEN.share,"0,6",0.02121,"contact shares, bin x class"
+bas.PHEN.share,"0,7",0.0,"contact shares, bin x class"
+bas.PHEN.share,"1,0",0.04938,"contact shares, bin x class"
+bas.PHEN.share,"1,1",0.0078,"contact shares, bin x class"
+bas.PHEN.share,"1,2",0.0013,"contact shares, bin x class"
+bas.PHEN.share,"1,3",0.07667,"contact shares, bin x class"
+bas.PHEN.share,"1,4",0.20013,"contact shares, bin x class"
+bas.PHEN.share,"1,5",0.63158,"contact shares, bin x class"
+bas.PHEN.share,"1,6",0.03249,"contact shares, bin x class"
+bas.PHEN.share,"1,7",0.00065,"contact shares, bin x class"
+bas.PHEN.share,"2,0",0.07215,"contact shares, bin x class"
+bas.PHEN.share,"2,1",0.01342,"contact shares, bin x class"
+bas.PHEN.share,"2,2",0.00616,"contact shares, bin x class"
+bas.PHEN.share,"2,3",0.13851,"contact shares, bin x class"
+bas.PHEN.share,"2,4",0.28245,"contact shares, bin x class"
+bas.PHEN.share,"2,5",0.44561,"contact shares, bin x class"
+bas.PHEN.share,"2,6",0.0417,"contact shares, bin x class"
+bas.PHEN.share,"2,7",0.0,"contact shares, bin x class"
+bas.PHEN.share,"3,0",0.09048,"contact shares, bin x class"
+bas.PHEN.share,"3,1",0.01764,"contact shares, bin x class"
+bas.PHEN.share,"3,2",0.00303,"contact shares, bin x class"
+bas.PHEN.share,"3,3",0.13904,"contact shares, bin x class"
+bas.PHEN.share,"3,4",0.33631,"contact shares, bin x class"
+bas.PHEN.share,"3,5",0.37367,"contact shares, bin x class"
+bas.PHEN.share,"3,6",0.03945,"contact shares, bin x class"
+bas.PHEN.share,"3,7",0.00038,"contact shares, bin x class"
+bas.PHEN.share,"4,0",0.09906,"contact shares, bin x class"
+bas.PHEN.share,"4,1",0.02889,"contact shares, bin x class"
+bas.PHEN.share,"4,2",0.00777,"contact shares, bin x class"
+bas.PHEN.share,"4,3",0.14623,"contact shares, bin x class"
+bas.PHEN.share,"4,4",0.34662,"contact shares, bin x class"
+bas.PHEN.share,"4,5",0.32674,"contact shares, bin x class"
+bas.PHEN.share,"4,6",0.0447,"contact shares, bin x class"
+bas.PHEN.share,"4,7",0.0,"contact shares, bin x class"
+bas.PHEN.share,"5,0",0.11539,"contact shares, bin x class"
+bas.PHEN.share,"5,1",0.03769,"contact shares, bin x class"
+bas.PHEN.share,"5,2",0.01065,"contact shares, bin x class"
+bas.PHEN.share,"5,3",0.16264,"contact shares, bin x class"
+bas.PHEN.share,"5,4",0.37173,"contact shares, bin x class"
+bas.PHEN.share,"5,5",0.25693,"contact shares, bin x class"
+bas.PHEN.share,"5,6",0.04487,"contact shares, bin x class"
+bas.PHEN.share,"5,7",0.0001,"contact shares, bin x class"
+bas.PHEN.share,"6,0",0.12257,"contact shares, bin x class"
+bas.PHEN.share,"6,1",0.042,"contact shares, bin x class"
+bas.PHEN.share,"6,2",0.01124,"contact shares, bin x class"
+bas.PHEN.share,"6,3",0.17891,"contact shares, bin x class"
+bas.PHEN.share,"6,4",0.3824,"contact shares, bin x class"
+bas.PHEN.share,"6,5",0.22073,"contact shares, bin x class"
+bas.PHEN.share,"6,6",0.04195,"contact shares, bin x class"
+bas.PHEN.share,"6,7",0.00019,"contact shares, bin x class"
+bas.PHEN.share,"7,0",0.13332,"contact shares, bin x class"
+bas.PHEN.share,"7,1",0.04595,"contact shares, bin x class"
+bas.PHEN.share,"7,2",0.01264,"contact shares, bin x class"
+bas.PHEN.share,"7,3",0.18533,"contact shares, bin x class"
+bas.PHEN.share,"7,4",0.38744,"contact shares, bin x class"
+bas.PHEN.share,"7,5",0.19566,"contact shares, bin x class"
+bas.PHEN.share,"7,6",0.0395,"contact shares, bin x class"
+bas.PHEN.share,"7,7",0.00015,"contact shares, bin x class"
+bas.PHEN.share,"8,0",0.14463,"contact shares, bin x class"
+bas.PHEN.share,"8,1",0.05359,"contact shares, bin x class"
+bas.PHEN.share,"8,2",0.01786,"contact shares, bin x class"
+bas.PHEN.share,"8,3",0.19546,"contact shares, bin x class"
+bas.PHEN.share,"8,4",0.38246,"contact shares, bin x class"
+bas.PHEN.share,"8,5",0.1672,"contact shares, bin x class"
+bas.PHEN.share,"8,6",0.03867,"contact shares, bin x class"
+bas.PHEN.share,"8,7",0.00013,"contact shares, bin x class"
+bas.PHEN.share,"9,0",0.15392,"contact shares, bin x class"
+bas.PHEN.share,"9,1",0.05781,"contact shares, bin x class"
+bas.PHEN.share,"9,2",0.01901,"contact shares, bin x class"
+bas.PHEN.share,"9,3",0.20395,"contact shares, bin x class"
+bas.PHEN.share,"9,4",0.38271,"contact shares, bin x class"
+bas.PHEN.share,"9,5",0.14727,"contact shares, bin x class"
+bas.PHEN.share,"9,6",0.03507,"contact shares, bin x class"
+bas.PHEN.share,"9,7",0.00025,"contact shares, bin x class"
+bas.PHEN.share,"10,0",0.16486,"contact shares, bin x class"
+bas.PHEN.share,"10,1",0.06262,"contact shares, bin x class"
+bas.PHEN.share,"10,2",0.02396,"contact shares, bin x class"
+bas.PHEN.share,"10,3",0.21666,"contact shares, bin x class"
+bas.PHEN.share,"10,4",0.37032,"contact shares, bin x class"
+bas.PHEN.share,"10,5",0.12712,"contact shares, bin x class"
+bas.PHEN.share,"10,6",0.03422,"contact shares, bin x class"
+bas.PHEN.share,"10,7",0.00026,"contact shares, bin x class"
+bas.PHEN.share,"11,0",0.1753,"contact shares, bin x class"
+bas.PHEN.share,"11,1",0.07059,"contact shares, bin x class"
+bas.PHEN.share,"11,2",0.02766,"contact shares, bin x class"
+bas.PHEN.share,"11,3",0.22462,"contact shares, bin x class"
+bas.PHEN.share,"11,4",0.36068,"contact shares, bin x class"
+bas.PHEN.share,"11,5",0.10932,"contact shares, bin x class"
+bas.PHEN.share,"11,6",0.03165,"contact shares, bin x class"
+bas.PHEN.share,"11,7",0.00018,"contact shares, bin x class"
+bas.PHEN.share,"12,0",0.18719,"contact shares, bin x class"
+bas.PHEN.share,"12,1",0.07587,"contact shares, bin x class"
+bas.PHEN.share,"12,2",0.03316,"contact shares, bin x class"
+bas.PHEN.share,"12,3",0.23586,"contact shares, bin x class"
+bas.PHEN.share,"12,4",0.34459,"contact shares, bin x class"
+bas.PHEN.share,"12,5",0.09272,"contact shares, bin x class"
+bas.PHEN.share,"12,6",0.03044,"contact shares, bin x class"
+bas.PHEN.share,"12,7",0.00016,"contact shares, bin x class"
+bas.PHEN.share,"13,0",0.20187,"contact shares, bin x class"
+bas.PHEN.share,"13,1",0.08157,"contact shares, bin x class"
+bas.PHEN.share,"13,2",0.03806,"contact shares, bin x class"
+bas.PHEN.share,"13,3",0.24228,"contact shares, bin x class"
+bas.PHEN.share,"13,4",0.32909,"contact shares, bin x class"
+bas.PHEN.share,"13,5",0.07841,"contact shares, bin x class"
+bas.PHEN.share,"13,6",0.0284,"contact shares, bin x class"
+bas.PHEN.share,"13,7",0.00031,"contact shares, bin x class"
+bas.PHEN.share,"14,0",0.21751,"contact shares, bin x class"
+bas.PHEN.share,"14,1",0.08658,"contact shares, bin x class"
+bas.PHEN.share,"14,2",0.04377,"contact shares, bin x class"
+bas.PHEN.share,"14,3",0.24767,"contact shares, bin x class"
+bas.PHEN.share,"14,4",0.30991,"contact shares, bin x class"
+bas.PHEN.share,"14,5",0.06648,"contact shares, bin x class"
+bas.PHEN.share,"14,6",0.02781,"contact shares, bin x class"
+bas.PHEN.share,"14,7",0.00028,"contact shares, bin x class"
+bas.PHEN.share,"15,0",0.23619,"contact shares, bin x class"
+bas.PHEN.share,"15,1",0.09052,"contact shares, bin x class"
+bas.PHEN.share,"15,2",0.05125,"contact shares, bin x class"
+bas.PHEN.share,"15,3",0.25163,"contact shares, bin x class"
+bas.PHEN.share,"15,4",0.28783,"contact shares, bin x class"
+bas.PHEN.share,"15,5",0.05642,"contact shares, bin x class"
+bas.PHEN.share,"15,6",0.02584,"contact shares, bin x class"
+bas.PHEN.share,"15,7",0.00032,"contact shares, bin x class"
+bas.PHEN.share,"16,0",0.2553,"contact shares, bin x class"
+bas.PHEN.share,"16,1",0.09673,"contact shares, bin x class"
+bas.PHEN.share,"16,2",0.05775,"contact shares, bin x class"
+bas.PHEN.share,"16,3",0.25456,"contact shares, bin x class"
+bas.PHEN.share,"16,4",0.26417,"contact shares, bin x class"
+bas.PHEN.share,"16,5",0.04663,"contact shares, bin x class"
+bas.PHEN.share,"16,6",0.02458,"contact shares, bin x class"
+bas.PHEN.share,"16,7",0.00028,"contact shares, bin x class"
+bas.PHEN.share,"17,0",0.28113,"contact shares, bin x class"
+bas.PHEN.share,"17,1",0.10261,"contact shares, bin x class"
+bas.PHEN.share,"17,2",0.06234,"contact shares, bin x class"
+bas.PHEN.share,"17,3",0.25728,"contact shares, bin x class"
+bas.PHEN.share,"17,4",0.23536,"contact shares, bin x class"
+bas.PHEN.share,"17,5",0.0365,"contact shares, bin x class"
+bas.PHEN.share,"17,6",0.0246,"contact shares, bin x class"
+bas.PHEN.share,"17,7",0.00018,"contact shares, bin x class"
+bas.PHEN.share,"18,0",0.30441,"contact shares, bin x class"
+bas.PHEN.share,"18,1",0.10589,"contact shares, bin x class"
+bas.PHEN.share,"18,2",0.06848,"contact shares, bin x class"
+bas.PHEN.share,"18,3",0.2545,"contact shares, bin x class"
+bas.PHEN.share,"18,4",0.21694,"contact shares, bin x class"
+bas.PHEN.share,"18,5",0.02945,"contact shares, bin x class"
+bas.PHEN.share,"18,6",0.02005,"contact shares, bin x class"
+bas.PHEN.share,"18,7",0.00029,"contact shares, bin x class"
+bas.PHEN.share,"19,0",0.33488,"contact shares, bin x class"
+bas.PHEN.share,"19,1",0.12136,"contact shares, bin x class"
+bas.PHEN.share,"19,2",0.07513,"contact shares, bin x class"
+bas.PHEN.share,"19,3",0.24468,"contact shares, bin x class"
+bas.PHEN.share,"19,4",0.18152,"contact shares, bin x class"
+bas.PHEN.share,"19,5",0.02304,"contact shares, bin x class"
+bas.PHEN.share,"19,6",0.01908,"contact shares, bin x class"
+bas.PHEN.share,"19,7",0.00032,"contact shares, bin x class"
+bas.PHEN.share,"20,0",0.38089,"contact shares, bin x class"
+bas.PHEN.share,"20,1",0.12003,"contact shares, bin x class"
+bas.PHEN.share,"20,2",0.07502,"contact shares, bin x class"
+bas.PHEN.share,"20,3",0.22679,"contact shares, bin x class"
+bas.PHEN.share,"20,4",0.16368,"contact shares, bin x class"
+bas.PHEN.share,"20,5",0.01994,"contact shares, bin x class"
+bas.PHEN.share,"20,6",0.01336,"contact shares, bin x class"
+bas.PHEN.share,"20,7",0.00029,"contact shares, bin x class"
+bas.PHEN.share,"21,0",0.45793,"contact shares, bin x class"
+bas.PHEN.share,"21,1",0.1278,"contact shares, bin x class"
+bas.PHEN.share,"21,2",0.08268,"contact shares, bin x class"
+bas.PHEN.share,"21,3",0.1869,"contact shares, bin x class"
+bas.PHEN.share,"21,4",0.12067,"contact shares, bin x class"
+bas.PHEN.share,"21,5",0.0099,"contact shares, bin x class"
+bas.PHEN.share,"21,6",0.01339,"contact shares, bin x class"
+bas.PHEN.share,"21,7",0.00073,"contact shares, bin x class"
+bas.PHEN.share,"22,0",0.52978,"contact shares, bin x class"
+bas.PHEN.share,"22,1",0.13089,"contact shares, bin x class"
+bas.PHEN.share,"22,2",0.08378,"contact shares, bin x class"
+bas.PHEN.share,"22,3",0.16,"contact shares, bin x class"
+bas.PHEN.share,"22,4",0.07578,"contact shares, bin x class"
+bas.PHEN.share,"22,5",0.00556,"contact shares, bin x class"
+bas.PHEN.share,"22,6",0.01289,"contact shares, bin x class"
+bas.PHEN.share,"22,7",0.00133,"contact shares, bin x class"
+bas.PHEN.share,"23,0",0.65772,"contact shares, bin x class"
+bas.PHEN.share,"23,1",0.12878,"contact shares, bin x class"
+bas.PHEN.share,"23,2",0.07258,"contact shares, bin x class"
+bas.PHEN.share,"23,3",0.08529,"contact shares, bin x class"
+bas.PHEN.share,"23,4",0.0466,"contact shares, bin x class"
+bas.PHEN.share,"23,5",0.00141,"contact shares, bin x class"
+bas.PHEN.share,"23,6",0.0065,"contact shares, bin x class"
+bas.PHEN.share,"23,7",0.00113,"contact shares, bin x class"
+bas.PHEN.share,"24,0",0.74902,"contact shares, bin x class"
+bas.PHEN.share,"24,1",0.12299,"contact shares, bin x class"
+bas.PHEN.share,"24,2",0.06631,"contact shares, bin x class"
+bas.PHEN.share,"24,3",0.03815,"contact shares, bin x class"
+bas.PHEN.share,"24,4",0.01783,"contact shares, bin x class"
+bas.PHEN.share,"24,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"24,6",0.00428,"contact shares, bin x class"
+bas.PHEN.share,"24,7",0.00143,"contact shares, bin x class"
+bas.PHEN.share,"25,0",0.81026,"contact shares, bin x class"
+bas.PHEN.share,"25,1",0.11811,"contact shares, bin x class"
+bas.PHEN.share,"25,2",0.04477,"contact shares, bin x class"
+bas.PHEN.share,"25,3",0.01894,"contact shares, bin x class"
+bas.PHEN.share,"25,4",0.00517,"contact shares, bin x class"
+bas.PHEN.share,"25,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"25,6",0.00103,"contact shares, bin x class"
+bas.PHEN.share,"25,7",0.00172,"contact shares, bin x class"
+bas.PHEN.share,"26,0",0.87236,"contact shares, bin x class"
+bas.PHEN.share,"26,1",0.08264,"contact shares, bin x class"
+bas.PHEN.share,"26,2",0.02893,"contact shares, bin x class"
+bas.PHEN.share,"26,3",0.01148,"contact shares, bin x class"
+bas.PHEN.share,"26,4",0.00275,"contact shares, bin x class"
+bas.PHEN.share,"26,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"26,6",0.00138,"contact shares, bin x class"
+bas.PHEN.share,"26,7",0.00046,"contact shares, bin x class"
+bas.PHEN.share,"27,0",0.91372,"contact shares, bin x class"
+bas.PHEN.share,"27,1",0.06692,"contact shares, bin x class"
+bas.PHEN.share,"27,2",0.01557,"contact shares, bin x class"
+bas.PHEN.share,"27,3",0.00168,"contact shares, bin x class"
+bas.PHEN.share,"27,4",0.00042,"contact shares, bin x class"
+bas.PHEN.share,"27,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"27,6",0.00084,"contact shares, bin x class"
+bas.PHEN.share,"27,7",0.00084,"contact shares, bin x class"
+bas.PHEN.share,"28,0",0.92681,"contact shares, bin x class"
+bas.PHEN.share,"28,1",0.05467,"contact shares, bin x class"
+bas.PHEN.share,"28,2",0.01235,"contact shares, bin x class"
+bas.PHEN.share,"28,3",0.00132,"contact shares, bin x class"
+bas.PHEN.share,"28,4",0.00088,"contact shares, bin x class"
+bas.PHEN.share,"28,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"28,6",0.0022,"contact shares, bin x class"
+bas.PHEN.share,"28,7",0.00176,"contact shares, bin x class"
+bas.PHEN.share,"29,0",0.93884,"contact shares, bin x class"
+bas.PHEN.share,"29,1",0.05045,"contact shares, bin x class"
+bas.PHEN.share,"29,2",0.00848,"contact shares, bin x class"
+bas.PHEN.share,"29,3",0.0,"contact shares, bin x class"
+bas.PHEN.share,"29,4",0.0,"contact shares, bin x class"
+bas.PHEN.share,"29,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"29,6",0.0,"contact shares, bin x class"
+bas.PHEN.share,"29,7",0.00223,"contact shares, bin x class"
+bas.PHEN.share,"30,0",0.97077,"contact shares, bin x class"
+bas.PHEN.share,"30,1",0.02636,"contact shares, bin x class"
+bas.PHEN.share,"30,2",0.00115,"contact shares, bin x class"
+bas.PHEN.share,"30,3",0.0,"contact shares, bin x class"
+bas.PHEN.share,"30,4",0.0,"contact shares, bin x class"
+bas.PHEN.share,"30,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"30,6",0.0,"contact shares, bin x class"
+bas.PHEN.share,"30,7",0.00172,"contact shares, bin x class"
+bas.PHEN.share,"31,0",0.97894,"contact shares, bin x class"
+bas.PHEN.share,"31,1",0.01404,"contact shares, bin x class"
+bas.PHEN.share,"31,2",0.00216,"contact shares, bin x class"
+bas.PHEN.share,"31,3",0.0,"contact shares, bin x class"
+bas.PHEN.share,"31,4",0.00108,"contact shares, bin x class"
+bas.PHEN.share,"31,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"31,6",0.00054,"contact shares, bin x class"
+bas.PHEN.share,"31,7",0.00324,"contact shares, bin x class"
+bas.PHEN.share,"32,0",0.99048,"contact shares, bin x class"
+bas.PHEN.share,"32,1",0.00635,"contact shares, bin x class"
+bas.PHEN.share,"32,2",0.0,"contact shares, bin x class"
+bas.PHEN.share,"32,3",0.0,"contact shares, bin x class"
+bas.PHEN.share,"32,4",0.0,"contact shares, bin x class"
+bas.PHEN.share,"32,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"32,6",0.00317,"contact shares, bin x class"
+bas.PHEN.share,"32,7",0.0,"contact shares, bin x class"
+bas.PHEN.share,"33,0",0.99565,"contact shares, bin x class"
+bas.PHEN.share,"33,1",0.00186,"contact shares, bin x class"
+bas.PHEN.share,"33,2",0.0,"contact shares, bin x class"
+bas.PHEN.share,"33,3",0.0,"contact shares, bin x class"
+bas.PHEN.share,"33,4",0.0,"contact shares, bin x class"
+bas.PHEN.share,"33,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"33,6",0.0,"contact shares, bin x class"
+bas.PHEN.share,"33,7",0.00249,"contact shares, bin x class"
+bas.PHEN.share,"34,0",0.99494,"contact shares, bin x class"
+bas.PHEN.share,"34,1",0.0,"contact shares, bin x class"
+bas.PHEN.share,"34,2",0.0,"contact shares, bin x class"
+bas.PHEN.share,"34,3",0.0,"contact shares, bin x class"
+bas.PHEN.share,"34,4",0.0,"contact shares, bin x class"
+bas.PHEN.share,"34,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"34,6",0.00169,"contact shares, bin x class"
+bas.PHEN.share,"34,7",0.00337,"contact shares, bin x class"
+bas.PHEN.share,"35,0",0.99724,"contact shares, bin x class"
+bas.PHEN.share,"35,1",0.00019,"contact shares, bin x class"
+bas.PHEN.share,"35,2",0.0,"contact shares, bin x class"
+bas.PHEN.share,"35,3",0.0,"contact shares, bin x class"
+bas.PHEN.share,"35,4",0.0,"contact shares, bin x class"
+bas.PHEN.share,"35,5",0.0,"contact shares, bin x class"
+bas.PHEN.share,"35,6",0.00038,"contact shares, bin x class"
+bas.PHEN.share,"35,7",0.00219,"contact shares, bin x class"
+bas.PHEN.reliable,0,false,>= 500 molecule-frames
+bas.PHEN.reliable,1,false,>= 500 molecule-frames
+bas.PHEN.reliable,2,false,>= 500 molecule-frames
+bas.PHEN.reliable,3,true,>= 500 molecule-frames
+bas.PHEN.reliable,4,true,>= 500 molecule-frames
+bas.PHEN.reliable,5,true,>= 500 molecule-frames
+bas.PHEN.reliable,6,true,>= 500 molecule-frames
+bas.PHEN.reliable,7,true,>= 500 molecule-frames
+bas.PHEN.reliable,8,true,>= 500 molecule-frames
+bas.PHEN.reliable,9,true,>= 500 molecule-frames
+bas.PHEN.reliable,10,true,>= 500 molecule-frames
+bas.PHEN.reliable,11,true,>= 500 molecule-frames
+bas.PHEN.reliable,12,true,>= 500 molecule-frames
+bas.PHEN.reliable,13,true,>= 500 molecule-frames
+bas.PHEN.reliable,14,true,>= 500 molecule-frames
+bas.PHEN.reliable,15,true,>= 500 molecule-frames
+bas.PHEN.reliable,16,true,>= 500 molecule-frames
+bas.PHEN.reliable,17,true,>= 500 molecule-frames
+bas.PHEN.reliable,18,true,>= 500 molecule-frames
+bas.PHEN.reliable,19,true,>= 500 molecule-frames
+bas.PHEN.reliable,20,true,>= 500 molecule-frames
+bas.PHEN.reliable,21,false,>= 500 molecule-frames
+bas.PHEN.reliable,22,false,>= 500 molecule-frames
+bas.PHEN.reliable,23,false,>= 500 molecule-frames
+bas.PHEN.reliable,24,false,>= 500 molecule-frames
+bas.PHEN.reliable,25,false,>= 500 molecule-frames
+bas.PHEN.reliable,26,false,>= 500 molecule-frames
+bas.PHEN.reliable,27,false,>= 500 molecule-frames
+bas.PHEN.reliable,28,false,>= 500 molecule-frames
+bas.PHEN.reliable,29,false,>= 500 molecule-frames
+bas.PHEN.reliable,30,false,>= 500 molecule-frames
+bas.PHEN.reliable,31,false,>= 500 molecule-frames
+bas.PHEN.reliable,32,false,>= 500 molecule-frames
+bas.PHEN.reliable,33,false,>= 500 molecule-frames
+bas.PHEN.reliable,34,false,>= 500 molecule-frames
+bas.PHEN.reliable,35,true,>= 500 molecule-frames
+bas.PHEN.bin_A,,1.0,bin width (A)
+f1a.cp.PHEN,,16.5,1 kT basin edge (A)
+bas.PHEN.mf,0,138,molecule-frames per bin
+bas.PHEN.mf,1,163,molecule-frames per bin
+bas.PHEN.mf,2,276,molecule-frames per bin
+bas.PHEN.mf,3,505,molecule-frames per bin
+bas.PHEN.mf,4,987,molecule-frames per bin
+bas.PHEN.mf,5,1824,molecule-frames per bin
+bas.PHEN.mf,6,3271,molecule-frames per bin
+bas.PHEN.mf,7,4994,molecule-frames per bin
+bas.PHEN.mf,8,7386,molecule-frames per bin
+bas.PHEN.mf,9,9624,molecule-frames per bin
+bas.PHEN.mf,10,11667,molecule-frames per bin
+bas.PHEN.mf,11,12833,molecule-frames per bin
+bas.PHEN.mf,12,12724,molecule-frames per bin
+bas.PHEN.mf,13,11614,molecule-frames per bin
+bas.PHEN.mf,14,9421,molecule-frames per bin
+bas.PHEN.mf,15,7158,molecule-frames per bin
+bas.PHEN.mf,16,5045,molecule-frames per bin
+bas.PHEN.mf,17,3272,molecule-frames per bin
+bas.PHEN.mf,18,2002,molecule-frames per bin
+bas.PHEN.mf,19,1195,molecule-frames per bin
+bas.PHEN.mf,20,636,molecule-frames per bin
+bas.PHEN.mf,21,416,molecule-frames per bin
+bas.PHEN.mf,22,263,molecule-frames per bin
+bas.PHEN.mf,23,207,molecule-frames per bin
+bas.PHEN.mf,24,168,molecule-frames per bin
+bas.PHEN.mf,25,174,molecule-frames per bin
+bas.PHEN.mf,26,132,molecule-frames per bin
+bas.PHEN.mf,27,145,molecule-frames per bin
+bas.PHEN.mf,28,141,molecule-frames per bin
+bas.PHEN.mf,29,140,molecule-frames per bin
+bas.PHEN.mf,30,112,molecule-frames per bin
+bas.PHEN.mf,31,116,molecule-frames per bin
+bas.PHEN.mf,32,103,molecule-frames per bin
+bas.PHEN.mf,33,103,molecule-frames per bin
+bas.PHEN.mf,34,116,molecule-frames per bin
+bas.PHEN.mf,35,675,molecule-frames per bin
+bas.PRO2.classes,0,water,partner classes
+bas.PRO2.classes,1,choline,partner classes
+bas.PRO2.classes,2,phosphate,partner classes
+bas.PRO2.classes,3,glycerol_ester,partner classes
+bas.PRO2.classes,4,upper_chain,partner classes
+bas.PRO2.classes,5,lower_chain,partner classes
+bas.PRO2.classes,6,other_solute,partner classes
+bas.PRO2.classes,7,ions,partner classes
+bas.PRO2.share,"0,0",0.01542,"contact shares, bin x class"
+bas.PRO2.share,"0,1",0.0,"contact shares, bin x class"
+bas.PRO2.share,"0,2",0.0,"contact shares, bin x class"
+bas.PRO2.share,"0,3",0.00881,"contact shares, bin x class"
+bas.PRO2.share,"0,4",0.04626,"contact shares, bin x class"
+bas.PRO2.share,"0,5",0.9207,"contact shares, bin x class"
+bas.PRO2.share,"0,6",0.00881,"contact shares, bin x class"
+bas.PRO2.share,"0,7",0.0,"contact shares, bin x class"
+bas.PRO2.share,"1,0",0.04462,"contact shares, bin x class"
+bas.PRO2.share,"1,1",0.00811,"contact shares, bin x class"
+bas.PRO2.share,"1,2",0.0,"contact shares, bin x class"
+bas.PRO2.share,"1,3",0.03043,"contact shares, bin x class"
+bas.PRO2.share,"1,4",0.09331,"contact shares, bin x class"
+bas.PRO2.share,"1,5",0.79108,"contact shares, bin x class"
+bas.PRO2.share,"1,6",0.03245,"contact shares, bin x class"
+bas.PRO2.share,"1,7",0.0,"contact shares, bin x class"
+bas.PRO2.share,"2,0",0.10567,"contact shares, bin x class"
+bas.PRO2.share,"2,1",0.0245,"contact shares, bin x class"
+bas.PRO2.share,"2,2",0.00153,"contact shares, bin x class"
+bas.PRO2.share,"2,3",0.08576,"contact shares, bin x class"
+bas.PRO2.share,"2,4",0.17917,"contact shares, bin x class"
+bas.PRO2.share,"2,5",0.58806,"contact shares, bin x class"
+bas.PRO2.share,"2,6",0.01531,"contact shares, bin x class"
+bas.PRO2.share,"2,7",0.0,"contact shares, bin x class"
+bas.PRO2.share,"3,0",0.14501,"contact shares, bin x class"
+bas.PRO2.share,"3,1",0.04359,"contact shares, bin x class"
+bas.PRO2.share,"3,2",0.00503,"contact shares, bin x class"
+bas.PRO2.share,"3,3",0.12238,"contact shares, bin x class"
+bas.PRO2.share,"3,4",0.22883,"contact shares, bin x class"
+bas.PRO2.share,"3,5",0.41827,"contact shares, bin x class"
+bas.PRO2.share,"3,6",0.03688,"contact shares, bin x class"
+bas.PRO2.share,"3,7",0.0,"contact shares, bin x class"
+bas.PRO2.share,"4,0",0.21778,"contact shares, bin x class"
+bas.PRO2.share,"4,1",0.04889,"contact shares, bin x class"
+bas.PRO2.share,"4,2",0.01244,"contact shares, bin x class"
+bas.PRO2.share,"4,3",0.14444,"contact shares, bin x class"
+bas.PRO2.share,"4,4",0.24578,"contact shares, bin x class"
+bas.PRO2.share,"4,5",0.29956,"contact shares, bin x class"
+bas.PRO2.share,"4,6",0.03022,"contact shares, bin x class"
+bas.PRO2.share,"4,7",0.00089,"contact shares, bin x class"
+bas.PRO2.share,"5,0",0.23911,"contact shares, bin x class"
+bas.PRO2.share,"5,1",0.06639,"contact shares, bin x class"
+bas.PRO2.share,"5,2",0.01011,"contact shares, bin x class"
+bas.PRO2.share,"5,3",0.16935,"contact shares, bin x class"
+bas.PRO2.share,"5,4",0.26971,"contact shares, bin x class"
+bas.PRO2.share,"5,5",0.21551,"contact shares, bin x class"
+bas.PRO2.share,"5,6",0.02956,"contact shares, bin x class"
+bas.PRO2.share,"5,7",0.00026,"contact shares, bin x class"
+bas.PRO2.share,"6,0",0.24618,"contact shares, bin x class"
+bas.PRO2.share,"6,1",0.0683,"contact shares, bin x class"
+bas.PRO2.share,"6,2",0.01731,"contact shares, bin x class"
+bas.PRO2.share,"6,3",0.17681,"contact shares, bin x class"
+bas.PRO2.share,"6,4",0.27558,"contact shares, bin x class"
+bas.PRO2.share,"6,5",0.18594,"contact shares, bin x class"
+bas.PRO2.share,"6,6",0.02941,"contact shares, bin x class"
+bas.PRO2.share,"6,7",0.00047,"contact shares, bin x class"
+bas.PRO2.share,"7,0",0.26681,"contact shares, bin x class"
+bas.PRO2.share,"7,1",0.06669,"contact shares, bin x class"
+bas.PRO2.share,"7,2",0.01802,"contact shares, bin x class"
+bas.PRO2.share,"7,3",0.19522,"contact shares, bin x class"
+bas.PRO2.share,"7,4",0.27068,"contact shares, bin x class"
+bas.PRO2.share,"7,5",0.15525,"contact shares, bin x class"
+bas.PRO2.share,"7,6",0.02685,"contact shares, bin x class"
+bas.PRO2.share,"7,7",0.00048,"contact shares, bin x class"
+bas.PRO2.share,"8,0",0.27411,"contact shares, bin x class"
+bas.PRO2.share,"8,1",0.07882,"contact shares, bin x class"
+bas.PRO2.share,"8,2",0.02274,"contact shares, bin x class"
+bas.PRO2.share,"8,3",0.20202,"contact shares, bin x class"
+bas.PRO2.share,"8,4",0.26534,"contact shares, bin x class"
+bas.PRO2.share,"8,5",0.13171,"contact shares, bin x class"
+bas.PRO2.share,"8,6",0.0247,"contact shares, bin x class"
+bas.PRO2.share,"8,7",0.00055,"contact shares, bin x class"
+bas.PRO2.share,"9,0",0.28702,"contact shares, bin x class"
+bas.PRO2.share,"9,1",0.07926,"contact shares, bin x class"
+bas.PRO2.share,"9,2",0.02606,"contact shares, bin x class"
+bas.PRO2.share,"9,3",0.21228,"contact shares, bin x class"
+bas.PRO2.share,"9,4",0.25596,"contact shares, bin x class"
+bas.PRO2.share,"9,5",0.11471,"contact shares, bin x class"
+bas.PRO2.share,"9,6",0.02432,"contact shares, bin x class"
+bas.PRO2.share,"9,7",0.00039,"contact shares, bin x class"
+bas.PRO2.share,"10,0",0.2966,"contact shares, bin x class"
+bas.PRO2.share,"10,1",0.08421,"contact shares, bin x class"
+bas.PRO2.share,"10,2",0.03129,"contact shares, bin x class"
+bas.PRO2.share,"10,3",0.2152,"contact shares, bin x class"
+bas.PRO2.share,"10,4",0.25187,"contact shares, bin x class"
+bas.PRO2.share,"10,5",0.09973,"contact shares, bin x class"
+bas.PRO2.share,"10,6",0.0204,"contact shares, bin x class"
+bas.PRO2.share,"10,7",0.0007,"contact shares, bin x class"
+bas.PRO2.share,"11,0",0.30495,"contact shares, bin x class"
+bas.PRO2.share,"11,1",0.08815,"contact shares, bin x class"
+bas.PRO2.share,"11,2",0.03452,"contact shares, bin x class"
+bas.PRO2.share,"11,3",0.22244,"contact shares, bin x class"
+bas.PRO2.share,"11,4",0.24402,"contact shares, bin x class"
+bas.PRO2.share,"11,5",0.08788,"contact shares, bin x class"
+bas.PRO2.share,"11,6",0.01711,"contact shares, bin x class"
+bas.PRO2.share,"11,7",0.00094,"contact shares, bin x class"
+bas.PRO2.share,"12,0",0.31923,"contact shares, bin x class"
+bas.PRO2.share,"12,1",0.09163,"contact shares, bin x class"
+bas.PRO2.share,"12,2",0.0423,"contact shares, bin x class"
+bas.PRO2.share,"12,3",0.22355,"contact shares, bin x class"
+bas.PRO2.share,"12,4",0.2321,"contact shares, bin x class"
+bas.PRO2.share,"12,5",0.07394,"contact shares, bin x class"
+bas.PRO2.share,"12,6",0.0163,"contact shares, bin x class"
+bas.PRO2.share,"12,7",0.00096,"contact shares, bin x class"
+bas.PRO2.share,"13,0",0.33598,"contact shares, bin x class"
+bas.PRO2.share,"13,1",0.08915,"contact shares, bin x class"
+bas.PRO2.share,"13,2",0.04767,"contact shares, bin x class"
+bas.PRO2.share,"13,3",0.22512,"contact shares, bin x class"
+bas.PRO2.share,"13,4",0.22179,"contact shares, bin x class"
+bas.PRO2.share,"13,5",0.06446,"contact shares, bin x class"
+bas.PRO2.share,"13,6",0.01514,"contact shares, bin x class"
+bas.PRO2.share,"13,7",0.00068,"contact shares, bin x class"
+bas.PRO2.share,"14,0",0.3484,"contact shares, bin x class"
+bas.PRO2.share,"14,1",0.09513,"contact shares, bin x class"
+bas.PRO2.share,"14,2",0.05223,"contact shares, bin x class"
+bas.PRO2.share,"14,3",0.22422,"contact shares, bin x class"
+bas.PRO2.share,"14,4",0.21137,"contact shares, bin x class"
+bas.PRO2.share,"14,5",0.05266,"contact shares, bin x class"
+bas.PRO2.share,"14,6",0.01541,"contact shares, bin x class"
+bas.PRO2.share,"14,7",0.00059,"contact shares, bin x class"
+bas.PRO2.share,"15,0",0.36494,"contact shares, bin x class"
+bas.PRO2.share,"15,1",0.09346,"contact shares, bin x class"
+bas.PRO2.share,"15,2",0.0612,"contact shares, bin x class"
+bas.PRO2.share,"15,3",0.22702,"contact shares, bin x class"
+bas.PRO2.share,"15,4",0.19575,"contact shares, bin x class"
+bas.PRO2.share,"15,5",0.04335,"contact shares, bin x class"
+bas.PRO2.share,"15,6",0.01341,"contact shares, bin x class"
+bas.PRO2.share,"15,7",0.00085,"contact shares, bin x class"
+bas.PRO2.share,"16,0",0.38865,"contact shares, bin x class"
+bas.PRO2.share,"16,1",0.09572,"contact shares, bin x class"
+bas.PRO2.share,"16,2",0.06994,"contact shares, bin x class"
+bas.PRO2.share,"16,3",0.226,"contact shares, bin x class"
+bas.PRO2.share,"16,4",0.17289,"contact shares, bin x class"
+bas.PRO2.share,"16,5",0.03479,"contact shares, bin x class"
+bas.PRO2.share,"16,6",0.01139,"contact shares, bin x class"
+bas.PRO2.share,"16,7",0.00062,"contact shares, bin x class"
+bas.PRO2.share,"17,0",0.41839,"contact shares, bin x class"
+bas.PRO2.share,"17,1",0.0963,"contact shares, bin x class"
+bas.PRO2.share,"17,2",0.07664,"contact shares, bin x class"
+bas.PRO2.share,"17,3",0.21219,"contact shares, bin x class"
+bas.PRO2.share,"17,4",0.15652,"contact shares, bin x class"
+bas.PRO2.share,"17,5",0.02783,"contact shares, bin x class"
+bas.PRO2.share,"17,6",0.01126,"contact shares, bin x class"
+bas.PRO2.share,"17,7",0.00088,"contact shares, bin x class"
+bas.PRO2.share,"18,0",0.45473,"contact shares, bin x class"
+bas.PRO2.share,"18,1",0.10219,"contact shares, bin x class"
+bas.PRO2.share,"18,2",0.08186,"contact shares, bin x class"
+bas.PRO2.share,"18,3",0.20256,"contact shares, bin x class"
+bas.PRO2.share,"18,4",0.12745,"contact shares, bin x class"
+bas.PRO2.share,"18,5",0.02036,"contact shares, bin x class"
+bas.PRO2.share,"18,6",0.01025,"contact shares, bin x class"
+bas.PRO2.share,"18,7",0.00059,"contact shares, bin x class"
+bas.PRO2.share,"19,0",0.51121,"contact shares, bin x class"
+bas.PRO2.share,"19,1",0.10071,"contact shares, bin x class"
+bas.PRO2.share,"19,2",0.08761,"contact shares, bin x class"
+bas.PRO2.share,"19,3",0.1744,"contact shares, bin x class"
+bas.PRO2.share,"19,4",0.10323,"contact shares, bin x class"
+bas.PRO2.share,"19,5",0.01502,"contact shares, bin x class"
+bas.PRO2.share,"19,6",0.00712,"contact shares, bin x class"
+bas.PRO2.share,"19,7",0.00069,"contact shares, bin x class"
+bas.PRO2.share,"20,0",0.58934,"contact shares, bin x class"
+bas.PRO2.share,"20,1",0.10882,"contact shares, bin x class"
+bas.PRO2.share,"20,2",0.08967,"contact shares, bin x class"
+bas.PRO2.share,"20,3",0.13128,"contact shares, bin x class"
+bas.PRO2.share,"20,4",0.06589,"contact shares, bin x class"
+bas.PRO2.share,"20,5",0.00695,"contact shares, bin x class"
+bas.PRO2.share,"20,6",0.00695,"contact shares, bin x class"
+bas.PRO2.share,"20,7",0.0011,"contact shares, bin x class"
+bas.PRO2.share,"21,0",0.6917,"contact shares, bin x class"
+bas.PRO2.share,"21,1",0.10383,"contact shares, bin x class"
+bas.PRO2.share,"21,2",0.0756,"contact shares, bin x class"
+bas.PRO2.share,"21,3",0.08488,"contact shares, bin x class"
+bas.PRO2.share,"21,4",0.03402,"contact shares, bin x class"
+bas.PRO2.share,"21,5",0.00337,"contact shares, bin x class"
+bas.PRO2.share,"21,6",0.00553,"contact shares, bin x class"
+bas.PRO2.share,"21,7",0.00108,"contact shares, bin x class"
+bas.PRO2.share,"22,0",0.75939,"contact shares, bin x class"
+bas.PRO2.share,"22,1",0.09916,"contact shares, bin x class"
+bas.PRO2.share,"22,2",0.06669,"contact shares, bin x class"
+bas.PRO2.share,"22,3",0.04864,"contact shares, bin x class"
+bas.PRO2.share,"22,4",0.01822,"contact shares, bin x class"
+bas.PRO2.share,"22,5",0.00096,"contact shares, bin x class"
+bas.PRO2.share,"22,6",0.00585,"contact shares, bin x class"
+bas.PRO2.share,"22,7",0.00108,"contact shares, bin x class"
+bas.PRO2.share,"23,0",0.82091,"contact shares, bin x class"
+bas.PRO2.share,"23,1",0.09279,"contact shares, bin x class"
+bas.PRO2.share,"23,2",0.05284,"contact shares, bin x class"
+bas.PRO2.share,"23,3",0.02205,"contact shares, bin x class"
+bas.PRO2.share,"23,4",0.00568,"contact shares, bin x class"
+bas.PRO2.share,"23,5",0.00036,"contact shares, bin x class"
+bas.PRO2.share,"23,6",0.0043,"contact shares, bin x class"
+bas.PRO2.share,"23,7",0.00107,"contact shares, bin x class"
+bas.PRO2.share,"24,0",0.87154,"contact shares, bin x class"
+bas.PRO2.share,"24,1",0.07346,"contact shares, bin x class"
+bas.PRO2.share,"24,2",0.03718,"contact shares, bin x class"
+bas.PRO2.share,"24,3",0.00917,"contact shares, bin x class"
+bas.PRO2.share,"24,4",0.0028,"contact shares, bin x class"
+bas.PRO2.share,"24,5",9e-05,"contact shares, bin x class"
+bas.PRO2.share,"24,6",0.00392,"contact shares, bin x class"
+bas.PRO2.share,"24,7",0.00185,"contact shares, bin x class"
+bas.PRO2.share,"25,0",0.90139,"contact shares, bin x class"
+bas.PRO2.share,"25,1",0.0605,"contact shares, bin x class"
+bas.PRO2.share,"25,2",0.0257,"contact shares, bin x class"
+bas.PRO2.share,"25,3",0.00538,"contact shares, bin x class"
+bas.PRO2.share,"25,4",0.00111,"contact shares, bin x class"
+bas.PRO2.share,"25,5",0.00016,"contact shares, bin x class"
+bas.PRO2.share,"25,6",0.00427,"contact shares, bin x class"
+bas.PRO2.share,"25,7",0.0015,"contact shares, bin x class"
+bas.PRO2.share,"26,0",0.92639,"contact shares, bin x class"
+bas.PRO2.share,"26,1",0.04776,"contact shares, bin x class"
+bas.PRO2.share,"26,2",0.01765,"contact shares, bin x class"
+bas.PRO2.share,"26,3",0.00206,"contact shares, bin x class"
+bas.PRO2.share,"26,4",0.00017,"contact shares, bin x class"
+bas.PRO2.share,"26,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"26,6",0.00437,"contact shares, bin x class"
+bas.PRO2.share,"26,7",0.00158,"contact shares, bin x class"
+bas.PRO2.share,"27,0",0.9448,"contact shares, bin x class"
+bas.PRO2.share,"27,1",0.03634,"contact shares, bin x class"
+bas.PRO2.share,"27,2",0.01111,"contact shares, bin x class"
+bas.PRO2.share,"27,3",0.00099,"contact shares, bin x class"
+bas.PRO2.share,"27,4",7e-05,"contact shares, bin x class"
+bas.PRO2.share,"27,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"27,6",0.00478,"contact shares, bin x class"
+bas.PRO2.share,"27,7",0.00191,"contact shares, bin x class"
+bas.PRO2.share,"28,0",0.96272,"contact shares, bin x class"
+bas.PRO2.share,"28,1",0.02428,"contact shares, bin x class"
+bas.PRO2.share,"28,2",0.00627,"contact shares, bin x class"
+bas.PRO2.share,"28,3",0.00052,"contact shares, bin x class"
+bas.PRO2.share,"28,4",0.0,"contact shares, bin x class"
+bas.PRO2.share,"28,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"28,6",0.00485,"contact shares, bin x class"
+bas.PRO2.share,"28,7",0.00136,"contact shares, bin x class"
+bas.PRO2.share,"29,0",0.97147,"contact shares, bin x class"
+bas.PRO2.share,"29,1",0.01742,"contact shares, bin x class"
+bas.PRO2.share,"29,2",0.00322,"contact shares, bin x class"
+bas.PRO2.share,"29,3",6e-05,"contact shares, bin x class"
+bas.PRO2.share,"29,4",0.0,"contact shares, bin x class"
+bas.PRO2.share,"29,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"29,6",0.00601,"contact shares, bin x class"
+bas.PRO2.share,"29,7",0.00181,"contact shares, bin x class"
+bas.PRO2.share,"30,0",0.98185,"contact shares, bin x class"
+bas.PRO2.share,"30,1",0.00868,"contact shares, bin x class"
+bas.PRO2.share,"30,2",0.00114,"contact shares, bin x class"
+bas.PRO2.share,"30,3",0.00024,"contact shares, bin x class"
+bas.PRO2.share,"30,4",0.0,"contact shares, bin x class"
+bas.PRO2.share,"30,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"30,6",0.00575,"contact shares, bin x class"
+bas.PRO2.share,"30,7",0.00234,"contact shares, bin x class"
+bas.PRO2.share,"31,0",0.98677,"contact shares, bin x class"
+bas.PRO2.share,"31,1",0.00506,"contact shares, bin x class"
+bas.PRO2.share,"31,2",0.00056,"contact shares, bin x class"
+bas.PRO2.share,"31,3",0.0,"contact shares, bin x class"
+bas.PRO2.share,"31,4",0.0,"contact shares, bin x class"
+bas.PRO2.share,"31,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"31,6",0.00587,"contact shares, bin x class"
+bas.PRO2.share,"31,7",0.00174,"contact shares, bin x class"
+bas.PRO2.share,"32,0",0.99024,"contact shares, bin x class"
+bas.PRO2.share,"32,1",0.00244,"contact shares, bin x class"
+bas.PRO2.share,"32,2",0.00021,"contact shares, bin x class"
+bas.PRO2.share,"32,3",0.0,"contact shares, bin x class"
+bas.PRO2.share,"32,4",0.0,"contact shares, bin x class"
+bas.PRO2.share,"32,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"32,6",0.00531,"contact shares, bin x class"
+bas.PRO2.share,"32,7",0.0018,"contact shares, bin x class"
+bas.PRO2.share,"33,0",0.98973,"contact shares, bin x class"
+bas.PRO2.share,"33,1",0.00174,"contact shares, bin x class"
+bas.PRO2.share,"33,2",0.00021,"contact shares, bin x class"
+bas.PRO2.share,"33,3",0.0,"contact shares, bin x class"
+bas.PRO2.share,"33,4",0.0,"contact shares, bin x class"
+bas.PRO2.share,"33,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"33,6",0.00637,"contact shares, bin x class"
+bas.PRO2.share,"33,7",0.00195,"contact shares, bin x class"
+bas.PRO2.share,"34,0",0.99111,"contact shares, bin x class"
+bas.PRO2.share,"34,1",0.00049,"contact shares, bin x class"
+bas.PRO2.share,"34,2",3e-05,"contact shares, bin x class"
+bas.PRO2.share,"34,3",0.0,"contact shares, bin x class"
+bas.PRO2.share,"34,4",0.0,"contact shares, bin x class"
+bas.PRO2.share,"34,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"34,6",0.00631,"contact shares, bin x class"
+bas.PRO2.share,"34,7",0.00206,"contact shares, bin x class"
+bas.PRO2.share,"35,0",0.99255,"contact shares, bin x class"
+bas.PRO2.share,"35,1",6e-05,"contact shares, bin x class"
+bas.PRO2.share,"35,2",0.0,"contact shares, bin x class"
+bas.PRO2.share,"35,3",0.0,"contact shares, bin x class"
+bas.PRO2.share,"35,4",0.0,"contact shares, bin x class"
+bas.PRO2.share,"35,5",0.0,"contact shares, bin x class"
+bas.PRO2.share,"35,6",0.00542,"contact shares, bin x class"
+bas.PRO2.share,"35,7",0.00197,"contact shares, bin x class"
+bas.PRO2.reliable,0,false,>= 500 molecule-frames
+bas.PRO2.reliable,1,false,>= 500 molecule-frames
+bas.PRO2.reliable,2,false,>= 500 molecule-frames
+bas.PRO2.reliable,3,false,>= 500 molecule-frames
+bas.PRO2.reliable,4,false,>= 500 molecule-frames
+bas.PRO2.reliable,5,false,>= 500 molecule-frames
+bas.PRO2.reliable,6,true,>= 500 molecule-frames
+bas.PRO2.reliable,7,true,>= 500 molecule-frames
+bas.PRO2.reliable,8,true,>= 500 molecule-frames
+bas.PRO2.reliable,9,true,>= 500 molecule-frames
+bas.PRO2.reliable,10,true,>= 500 molecule-frames
+bas.PRO2.reliable,11,true,>= 500 molecule-frames
+bas.PRO2.reliable,12,true,>= 500 molecule-frames
+bas.PRO2.reliable,13,true,>= 500 molecule-frames
+bas.PRO2.reliable,14,true,>= 500 molecule-frames
+bas.PRO2.reliable,15,true,>= 500 molecule-frames
+bas.PRO2.reliable,16,true,>= 500 molecule-frames
+bas.PRO2.reliable,17,true,>= 500 molecule-frames
+bas.PRO2.reliable,18,true,>= 500 molecule-frames
+bas.PRO2.reliable,19,true,>= 500 molecule-frames
+bas.PRO2.reliable,20,true,>= 500 molecule-frames
+bas.PRO2.reliable,21,true,>= 500 molecule-frames
+bas.PRO2.reliable,22,true,>= 500 molecule-frames
+bas.PRO2.reliable,23,true,>= 500 molecule-frames
+bas.PRO2.reliable,24,true,>= 500 molecule-frames
+bas.PRO2.reliable,25,true,>= 500 molecule-frames
+bas.PRO2.reliable,26,true,>= 500 molecule-frames
+bas.PRO2.reliable,27,true,>= 500 molecule-frames
+bas.PRO2.reliable,28,true,>= 500 molecule-frames
+bas.PRO2.reliable,29,true,>= 500 molecule-frames
+bas.PRO2.reliable,30,true,>= 500 molecule-frames
+bas.PRO2.reliable,31,true,>= 500 molecule-frames
+bas.PRO2.reliable,32,true,>= 500 molecule-frames
+bas.PRO2.reliable,33,true,>= 500 molecule-frames
+bas.PRO2.reliable,34,true,>= 500 molecule-frames
+bas.PRO2.reliable,35,true,>= 500 molecule-frames
+bas.PRO2.bin_A,,1.0,bin width (A)
+f1a.cp.PRO2,,19.0,1 kT basin edge (A)
+bas.PRO2.mf,0,79,molecule-frames per bin
+bas.PRO2.mf,1,84,molecule-frames per bin
+bas.PRO2.mf,2,102,molecule-frames per bin
+bas.PRO2.mf,3,159,molecule-frames per bin
+bas.PRO2.mf,4,305,molecule-frames per bin
+bas.PRO2.mf,5,490,molecule-frames per bin
+bas.PRO2.mf,6,1009,molecule-frames per bin
+bas.PRO2.mf,7,1678,molecule-frames per bin
+bas.PRO2.mf,8,2644,molecule-frames per bin
+bas.PRO2.mf,9,3891,molecule-frames per bin
+bas.PRO2.mf,10,5220,molecule-frames per bin
+bas.PRO2.mf,11,6411,molecule-frames per bin
+bas.PRO2.mf,12,7010,molecule-frames per bin
+bas.PRO2.mf,13,7063,molecule-frames per bin
+bas.PRO2.mf,14,6689,molecule-frames per bin
+bas.PRO2.mf,15,5656,molecule-frames per bin
+bas.PRO2.mf,16,4469,molecule-frames per bin
+bas.PRO2.mf,17,3284,molecule-frames per bin
+bas.PRO2.mf,18,2390,molecule-frames per bin
+bas.PRO2.mf,19,1770,molecule-frames per bin
+bas.PRO2.mf,20,1395,molecule-frames per bin
+bas.PRO2.mf,21,1192,molecule-frames per bin
+bas.PRO2.mf,22,1334,molecule-frames per bin
+bas.PRO2.mf,23,1483,molecule-frames per bin
+bas.PRO2.mf,24,1800,molecule-frames per bin
+bas.PRO2.mf,25,1973,molecule-frames per bin
+bas.PRO2.mf,26,2292,molecule-frames per bin
+bas.PRO2.mf,27,2401,molecule-frames per bin
+bas.PRO2.mf,28,2477,molecule-frames per bin
+bas.PRO2.mf,29,2593,molecule-frames per bin
+bas.PRO2.mf,30,2708,molecule-frames per bin
+bas.PRO2.mf,31,2628,molecule-frames per bin
+bas.PRO2.mf,32,2678,molecule-frames per bin
+bas.PRO2.mf,33,2665,molecule-frames per bin
+bas.PRO2.mf,34,2624,molecule-frames per bin
+bas.PRO2.mf,35,17100,molecule-frames per bin
+bas.min_frames,,500,hatching threshold (molecule-frames)
+bas.PHEN.hb.classes,0,water,acceptor classes
+bas.PHEN.hb.classes,1,phosphate,acceptor classes
+bas.PHEN.hb.classes,2,ester_carbonyl,acceptor classes
+bas.PHEN.hb.classes,3,other_solute,acceptor classes
+bas.PHEN.hb.p_donate,"0,0",0.21014,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"0,1",0.00725,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"0,2",0.0942,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"0,3",0.01449,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"1,0",0.28834,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"1,1",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"1,2",0.17791,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"1,3",0.0184,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"2,0",0.38043,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"2,1",0.01812,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"2,2",0.30072,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"2,3",0.02174,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"3,0",0.51287,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"3,1",0.00594,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"3,2",0.28515,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"3,3",0.00594,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"4,0",0.52381,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"4,1",0.02432,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"4,2",0.29686,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"4,3",0.01621,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"5,0",0.57182,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"5,1",0.04057,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"5,2",0.27796,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"5,3",0.01371,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"6,0",0.59279,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"6,1",0.03883,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"6,2",0.29288,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"6,3",0.01192,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"7,0",0.62135,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"7,1",0.03945,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"7,2",0.25731,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"7,3",0.01041,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"8,0",0.62835,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"8,1",0.06011,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"8,2",0.2414,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"8,3",0.00853,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"9,0",0.63134,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"9,1",0.06567,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"9,2",0.2419,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"9,3",0.00686,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"10,0",0.63015,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"10,1",0.07894,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"10,2",0.23116,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"10,3",0.00506,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"11,0",0.62051,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"11,1",0.09663,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"11,2",0.22286,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"11,3",0.00483,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"12,0",0.61019,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"12,1",0.11262,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"12,2",0.22163,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"12,3",0.0044,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"13,0",0.6103,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"13,1",0.13346,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"13,2",0.20294,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"13,3",0.00456,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"14,0",0.60025,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"14,1",0.15519,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"14,2",0.18936,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"14,3",0.00382,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"15,0",0.57334,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"15,1",0.18623,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"15,2",0.18134,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"15,3",0.00377,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"16,0",0.56848,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"16,1",0.20634,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"16,2",0.16947,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"16,3",0.00317,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"17,0",0.5654,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"17,1",0.22616,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"17,2",0.15617,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"17,3",0.00214,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"18,0",0.54545,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"18,1",0.25125,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"18,2",0.14685,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"18,3",0.0035,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"19,0",0.559,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"19,1",0.26946,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"19,2",0.11799,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"19,3",0.00251,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"20,0",0.56289,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"20,1",0.26415,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"20,2",0.12893,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"20,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"21,0",0.5625,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"21,1",0.28125,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"21,2",0.07933,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"21,3",0.0024,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"22,0",0.60076,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"22,1",0.30038,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"22,2",0.06464,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"22,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"23,0",0.66667,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"23,1",0.20773,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"23,2",0.0628,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"23,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"24,0",0.69643,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"24,1",0.24405,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"24,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"24,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"25,0",0.74713,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"25,1",0.14943,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"25,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"25,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"26,0",0.82576,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"26,1",0.07576,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"26,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"26,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"27,0",0.84828,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"27,1",0.02759,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"27,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"27,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"28,0",0.85106,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"28,1",0.02837,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"28,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"28,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"29,0",0.91429,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"29,1",0.01429,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"29,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"29,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"30,0",0.90179,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"30,1",0.00893,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"30,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"30,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"31,0",0.89655,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"31,1",0.00862,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"31,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"31,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"32,0",0.85437,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"32,1",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"32,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"32,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"33,0",0.87379,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"33,1",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"33,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"33,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"34,0",0.84483,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"34,1",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"34,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"34,3",0.00862,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"35,0",0.85185,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"35,1",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"35,2",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.p_donate,"35,3",0.0,"P(donate), bin x acceptor class"
+bas.PHEN.hb.wacc,0,0.0362,mean water H-bonds accepted
+bas.PHEN.hb.wacc,1,0.0613,mean water H-bonds accepted
+bas.PHEN.hb.wacc,2,0.087,mean water H-bonds accepted
+bas.PHEN.hb.wacc,3,0.1188,mean water H-bonds accepted
+bas.PHEN.hb.wacc,4,0.156,mean water H-bonds accepted
+bas.PHEN.hb.wacc,5,0.1656,mean water H-bonds accepted
+bas.PHEN.hb.wacc,6,0.1868,mean water H-bonds accepted
+bas.PHEN.hb.wacc,7,0.2066,mean water H-bonds accepted
+bas.PHEN.hb.wacc,8,0.2395,mean water H-bonds accepted
+bas.PHEN.hb.wacc,9,0.2569,mean water H-bonds accepted
+bas.PHEN.hb.wacc,10,0.273,mean water H-bonds accepted
+bas.PHEN.hb.wacc,11,0.3018,mean water H-bonds accepted
+bas.PHEN.hb.wacc,12,0.3159,mean water H-bonds accepted
+bas.PHEN.hb.wacc,13,0.3353,mean water H-bonds accepted
+bas.PHEN.hb.wacc,14,0.359,mean water H-bonds accepted
+bas.PHEN.hb.wacc,15,0.3726,mean water H-bonds accepted
+bas.PHEN.hb.wacc,16,0.3943,mean water H-bonds accepted
+bas.PHEN.hb.wacc,17,0.4303,mean water H-bonds accepted
+bas.PHEN.hb.wacc,18,0.4456,mean water H-bonds accepted
+bas.PHEN.hb.wacc,19,0.4368,mean water H-bonds accepted
+bas.PHEN.hb.wacc,20,0.4843,mean water H-bonds accepted
+bas.PHEN.hb.wacc,21,0.5264,mean water H-bonds accepted
+bas.PHEN.hb.wacc,22,0.6046,mean water H-bonds accepted
+bas.PHEN.hb.wacc,23,0.6522,mean water H-bonds accepted
+bas.PHEN.hb.wacc,24,0.8036,mean water H-bonds accepted
+bas.PHEN.hb.wacc,25,0.7701,mean water H-bonds accepted
+bas.PHEN.hb.wacc,26,0.9242,mean water H-bonds accepted
+bas.PHEN.hb.wacc,27,0.9241,mean water H-bonds accepted
+bas.PHEN.hb.wacc,28,0.8227,mean water H-bonds accepted
+bas.PHEN.hb.wacc,29,1.0286,mean water H-bonds accepted
+bas.PHEN.hb.wacc,30,1.0268,mean water H-bonds accepted
+bas.PHEN.hb.wacc,31,0.7931,mean water H-bonds accepted
+bas.PHEN.hb.wacc,32,1.0485,mean water H-bonds accepted
+bas.PHEN.hb.wacc,33,1.1165,mean water H-bonds accepted
+bas.PHEN.hb.wacc,34,1.0862,mean water H-bonds accepted
+bas.PHEN.hb.wacc,35,1.0519,mean water H-bonds accepted
+bas.PRO2.hb.classes,0,water,acceptor classes
+bas.PRO2.hb.classes,1,phosphate,acceptor classes
+bas.PRO2.hb.classes,2,ester_carbonyl,acceptor classes
+bas.PRO2.hb.classes,3,other_solute,acceptor classes
+bas.PRO2.hb.p_donate,"0,0",0.05063,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"0,1",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"0,2",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"0,3",0.01266,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"1,0",0.09524,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"1,1",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"1,2",0.03571,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"1,3",0.02381,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"2,0",0.21569,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"2,1",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"2,2",0.12745,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"2,3",0.0098,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"3,0",0.30818,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"3,1",0.01258,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"3,2",0.1761,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"3,3",0.05031,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"4,0",0.4623,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"4,1",0.02623,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"4,2",0.19672,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"4,3",0.02623,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"5,0",0.53061,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"5,1",0.01633,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"5,2",0.2102,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"5,3",0.02857,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"6,0",0.54311,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"6,1",0.04262,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"6,2",0.22498,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"6,3",0.02379,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"7,0",0.5739,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"7,1",0.04112,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"7,2",0.23957,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"7,3",0.01967,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"8,0",0.58094,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"8,1",0.05484,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"8,2",0.23941,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"8,3",0.02156,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"9,0",0.58211,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"9,1",0.06322,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"9,2",0.24235,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"9,3",0.0185,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"10,0",0.58295,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"10,1",0.07682,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"10,2",0.23467,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"10,3",0.01418,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"11,0",0.58228,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"11,1",0.08626,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"11,2",0.23616,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"11,3",0.00951,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"12,0",0.57561,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"12,1",0.10357,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"12,2",0.22696,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"12,3",0.01127,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"13,0",0.5727,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"13,1",0.11978,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"13,2",0.21167,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"13,3",0.00906,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"14,0",0.57004,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"14,1",0.13141,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"14,2",0.20496,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"14,3",0.01196,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"15,0",0.564,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"15,1",0.15912,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"15,2",0.18971,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"15,3",0.00919,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"16,0",0.55561,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"16,1",0.18483,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"16,2",0.17655,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"16,3",0.00627,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"17,0",0.56425,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"17,1",0.20615,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"17,2",0.14403,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"17,3",0.00761,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"18,0",0.5841,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"18,1",0.20293,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"18,2",0.13598,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"18,3",0.00209,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"19,0",0.59548,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"19,1",0.2322,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"19,2",0.1,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"19,3",0.00395,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"20,0",0.61864,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"20,1",0.23082,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"20,2",0.06237,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"20,3",0.00143,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"21,0",0.67953,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"21,1",0.19883,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"21,2",0.03523,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"21,3",0.00084,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"22,0",0.67166,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"22,1",0.18441,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"22,2",0.01874,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"22,3",0.0015,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"23,0",0.74174,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"23,1",0.14767,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"23,2",0.00607,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"23,3",0.00067,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"24,0",0.78056,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"24,1",0.095,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"24,2",0.00444,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"24,3",0.00056,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"25,0",0.80993,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"25,1",0.05981,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"25,2",0.00253,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"25,3",0.00203,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"26,0",0.81937,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"26,1",0.03839,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"26,2",0.00087,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"26,3",0.00218,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"27,0",0.81841,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"27,1",0.02249,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"27,2",0.00042,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"27,3",0.00208,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"28,0",0.84941,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"28,1",0.01211,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"28,2",0.0004,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"28,3",0.00081,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"29,0",0.8361,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"29,1",0.00578,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"29,2",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"29,3",0.00231,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"30,0",0.83789,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"30,1",0.00111,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"30,2",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"30,3",0.00222,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"31,0",0.84132,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"31,1",0.00152,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"31,2",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"31,3",0.0019,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"32,0",0.85063,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"32,1",0.00075,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"32,2",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"32,3",0.00299,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"33,0",0.84728,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"33,1",0.00038,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"33,2",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"33,3",0.00188,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"34,0",0.83232,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"34,1",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"34,2",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"34,3",0.00229,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"35,0",0.84579,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"35,1",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"35,2",0.0,"P(donate), bin x acceptor class"
+bas.PRO2.hb.p_donate,"35,3",0.00135,"P(donate), bin x acceptor class"
+bas.PRO2.hb.wacc,0,0.0253,mean water H-bonds accepted
+bas.PRO2.hb.wacc,1,0.0833,mean water H-bonds accepted
+bas.PRO2.hb.wacc,2,0.2353,mean water H-bonds accepted
+bas.PRO2.hb.wacc,3,0.327,mean water H-bonds accepted
+bas.PRO2.hb.wacc,4,0.4787,mean water H-bonds accepted
+bas.PRO2.hb.wacc,5,0.5429,mean water H-bonds accepted
+bas.PRO2.hb.wacc,6,0.6036,mean water H-bonds accepted
+bas.PRO2.hb.wacc,7,0.6865,mean water H-bonds accepted
+bas.PRO2.hb.wacc,8,0.7035,mean water H-bonds accepted
+bas.PRO2.hb.wacc,9,0.754,mean water H-bonds accepted
+bas.PRO2.hb.wacc,10,0.7739,mean water H-bonds accepted
+bas.PRO2.hb.wacc,11,0.7899,mean water H-bonds accepted
+bas.PRO2.hb.wacc,12,0.8411,mean water H-bonds accepted
+bas.PRO2.hb.wacc,13,0.8717,mean water H-bonds accepted
+bas.PRO2.hb.wacc,14,0.904,mean water H-bonds accepted
+bas.PRO2.hb.wacc,15,0.9303,mean water H-bonds accepted
+bas.PRO2.hb.wacc,16,0.9646,mean water H-bonds accepted
+bas.PRO2.hb.wacc,17,0.9997,mean water H-bonds accepted
+bas.PRO2.hb.wacc,18,1.0452,mean water H-bonds accepted
+bas.PRO2.hb.wacc,19,1.113,mean water H-bonds accepted
+bas.PRO2.hb.wacc,20,1.1326,mean water H-bonds accepted
+bas.PRO2.hb.wacc,21,1.2307,mean water H-bonds accepted
+bas.PRO2.hb.wacc,22,1.2676,mean water H-bonds accepted
+bas.PRO2.hb.wacc,23,1.3277,mean water H-bonds accepted
+bas.PRO2.hb.wacc,24,1.3633,mean water H-bonds accepted
+bas.PRO2.hb.wacc,25,1.3908,mean water H-bonds accepted
+bas.PRO2.hb.wacc,26,1.4315,mean water H-bonds accepted
+bas.PRO2.hb.wacc,27,1.4552,mean water H-bonds accepted
+bas.PRO2.hb.wacc,28,1.4832,mean water H-bonds accepted
+bas.PRO2.hb.wacc,29,1.5102,mean water H-bonds accepted
+bas.PRO2.hb.wacc,30,1.5133,mean water H-bonds accepted
+bas.PRO2.hb.wacc,31,1.5335,mean water H-bonds accepted
+bas.PRO2.hb.wacc,32,1.5403,mean water H-bonds accepted
+bas.PRO2.hb.wacc,33,1.5381,mean water H-bonds accepted
+bas.PRO2.hb.wacc,34,1.5351,mean water H-bonds accepted
+bas.PRO2.hb.wacc,35,1.5584,mean water H-bonds accepted
+bas.close.row.benzene_mid.depth_A,,-0.01,depth of the selected molecule (A)
+bas.close.row.benzene_mid.region_N,,core,region under N
+bas.close.row.benzene_mid.region_W,,core,region under W
+bas.close.row.benzene_mid.n_hbonds,,0,listed H-bonds
+bas.close.row.benzene_mid.molecule,,27,selection record
+bas.close.row.benzene_mid.target_A,,0.0,selection record
+bas.close.row.benzene_mid.within_0p5_A,,true,selection record
+bas.close.row.phenol_min.depth_A,,11.593,depth of the selected molecule (A)
+bas.close.row.phenol_min.region_N,,between,region under N
+bas.close.row.phenol_min.region_W,,core,region under W
+bas.close.row.phenol_min.n_hbonds,,1,listed H-bonds
+bas.close.row.phenol_min.hbonds,0,donates to POPC O14,H-bonds (direction and partner atom)
+bas.close.row.phenol_min.molecule,,83,selection record
+bas.close.row.phenol_min.target_A,,11.6,selection record
+bas.close.row.phenol_min.within_0p5_A,,true,selection record
+bas.close.row.propanol_W_core_edge.depth_A,,-15.077,depth of the selected molecule (A)
+bas.close.row.propanol_W_core_edge.region_N,,between,region under N
+bas.close.row.propanol_W_core_edge.region_W,,between,region under W
+bas.close.row.propanol_W_core_edge.n_hbonds,,3,listed H-bonds
+bas.close.row.propanol_W_core_edge.hbonds,0,accepts from water,H-bonds (direction and partner atom)
+bas.close.row.propanol_W_core_edge.hbonds,1,accepts from water,H-bonds (direction and partner atom)
+bas.close.row.propanol_W_core_edge.hbonds,2,donates to POPC O22,H-bonds (direction and partner atom)
+bas.close.row.propanol_W_core_edge.molecule,,55,selection record
+bas.close.row.propanol_W_core_edge.target_A,,15.0,selection record
+bas.close.row.propanol_W_core_edge.within_0p5_A,,true,selection record
+bas.close.row.propanol_N_core_edge.depth_A,,-10.047,depth of the selected molecule (A)
+bas.close.row.propanol_N_core_edge.region_N,,between,region under N
+bas.close.row.propanol_N_core_edge.region_W,,core,region under W
+bas.close.row.propanol_N_core_edge.n_hbonds,,2,listed H-bonds
+bas.close.row.propanol_N_core_edge.hbonds,0,accepts from water,H-bonds (direction and partner atom)
+bas.close.row.propanol_N_core_edge.hbonds,1,donates to water,H-bonds (direction and partner atom)
+bas.close.row.propanol_N_core_edge.molecule,,38,selection record
+bas.close.row.propanol_N_core_edge.target_A,,10.0,selection record
+bas.close.row.propanol_N_core_edge.within_0p5_A,,true,selection record

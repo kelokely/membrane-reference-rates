@@ -1,0 +1,697 @@
+key,index,value,note
+s10.BENZ.entry.dwell_ps,0,1.0,dwell (ps)
+s10.BENZ.entry.dwell_ps,1,2.0,dwell (ps)
+s10.BENZ.entry.dwell_ps,2,5.0,dwell (ps)
+s10.BENZ.entry.dwell_ps,3,10.0,dwell (ps)
+s10.BENZ.entry.dwell_ps,4,20.0,dwell (ps)
+s10.BENZ.entry.dwell_ps,5,50.0,dwell (ps)
+s10.BENZ.entry.dwell_ps,6,100.0,dwell (ps)
+s10.BENZ.entry.dwell_ps,7,200.0,dwell (ps)
+s10.BENZ.entry.E_N.ratio,0,0.9999290245640381,E_N
+s10.BENZ.entry.E_N.ratio,1,0.9999290245640381,E_N
+s10.BENZ.entry.E_N.ratio,2,0.9999290245640381,E_N
+s10.BENZ.entry.E_N.ratio,3,0.9999290245640381,E_N
+s10.BENZ.entry.E_N.ratio,4,0.9999290245640381,E_N
+s10.BENZ.entry.E_N.ratio,5,0.9999290245640381,E_N
+s10.BENZ.entry.E_N.ratio,6,0.9999290245640381,E_N
+s10.BENZ.entry.E_N.ratio,7,0.9999290245640381,E_N
+s10.BENZ.entry.E_N.lo,0,0.9999187472989648,interval
+s10.BENZ.entry.E_N.lo,1,0.9999187472989648,interval
+s10.BENZ.entry.E_N.lo,2,0.9999187472989648,interval
+s10.BENZ.entry.E_N.lo,3,0.9999187472989648,interval
+s10.BENZ.entry.E_N.lo,4,0.9999187472989648,interval
+s10.BENZ.entry.E_N.lo,5,0.9999187472989648,interval
+s10.BENZ.entry.E_N.lo,6,0.9999187472989648,interval
+s10.BENZ.entry.E_N.lo,7,0.9999187472989648,interval
+s10.BENZ.entry.E_N.hi,0,0.9999393019347421,interval
+s10.BENZ.entry.E_N.hi,1,0.9999393019347421,interval
+s10.BENZ.entry.E_N.hi,2,0.9999393019347421,interval
+s10.BENZ.entry.E_N.hi,3,0.9999393019347421,interval
+s10.BENZ.entry.E_N.hi,4,0.9999393019347421,interval
+s10.BENZ.entry.E_N.hi,5,0.9999393019347421,interval
+s10.BENZ.entry.E_N.hi,6,0.9999393019347421,interval
+s10.BENZ.entry.E_N.hi,7,0.9999393019347421,interval
+s10.BENZ.entry.E_W.ratio,0,0.9998946333570095,E_W
+s10.BENZ.entry.E_W.ratio,1,0.9998946333570095,E_W
+s10.BENZ.entry.E_W.ratio,2,0.9998946333570095,E_W
+s10.BENZ.entry.E_W.ratio,3,0.9998946333570095,E_W
+s10.BENZ.entry.E_W.ratio,4,0.9998946333570095,E_W
+s10.BENZ.entry.E_W.ratio,5,0.9998946333570095,E_W
+s10.BENZ.entry.E_W.ratio,6,0.9998946333570095,E_W
+s10.BENZ.entry.E_W.ratio,7,1.036450691181136,E_W
+s10.BENZ.entry.E_W.lo,0,0.9998674307296215,interval
+s10.BENZ.entry.E_W.lo,1,0.9998674307296215,interval
+s10.BENZ.entry.E_W.lo,2,0.9998674307296215,interval
+s10.BENZ.entry.E_W.lo,3,0.9998674307296215,interval
+s10.BENZ.entry.E_W.lo,4,0.9998674307296215,interval
+s10.BENZ.entry.E_W.lo,5,0.9998674307296215,interval
+s10.BENZ.entry.E_W.lo,6,0.9998674307296215,interval
+s10.BENZ.entry.E_W.lo,7,0.9881184839779729,interval
+s10.BENZ.entry.E_W.hi,0,0.9999218367244784,interval
+s10.BENZ.entry.E_W.hi,1,0.9999218367244784,interval
+s10.BENZ.entry.E_W.hi,2,0.9999218367244784,interval
+s10.BENZ.entry.E_W.hi,3,0.9999218367244784,interval
+s10.BENZ.entry.E_W.hi,4,0.9999218367244784,interval
+s10.BENZ.entry.E_W.hi,5,0.9999218367244784,interval
+s10.BENZ.entry.E_W.hi,6,0.9999218367244784,interval
+s10.BENZ.entry.E_W.hi,7,1.0871469896253871,interval
+s10.BENZ.entry.D_hill.ratio,0,1.4845508387863129,dwell-scan D
+s10.BENZ.entry.D_hill.ratio,1,1.4845508387863129,dwell-scan D
+s10.BENZ.entry.D_hill.ratio,2,1.4845508387863129,dwell-scan D
+s10.BENZ.entry.D_hill.ratio,3,1.4845508387863129,dwell-scan D
+s10.BENZ.entry.D_hill.ratio,4,1.4845508387863129,dwell-scan D
+s10.BENZ.entry.D_hill.ratio,5,1.4845508387863129,dwell-scan D
+s10.BENZ.entry.D_hill.ratio,6,1.4845508387863129,dwell-scan D
+s10.BENZ.entry.D_hill.ratio,7,1.4845508387863129,dwell-scan D
+s10.BENZ.entry.D_hill.lo,0,1.2572621538539477,dwell-scan D
+s10.BENZ.entry.D_hill.lo,1,1.2572621538539477,dwell-scan D
+s10.BENZ.entry.D_hill.lo,2,1.2572621538539477,dwell-scan D
+s10.BENZ.entry.D_hill.lo,3,1.2572621538539477,dwell-scan D
+s10.BENZ.entry.D_hill.lo,4,1.2572621538539477,dwell-scan D
+s10.BENZ.entry.D_hill.lo,5,1.2572621538539477,dwell-scan D
+s10.BENZ.entry.D_hill.lo,6,1.2572621538539477,dwell-scan D
+s10.BENZ.entry.D_hill.lo,7,1.2572621538539477,dwell-scan D
+s10.BENZ.entry.D_hill.hi,0,1.7529289227274112,dwell-scan D
+s10.BENZ.entry.D_hill.hi,1,1.7529289227274112,dwell-scan D
+s10.BENZ.entry.D_hill.hi,2,1.7529289227274112,dwell-scan D
+s10.BENZ.entry.D_hill.hi,3,1.7529289227274112,dwell-scan D
+s10.BENZ.entry.D_hill.hi,4,1.7529289227274112,dwell-scan D
+s10.BENZ.entry.D_hill.hi,5,1.7529289227274112,dwell-scan D
+s10.BENZ.entry.D_hill.hi,6,1.7529289227274112,dwell-scan D
+s10.BENZ.entry.D_hill.hi,7,1.7529289227274112,dwell-scan D
+s10.BENZ.entry.D_core.ratio,0,1.4846018996616672,dwell-scan D
+s10.BENZ.entry.D_core.ratio,1,1.4846018996616672,dwell-scan D
+s10.BENZ.entry.D_core.ratio,2,1.4846018996616672,dwell-scan D
+s10.BENZ.entry.D_core.ratio,3,1.4846018996616672,dwell-scan D
+s10.BENZ.entry.D_core.ratio,4,1.4846018996616672,dwell-scan D
+s10.BENZ.entry.D_core.ratio,5,1.4846018996616672,dwell-scan D
+s10.BENZ.entry.D_core.ratio,6,1.4846018996616672,dwell-scan D
+s10.BENZ.entry.D_core.ratio,7,1.4322393576212034,dwell-scan D
+s10.BENZ.entry.D_core.lo,0,1.2572810080974341,dwell-scan D
+s10.BENZ.entry.D_core.lo,1,1.2572810080974341,dwell-scan D
+s10.BENZ.entry.D_core.lo,2,1.2572810080974341,dwell-scan D
+s10.BENZ.entry.D_core.lo,3,1.2572810080974341,dwell-scan D
+s10.BENZ.entry.D_core.lo,4,1.2572810080974341,dwell-scan D
+s10.BENZ.entry.D_core.lo,5,1.2572810080974341,dwell-scan D
+s10.BENZ.entry.D_core.lo,6,1.2572810080974341,dwell-scan D
+s10.BENZ.entry.D_core.lo,7,1.2094305470064297,dwell-scan D
+s10.BENZ.entry.D_core.hi,0,1.753023219378994,dwell-scan D
+s10.BENZ.entry.D_core.hi,1,1.753023219378994,dwell-scan D
+s10.BENZ.entry.D_core.hi,2,1.753023219378994,dwell-scan D
+s10.BENZ.entry.D_core.hi,3,1.753023219378994,dwell-scan D
+s10.BENZ.entry.D_core.hi,4,1.753023219378994,dwell-scan D
+s10.BENZ.entry.D_core.hi,5,1.753023219378994,dwell-scan D
+s10.BENZ.entry.D_core.hi,6,1.753023219378994,dwell-scan D
+s10.BENZ.entry.D_core.hi,7,1.696095391832609,dwell-scan D
+s10.BENZ.leaf.dwell_ps,0,1.0,dwell (ps)
+s10.BENZ.leaf.dwell_ps,1,2.0,dwell (ps)
+s10.BENZ.leaf.dwell_ps,2,5.0,dwell (ps)
+s10.BENZ.leaf.dwell_ps,3,10.0,dwell (ps)
+s10.BENZ.leaf.dwell_ps,4,20.0,dwell (ps)
+s10.BENZ.leaf.dwell_ps,5,50.0,dwell (ps)
+s10.BENZ.leaf.dwell_ps,6,100.0,dwell (ps)
+s10.BENZ.leaf.dwell_ps,7,200.0,dwell (ps)
+s10.BENZ.leaf.E_A.ratio,0,0.9758309791803407,E_A
+s10.BENZ.leaf.E_A.ratio,1,2.6049357815476797,E_A
+s10.BENZ.leaf.E_A.ratio,2,7.918313175333448,E_A
+s10.BENZ.leaf.E_A.ratio,3,14.55580458343619,E_A
+s10.BENZ.leaf.E_A.ratio,4,23.353583385336506,E_A
+s10.BENZ.leaf.E_A.ratio,5,39.510192129971685,E_A
+s10.BENZ.leaf.E_A.ratio,6,57.75938386648132,E_A
+s10.BENZ.leaf.E_A.ratio,7,84.9270546986496,E_A
+s10.BENZ.leaf.E_A.lo,0,0.9753896884087272,interval
+s10.BENZ.leaf.E_A.lo,1,2.5984770108750843,interval
+s10.BENZ.leaf.E_A.lo,2,7.873809642448704,interval
+s10.BENZ.leaf.E_A.lo,3,14.475605006277066,interval
+s10.BENZ.leaf.E_A.lo,4,23.208628155234308,interval
+s10.BENZ.leaf.E_A.lo,5,39.1056122225893,interval
+s10.BENZ.leaf.E_A.lo,6,57.07008882574182,interval
+s10.BENZ.leaf.E_A.lo,7,83.61599086259493,interval
+s10.BENZ.leaf.E_A.hi,0,0.976272469602973,interval
+s10.BENZ.leaf.E_A.hi,1,2.6114106061312494,interval
+s10.BENZ.leaf.E_A.hi,2,7.96306824648609,interval
+s10.BENZ.leaf.E_A.hi,3,14.636448492433171,interval
+s10.BENZ.leaf.E_A.hi,4,23.499443969197376,interval
+s10.BENZ.leaf.E_A.hi,5,39.91895775117248,interval
+s10.BENZ.leaf.E_A.hi,6,58.45700424301342,interval
+s10.BENZ.leaf.E_A.hi,7,86.25867546842565,interval
+s10.BENZ.leaf.E_T.ratio,0,0.997441691852814,E_T
+s10.BENZ.leaf.E_T.ratio,1,1.0012656012291568,E_T
+s10.BENZ.leaf.E_T.ratio,2,1.0962802115059278,E_T
+s10.BENZ.leaf.E_T.ratio,3,1.3097615793105917,E_T
+s10.BENZ.leaf.E_T.ratio,4,1.7608678748272475,E_T
+s10.BENZ.leaf.E_T.ratio,5,2.9678031837316454,E_T
+s10.BENZ.leaf.E_T.ratio,6,4.568903995575542,E_T
+s10.BENZ.leaf.E_T.ratio,7,7.188828296803237,E_T
+s10.BENZ.leaf.E_T.lo,0,0.9973913760649348,interval
+s10.BENZ.leaf.E_T.lo,1,1.0008964040413715,interval
+s10.BENZ.leaf.E_T.lo,2,1.0939906380089732,interval
+s10.BENZ.leaf.E_T.lo,3,1.306413852796533,interval
+s10.BENZ.leaf.E_T.lo,4,1.7553754842273743,interval
+s10.BENZ.leaf.E_T.lo,5,2.9508567180211505,interval
+s10.BENZ.leaf.E_T.lo,6,4.539096263676791,interval
+s10.BENZ.leaf.E_T.lo,7,7.117772872014263,interval
+s10.BENZ.leaf.E_T.hi,0,0.997492010178993,interval
+s10.BENZ.leaf.E_T.hi,1,1.0016349346014293,interval
+s10.BENZ.leaf.E_T.hi,2,1.0985745767685664,interval
+s10.BENZ.leaf.E_T.hi,3,1.3131178844789482,interval
+s10.BENZ.leaf.E_T.hi,4,1.7663774505563268,interval
+s10.BENZ.leaf.E_T.hi,5,2.984846971246457,interval
+s10.BENZ.leaf.E_T.hi,6,4.598907471479119,interval
+s10.BENZ.leaf.E_T.hi,7,7.260593054902324,interval
+s10.BENZ.leaf.E_S.ratio,0,0.9994297137488533,E_S
+s10.BENZ.leaf.E_S.ratio,1,0.9993883878558782,E_S
+s10.BENZ.leaf.E_S.ratio,2,0.9994466059253946,E_S
+s10.BENZ.leaf.E_S.ratio,3,1.0002073387482158,E_S
+s10.BENZ.leaf.E_S.ratio,4,1.006565114839447,E_S
+s10.BENZ.leaf.E_S.ratio,5,1.052681078753045,E_S
+s10.BENZ.leaf.E_S.ratio,6,1.1784051521972851,E_S
+s10.BENZ.leaf.E_S.ratio,7,1.4930679247242489,E_S
+s10.BENZ.leaf.E_S.lo,0,0.9994178181125395,interval
+s10.BENZ.leaf.E_S.lo,1,0.9993773343224802,interval
+s10.BENZ.leaf.E_S.lo,2,0.9992404480070302,interval
+s10.BENZ.leaf.E_S.lo,3,0.9998524124821284,interval
+s10.BENZ.leaf.E_S.lo,4,1.0059831656571576,interval
+s10.BENZ.leaf.E_S.lo,5,1.0485670904677544,interval
+s10.BENZ.leaf.E_S.lo,6,1.171417880960217,interval
+s10.BENZ.leaf.E_S.lo,7,1.4836485873271497,interval
+s10.BENZ.leaf.E_S.hi,0,0.9994416095267556,interval
+s10.BENZ.leaf.E_S.hi,1,0.999399441511533,interval
+s10.BENZ.leaf.E_S.hi,2,0.9996528063771527,interval
+s10.BENZ.leaf.E_S.hi,3,1.000562391005552,interval
+s10.BENZ.leaf.E_S.hi,4,1.0071474006723506,interval
+s10.BENZ.leaf.E_S.hi,5,1.0568112080175494,interval
+s10.BENZ.leaf.E_S.hi,6,1.185434101097068,interval
+s10.BENZ.leaf.E_S.hi,7,1.5025470632883888,interval
+s10.BENZ.leaf.D_leaf_hill.ratio,0,4.486007057056148,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.ratio,1,4.486007057056148,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.ratio,2,4.486007057056148,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.ratio,3,4.486007057056148,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.ratio,4,4.486007057056148,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.ratio,5,4.486007057056148,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.ratio,6,4.486007057056148,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.ratio,7,4.486007057056148,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.lo,0,4.45518817407074,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.lo,1,4.45518817407074,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.lo,2,4.45518817407074,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.lo,3,4.45518817407074,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.lo,4,4.45518817407074,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.lo,5,4.45518817407074,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.lo,6,4.45518817407074,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.lo,7,4.45518817407074,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.hi,0,4.517039130486351,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.hi,1,4.517039130486351,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.hi,2,4.517039130486351,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.hi,3,4.517039130486351,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.hi,4,4.517039130486351,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.hi,5,4.517039130486351,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.hi,6,4.517039130486351,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_hill.hi,7,4.517039130486351,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.ratio,0,4.4949482115397235,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.ratio,1,4.477596509015958,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.ratio,2,4.089761431681094,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.ratio,3,3.4257663768894466,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.ratio,4,2.564336752977158,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.ratio,5,1.59118865226699,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.ratio,6,1.1570244929522602,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.ratio,7,0.9317113958550965,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.lo,0,4.4640507259721804,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.lo,1,4.446084301664938,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.lo,2,4.0621078096079515,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.lo,3,3.3978162825744436,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.lo,4,2.5444952459785513,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.lo,5,1.5774138036522158,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.lo,6,1.1454825722570599,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.lo,7,0.9257188455991555,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.hi,0,4.5260595509976,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.hi,1,4.509332063281872,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.hi,2,4.117603311390322,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.hi,3,3.453946385863528,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.hi,4,2.5843329804063084,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.hi,5,1.6050837904683777,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.hi,6,1.1686827104262687,dwell-scan D_leaf
+s10.BENZ.leaf.D_leaf_core.hi,7,0.9377427382980398,dwell-scan D_leaf
+s10.PHEN.entry.dwell_ps,0,1.0,dwell (ps)
+s10.PHEN.entry.dwell_ps,1,2.0,dwell (ps)
+s10.PHEN.entry.dwell_ps,2,5.0,dwell (ps)
+s10.PHEN.entry.dwell_ps,3,10.0,dwell (ps)
+s10.PHEN.entry.dwell_ps,4,20.0,dwell (ps)
+s10.PHEN.entry.dwell_ps,5,50.0,dwell (ps)
+s10.PHEN.entry.dwell_ps,6,100.0,dwell (ps)
+s10.PHEN.entry.dwell_ps,7,200.0,dwell (ps)
+s10.PHEN.entry.E_N.ratio,0,0.9998963488718501,E_N
+s10.PHEN.entry.E_N.ratio,1,0.9998963488718501,E_N
+s10.PHEN.entry.E_N.ratio,2,0.9998963488718501,E_N
+s10.PHEN.entry.E_N.ratio,3,0.9998963488718501,E_N
+s10.PHEN.entry.E_N.ratio,4,0.9998963488718501,E_N
+s10.PHEN.entry.E_N.ratio,5,0.9998963488718501,E_N
+s10.PHEN.entry.E_N.ratio,6,0.9998963488718501,E_N
+s10.PHEN.entry.E_N.ratio,7,0.9998963488718501,E_N
+s10.PHEN.entry.E_N.lo,0,0.9998856786870968,interval
+s10.PHEN.entry.E_N.lo,1,0.9998856786870968,interval
+s10.PHEN.entry.E_N.lo,2,0.9998856786870968,interval
+s10.PHEN.entry.E_N.lo,3,0.9998856786870968,interval
+s10.PHEN.entry.E_N.lo,4,0.9998856786870968,interval
+s10.PHEN.entry.E_N.lo,5,0.9998856786870968,interval
+s10.PHEN.entry.E_N.lo,6,0.9998856786870968,interval
+s10.PHEN.entry.E_N.lo,7,0.9998856786870968,interval
+s10.PHEN.entry.E_N.hi,0,0.9999070191704693,interval
+s10.PHEN.entry.E_N.hi,1,0.9999070191704693,interval
+s10.PHEN.entry.E_N.hi,2,0.9999070191704693,interval
+s10.PHEN.entry.E_N.hi,3,0.9999070191704693,interval
+s10.PHEN.entry.E_N.hi,4,0.9999070191704693,interval
+s10.PHEN.entry.E_N.hi,5,0.9999070191704693,interval
+s10.PHEN.entry.E_N.hi,6,0.9999070191704693,interval
+s10.PHEN.entry.E_N.hi,7,0.9999070191704693,interval
+s10.PHEN.entry.E_W.ratio,0,0.9998163980577539,E_W
+s10.PHEN.entry.E_W.ratio,1,0.9998163980577539,E_W
+s10.PHEN.entry.E_W.ratio,2,0.9998163980577539,E_W
+s10.PHEN.entry.E_W.ratio,3,0.9998163980577539,E_W
+s10.PHEN.entry.E_W.ratio,4,0.9998163980577539,E_W
+s10.PHEN.entry.E_W.ratio,5,0.9998163980577539,E_W
+s10.PHEN.entry.E_W.ratio,6,1.0017712533723773,E_W
+s10.PHEN.entry.E_W.ratio,7,1.0257881646116591,E_W
+s10.PHEN.entry.E_W.lo,0,0.999795052953339,interval
+s10.PHEN.entry.E_W.lo,1,0.999795052953339,interval
+s10.PHEN.entry.E_W.lo,2,0.999795052953339,interval
+s10.PHEN.entry.E_W.lo,3,0.999795052953339,interval
+s10.PHEN.entry.E_W.lo,4,0.999795052953339,interval
+s10.PHEN.entry.E_W.lo,5,0.999795052953339,interval
+s10.PHEN.entry.E_W.lo,6,0.9967273441275191,interval
+s10.PHEN.entry.E_W.lo,7,1.0123201043540115,interval
+s10.PHEN.entry.E_W.hi,0,0.9998377436178757,interval
+s10.PHEN.entry.E_W.hi,1,0.9998377436178757,interval
+s10.PHEN.entry.E_W.hi,2,0.9998377436178757,interval
+s10.PHEN.entry.E_W.hi,3,0.9998377436178757,interval
+s10.PHEN.entry.E_W.hi,4,0.9998377436178757,interval
+s10.PHEN.entry.E_W.hi,5,0.9998377436178757,interval
+s10.PHEN.entry.E_W.hi,6,1.006840687170786,interval
+s10.PHEN.entry.E_W.hi,7,1.0394354059863502,interval
+s10.PHEN.entry.D_hill.ratio,0,1.7713453343296341,dwell-scan D
+s10.PHEN.entry.D_hill.ratio,1,1.7713453343296341,dwell-scan D
+s10.PHEN.entry.D_hill.ratio,2,1.7713453343296341,dwell-scan D
+s10.PHEN.entry.D_hill.ratio,3,1.7713453343296341,dwell-scan D
+s10.PHEN.entry.D_hill.ratio,4,1.7713453343296341,dwell-scan D
+s10.PHEN.entry.D_hill.ratio,5,1.7713453343296341,dwell-scan D
+s10.PHEN.entry.D_hill.ratio,6,1.7713453343296341,dwell-scan D
+s10.PHEN.entry.D_hill.ratio,7,1.7713453343296341,dwell-scan D
+s10.PHEN.entry.D_hill.lo,0,1.6666910003359194,dwell-scan D
+s10.PHEN.entry.D_hill.lo,1,1.6666910003359194,dwell-scan D
+s10.PHEN.entry.D_hill.lo,2,1.6666910003359194,dwell-scan D
+s10.PHEN.entry.D_hill.lo,3,1.6666910003359194,dwell-scan D
+s10.PHEN.entry.D_hill.lo,4,1.6666910003359194,dwell-scan D
+s10.PHEN.entry.D_hill.lo,5,1.6666910003359194,dwell-scan D
+s10.PHEN.entry.D_hill.lo,6,1.6666910003359194,dwell-scan D
+s10.PHEN.entry.D_hill.lo,7,1.6666910003359194,dwell-scan D
+s10.PHEN.entry.D_hill.hi,0,1.8825710901534665,dwell-scan D
+s10.PHEN.entry.D_hill.hi,1,1.8825710901534665,dwell-scan D
+s10.PHEN.entry.D_hill.hi,2,1.8825710901534665,dwell-scan D
+s10.PHEN.entry.D_hill.hi,3,1.8825710901534665,dwell-scan D
+s10.PHEN.entry.D_hill.hi,4,1.8825710901534665,dwell-scan D
+s10.PHEN.entry.D_hill.hi,5,1.8825710901534665,dwell-scan D
+s10.PHEN.entry.D_hill.hi,6,1.8825710901534665,dwell-scan D
+s10.PHEN.entry.D_hill.hi,7,1.8825710901534665,dwell-scan D
+s10.PHEN.entry.D_core.ratio,0,1.7714869808377334,dwell-scan D
+s10.PHEN.entry.D_core.ratio,1,1.7714869808377334,dwell-scan D
+s10.PHEN.entry.D_core.ratio,2,1.7714869808377334,dwell-scan D
+s10.PHEN.entry.D_core.ratio,3,1.7714869808377334,dwell-scan D
+s10.PHEN.entry.D_core.ratio,4,1.7714869808377334,dwell-scan D
+s10.PHEN.entry.D_core.ratio,5,1.7714869808377334,dwell-scan D
+s10.PHEN.entry.D_core.ratio,6,1.768030103104799,dwell-scan D
+s10.PHEN.entry.D_core.ratio,7,1.7266349851656855,dwell-scan D
+s10.PHEN.entry.D_core.lo,0,1.6668065806418157,dwell-scan D
+s10.PHEN.entry.D_core.lo,1,1.6668065806418157,dwell-scan D
+s10.PHEN.entry.D_core.lo,2,1.6668065806418157,dwell-scan D
+s10.PHEN.entry.D_core.lo,3,1.6668065806418157,dwell-scan D
+s10.PHEN.entry.D_core.lo,4,1.6668065806418157,dwell-scan D
+s10.PHEN.entry.D_core.lo,5,1.6668065806418157,dwell-scan D
+s10.PHEN.entry.D_core.lo,6,1.6637717020320038,dwell-scan D
+s10.PHEN.entry.D_core.lo,7,1.6214554139755846,dwell-scan D
+s10.PHEN.entry.D_core.hi,0,1.882741620847942,dwell-scan D
+s10.PHEN.entry.D_core.hi,1,1.882741620847942,dwell-scan D
+s10.PHEN.entry.D_core.hi,2,1.882741620847942,dwell-scan D
+s10.PHEN.entry.D_core.hi,3,1.882741620847942,dwell-scan D
+s10.PHEN.entry.D_core.hi,4,1.882741620847942,dwell-scan D
+s10.PHEN.entry.D_core.hi,5,1.882741620847942,dwell-scan D
+s10.PHEN.entry.D_core.hi,6,1.878821740787509,dwell-scan D
+s10.PHEN.entry.D_core.hi,7,1.8386372800029382,dwell-scan D
+s10.PHEN.leaf.dwell_ps,0,1.0,dwell (ps)
+s10.PHEN.leaf.dwell_ps,1,2.0,dwell (ps)
+s10.PHEN.leaf.dwell_ps,2,5.0,dwell (ps)
+s10.PHEN.leaf.dwell_ps,3,10.0,dwell (ps)
+s10.PHEN.leaf.dwell_ps,4,20.0,dwell (ps)
+s10.PHEN.leaf.dwell_ps,5,50.0,dwell (ps)
+s10.PHEN.leaf.dwell_ps,6,100.0,dwell (ps)
+s10.PHEN.leaf.dwell_ps,7,200.0,dwell (ps)
+s10.PHEN.leaf.E_A.ratio,0,0.9996753735512682,E_A
+s10.PHEN.leaf.E_A.ratio,1,2.8521918606512373,E_A
+s10.PHEN.leaf.E_A.ratio,2,9.048276158293357,E_A
+s10.PHEN.leaf.E_A.ratio,3,17.836818250815263,E_A
+s10.PHEN.leaf.E_A.ratio,4,30.41437570295729,E_A
+s10.PHEN.leaf.E_A.ratio,5,55.16538989716851,E_A
+s10.PHEN.leaf.E_A.ratio,6,84.66734429566378,E_A
+s10.PHEN.leaf.E_A.ratio,7,129.82731581308272,E_A
+s10.PHEN.leaf.E_A.lo,0,0.9996072846324535,interval
+s10.PHEN.leaf.E_A.lo,1,2.7608598126980297,interval
+s10.PHEN.leaf.E_A.lo,2,8.885792398266029,interval
+s10.PHEN.leaf.E_A.lo,3,16.983316781645588,interval
+s10.PHEN.leaf.E_A.lo,4,26.991742075225837,interval
+s10.PHEN.leaf.E_A.lo,5,47.669283207750546,interval
+s10.PHEN.leaf.E_A.lo,6,70.10161470116049,interval
+s10.PHEN.leaf.E_A.lo,7,113.14580207482977,interval
+s10.PHEN.leaf.E_A.hi,0,0.9997434671080052,interval
+s10.PHEN.leaf.E_A.hi,1,2.9465452655545374,interval
+s10.PHEN.leaf.E_A.hi,2,9.213731062714938,interval
+s10.PHEN.leaf.E_A.hi,3,18.733212681780365,interval
+s10.PHEN.leaf.E_A.hi,4,34.27100951181934,interval
+s10.PHEN.leaf.E_A.hi,5,63.840276960821306,interval
+s10.PHEN.leaf.E_A.hi,6,102.25954452889086,interval
+s10.PHEN.leaf.E_A.hi,7,148.9682482438249,interval
+s10.PHEN.leaf.E_T.ratio,0,0.9999747104019786,E_T
+s10.PHEN.leaf.E_T.ratio,1,1.0042909862659293,E_T
+s10.PHEN.leaf.E_T.ratio,2,1.0696958897212705,E_T
+s10.PHEN.leaf.E_T.ratio,3,1.2325491076056079,E_T
+s10.PHEN.leaf.E_T.ratio,4,1.6264384250394388,E_T
+s10.PHEN.leaf.E_T.ratio,5,2.6837539511864708,E_T
+s10.PHEN.leaf.E_T.ratio,6,4.178952188965633,E_T
+s10.PHEN.leaf.E_T.ratio,7,7.173453845617361,E_T
+s10.PHEN.leaf.E_T.lo,0,0.9999694147293176,interval
+s10.PHEN.leaf.E_T.lo,1,1.0002135564256367,interval
+s10.PHEN.leaf.E_T.lo,2,1.0509395742963523,interval
+s10.PHEN.leaf.E_T.lo,3,1.2015256633350648,interval
+s10.PHEN.leaf.E_T.lo,4,1.5510827239433504,interval
+s10.PHEN.leaf.E_T.lo,5,2.4407662864090955,interval
+s10.PHEN.leaf.E_T.lo,6,3.7645264981812434,interval
+s10.PHEN.leaf.E_T.lo,7,6.359617928501652,interval
+s10.PHEN.leaf.E_T.hi,0,0.9999800061026847,interval
+s10.PHEN.leaf.E_T.hi,1,1.0083850379906143,interval
+s10.PHEN.leaf.E_T.hi,2,1.0887869526206613,interval
+s10.PHEN.leaf.E_T.hi,3,1.2643735785406467,interval
+s10.PHEN.leaf.E_T.hi,4,1.70545510539861,interval
+s10.PHEN.leaf.E_T.hi,5,2.9509319719035885,interval
+s10.PHEN.leaf.E_T.hi,6,4.6390007896339345,interval
+s10.PHEN.leaf.E_T.hi,7,8.091435783364156,interval
+s10.PHEN.leaf.E_S.ratio,0,0.9999949531478459,E_S
+s10.PHEN.leaf.E_S.ratio,1,0.9998740614845335,E_S
+s10.PHEN.leaf.E_S.ratio,2,0.9996134874795932,E_S
+s10.PHEN.leaf.E_S.ratio,3,1.0030273694389322,E_S
+s10.PHEN.leaf.E_S.ratio,4,1.0026412759031287,E_S
+s10.PHEN.leaf.E_S.ratio,5,1.0485425909888089,E_S
+s10.PHEN.leaf.E_S.ratio,6,1.1856411276532308,E_S
+s10.PHEN.leaf.E_S.ratio,7,1.3885678210610488,E_S
+s10.PHEN.leaf.E_S.lo,0,0.9999938878681306,interval
+s10.PHEN.leaf.E_S.lo,1,0.9998467815124558,interval
+s10.PHEN.leaf.E_S.lo,2,0.9995267656213888,interval
+s10.PHEN.leaf.E_S.lo,3,0.9935247819046304,interval
+s10.PHEN.leaf.E_S.lo,4,0.9931590749871341,interval
+s10.PHEN.leaf.E_S.lo,5,1.021667349068027,interval
+s10.PHEN.leaf.E_S.lo,6,1.1401945563920404,interval
+s10.PHEN.leaf.E_S.lo,7,1.276116081972484,interval
+s10.PHEN.leaf.E_S.hi,0,0.999996018428696,interval
+s10.PHEN.leaf.E_S.hi,1,0.9999013422009222,interval
+s10.PHEN.leaf.E_S.hi,2,0.9997002168620391,interval
+s10.PHEN.leaf.E_S.hi,3,1.0126208446606795,interval
+s10.PHEN.leaf.E_S.hi,4,1.0122140082722164,interval
+s10.PHEN.leaf.E_S.hi,5,1.0761247935743898,interval
+s10.PHEN.leaf.E_S.hi,6,1.2328991361185544,interval
+s10.PHEN.leaf.E_S.hi,7,1.5109288417601838,interval
+s10.PHEN.leaf.D_leaf_hill.ratio,0,5.010964706269501,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.ratio,1,5.010964706269501,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.ratio,2,5.010964706269501,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.ratio,3,5.010964706269501,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.ratio,4,5.010964706269501,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.ratio,5,5.010964706269501,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.ratio,6,5.010964706269501,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.ratio,7,5.010964706269501,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.lo,0,4.437430294278953,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.lo,1,4.437430294278953,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.lo,2,4.437430294278953,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.lo,3,4.437430294278953,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.lo,4,4.437430294278953,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.lo,5,4.437430294278953,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.lo,6,4.437430294278953,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.lo,7,4.437430294278953,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.hi,0,5.658627994641823,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.hi,1,5.658627994641823,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.hi,2,5.658627994641823,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.hi,3,5.658627994641823,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.hi,4,5.658627994641823,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.hi,5,5.658627994641823,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.hi,6,5.658627994641823,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_hill.hi,7,5.658627994641823,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.ratio,0,5.011066144519933,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.ratio,1,4.988926218926192,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.ratio,2,4.682665376022347,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.ratio,3,4.0778373183400145,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.ratio,4,3.0890810062346934,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.ratio,5,1.9577837655879167,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.ratio,6,1.4216974916964695,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.ratio,7,0.9699740868688389,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.lo,0,4.437512529290211,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.lo,1,4.417611807693012,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.lo,2,4.168315679414535,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.lo,3,3.619088359120469,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.lo,4,2.802489832743735,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.lo,5,1.7750177942772782,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.lo,6,1.321485659644631,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.lo,7,0.8393246357731828,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.hi,0,5.658752226389857,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.hi,1,5.634126741183049,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.hi,2,5.2604833007461504,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.hi,3,4.594736448735862,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.hi,4,3.4049798688252806,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.hi,5,2.159368365295867,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.hi,6,1.5295086580353607,dwell-scan D_leaf
+s10.PHEN.leaf.D_leaf_core.hi,7,1.1209604592748912,dwell-scan D_leaf
+s10.PRO2.entry.dwell_ps,0,1.0,dwell (ps)
+s10.PRO2.entry.dwell_ps,1,2.0,dwell (ps)
+s10.PRO2.entry.dwell_ps,2,5.0,dwell (ps)
+s10.PRO2.entry.dwell_ps,3,10.0,dwell (ps)
+s10.PRO2.entry.dwell_ps,4,20.0,dwell (ps)
+s10.PRO2.entry.dwell_ps,5,50.0,dwell (ps)
+s10.PRO2.entry.dwell_ps,6,100.0,dwell (ps)
+s10.PRO2.entry.dwell_ps,7,200.0,dwell (ps)
+s10.PRO2.entry.E_N.ratio,0,0.9999620858671674,E_N
+s10.PRO2.entry.E_N.ratio,1,0.9999620858671674,E_N
+s10.PRO2.entry.E_N.ratio,2,0.9999620858671674,E_N
+s10.PRO2.entry.E_N.ratio,3,0.9999620858671674,E_N
+s10.PRO2.entry.E_N.ratio,4,0.9999620858671674,E_N
+s10.PRO2.entry.E_N.ratio,5,0.9999620858671674,E_N
+s10.PRO2.entry.E_N.ratio,6,0.9999609022632254,E_N
+s10.PRO2.entry.E_N.ratio,7,1.0009828690792397,E_N
+s10.PRO2.entry.E_N.lo,0,0.9999602819868411,interval
+s10.PRO2.entry.E_N.lo,1,0.9999602819868411,interval
+s10.PRO2.entry.E_N.lo,2,0.9999602819868411,interval
+s10.PRO2.entry.E_N.lo,3,0.9999602819868411,interval
+s10.PRO2.entry.E_N.lo,4,0.9999602819868411,interval
+s10.PRO2.entry.E_N.lo,5,0.9999602819868411,interval
+s10.PRO2.entry.E_N.lo,6,0.9999588464955966,interval
+s10.PRO2.entry.E_N.lo,7,0.9993133754805736,interval
+s10.PRO2.entry.E_N.hi,0,0.9999638897507478,interval
+s10.PRO2.entry.E_N.hi,1,0.9999638897507478,interval
+s10.PRO2.entry.E_N.hi,2,0.9999638897507478,interval
+s10.PRO2.entry.E_N.hi,3,0.9999638897507478,interval
+s10.PRO2.entry.E_N.hi,4,0.9999638897507478,interval
+s10.PRO2.entry.E_N.hi,5,0.9999638897507478,interval
+s10.PRO2.entry.E_N.hi,6,0.9999629580350805,interval
+s10.PRO2.entry.E_N.hi,7,1.0026551518018627,interval
+s10.PRO2.entry.E_W.ratio,0,0.9999392899516223,E_W
+s10.PRO2.entry.E_W.ratio,1,0.9999392899516223,E_W
+s10.PRO2.entry.E_W.ratio,2,0.9999392899516223,E_W
+s10.PRO2.entry.E_W.ratio,3,0.9999392899516223,E_W
+s10.PRO2.entry.E_W.ratio,4,0.9999392899516223,E_W
+s10.PRO2.entry.E_W.ratio,5,1.0006152898796972,E_W
+s10.PRO2.entry.E_W.ratio,6,1.007770657880575,E_W
+s10.PRO2.entry.E_W.ratio,7,1.0532718055046961,E_W
+s10.PRO2.entry.E_W.lo,0,0.9999363267356739,interval
+s10.PRO2.entry.E_W.lo,1,0.9999363267356739,interval
+s10.PRO2.entry.E_W.lo,2,0.9999363267356739,interval
+s10.PRO2.entry.E_W.lo,3,0.9999363267356739,interval
+s10.PRO2.entry.E_W.lo,4,0.9999363267356739,interval
+s10.PRO2.entry.E_W.lo,5,0.999497504017723,interval
+s10.PRO2.entry.E_W.lo,6,1.0049101355793262,interval
+s10.PRO2.entry.E_W.lo,7,1.04024673028551,interval
+s10.PRO2.entry.E_W.hi,0,0.9999422531763519,interval
+s10.PRO2.entry.E_W.hi,1,0.9999422531763519,interval
+s10.PRO2.entry.E_W.hi,2,0.9999422531763519,interval
+s10.PRO2.entry.E_W.hi,3,0.9999422531763519,interval
+s10.PRO2.entry.E_W.hi,4,0.9999422531763519,interval
+s10.PRO2.entry.E_W.hi,5,1.0017343258150615,interval
+s10.PRO2.entry.E_W.hi,6,1.0106393227883577,interval
+s10.PRO2.entry.E_W.hi,7,1.066459969517652,interval
+s10.PRO2.entry.D_hill.ratio,0,1.6012511388760184,dwell-scan D
+s10.PRO2.entry.D_hill.ratio,1,1.6012511388760184,dwell-scan D
+s10.PRO2.entry.D_hill.ratio,2,1.6012511388760184,dwell-scan D
+s10.PRO2.entry.D_hill.ratio,3,1.6012511388760184,dwell-scan D
+s10.PRO2.entry.D_hill.ratio,4,1.6012511388760184,dwell-scan D
+s10.PRO2.entry.D_hill.ratio,5,1.6012511388760184,dwell-scan D
+s10.PRO2.entry.D_hill.ratio,6,1.6012511388760184,dwell-scan D
+s10.PRO2.entry.D_hill.ratio,7,1.6012511388760184,dwell-scan D
+s10.PRO2.entry.D_hill.lo,0,1.5693624286970034,dwell-scan D
+s10.PRO2.entry.D_hill.lo,1,1.5693624286970034,dwell-scan D
+s10.PRO2.entry.D_hill.lo,2,1.5693624286970034,dwell-scan D
+s10.PRO2.entry.D_hill.lo,3,1.5693624286970034,dwell-scan D
+s10.PRO2.entry.D_hill.lo,4,1.5693624286970034,dwell-scan D
+s10.PRO2.entry.D_hill.lo,5,1.5693624286970034,dwell-scan D
+s10.PRO2.entry.D_hill.lo,6,1.5693624286970034,dwell-scan D
+s10.PRO2.entry.D_hill.lo,7,1.5693624286970034,dwell-scan D
+s10.PRO2.entry.D_hill.hi,0,1.6337878127237733,dwell-scan D
+s10.PRO2.entry.D_hill.hi,1,1.6337878127237733,dwell-scan D
+s10.PRO2.entry.D_hill.hi,2,1.6337878127237733,dwell-scan D
+s10.PRO2.entry.D_hill.hi,3,1.6337878127237733,dwell-scan D
+s10.PRO2.entry.D_hill.hi,4,1.6337878127237733,dwell-scan D
+s10.PRO2.entry.D_hill.hi,5,1.6337878127237733,dwell-scan D
+s10.PRO2.entry.D_hill.hi,6,1.6337878127237733,dwell-scan D
+s10.PRO2.entry.D_hill.hi,7,1.6337878127237733,dwell-scan D
+s10.PRO2.entry.D_core.ratio,0,1.6012876430779186,dwell-scan D
+s10.PRO2.entry.D_core.ratio,1,1.6012876430779186,dwell-scan D
+s10.PRO2.entry.D_core.ratio,2,1.6012876430779186,dwell-scan D
+s10.PRO2.entry.D_core.ratio,3,1.6012876430779186,dwell-scan D
+s10.PRO2.entry.D_core.ratio,4,1.6012876430779186,dwell-scan D
+s10.PRO2.entry.D_core.ratio,5,1.6002058383698596,dwell-scan D
+s10.PRO2.entry.D_core.ratio,6,1.588842184538209,dwell-scan D
+s10.PRO2.entry.D_core.ratio,7,1.5217581546678651,dwell-scan D
+s10.PRO2.entry.D_core.lo,0,1.569396553565133,dwell-scan D
+s10.PRO2.entry.D_core.lo,1,1.569396553565133,dwell-scan D
+s10.PRO2.entry.D_core.lo,2,1.569396553565133,dwell-scan D
+s10.PRO2.entry.D_core.lo,3,1.569396553565133,dwell-scan D
+s10.PRO2.entry.D_core.lo,4,1.569396553565133,dwell-scan D
+s10.PRO2.entry.D_core.lo,5,1.567378627650441,dwell-scan D
+s10.PRO2.entry.D_core.lo,6,1.5561457383541,dwell-scan D
+s10.PRO2.entry.D_core.lo,7,1.4904398640206258,dwell-scan D
+s10.PRO2.entry.D_core.hi,0,1.633826778865562,dwell-scan D
+s10.PRO2.entry.D_core.hi,1,1.633826778865562,dwell-scan D
+s10.PRO2.entry.D_core.hi,2,1.633826778865562,dwell-scan D
+s10.PRO2.entry.D_core.hi,3,1.633826778865562,dwell-scan D
+s10.PRO2.entry.D_core.hi,4,1.633826778865562,dwell-scan D
+s10.PRO2.entry.D_core.hi,5,1.6337205828763333,dwell-scan D
+s10.PRO2.entry.D_core.hi,6,1.6222256213856738,dwell-scan D
+s10.PRO2.entry.D_core.hi,7,1.553734529785832,dwell-scan D
+s10.PRO2.leaf.dwell_ps,0,1.0,dwell (ps)
+s10.PRO2.leaf.dwell_ps,1,2.0,dwell (ps)
+s10.PRO2.leaf.dwell_ps,2,5.0,dwell (ps)
+s10.PRO2.leaf.dwell_ps,3,10.0,dwell (ps)
+s10.PRO2.leaf.dwell_ps,4,20.0,dwell (ps)
+s10.PRO2.leaf.dwell_ps,5,50.0,dwell (ps)
+s10.PRO2.leaf.dwell_ps,6,100.0,dwell (ps)
+s10.PRO2.leaf.dwell_ps,7,200.0,dwell (ps)
+s10.PRO2.leaf.E_A.ratio,0,0.9996591840017114,E_A
+s10.PRO2.leaf.E_A.ratio,1,2.777728534174292,E_A
+s10.PRO2.leaf.E_A.ratio,2,9.17169304083962,E_A
+s10.PRO2.leaf.E_A.ratio,3,18.020974279237482,E_A
+s10.PRO2.leaf.E_A.ratio,4,29.872650776187243,E_A
+s10.PRO2.leaf.E_A.ratio,5,49.839876038193076,E_A
+s10.PRO2.leaf.E_A.ratio,6,75.71445733595736,E_A
+s10.PRO2.leaf.E_A.ratio,7,108.0874691869209,E_A
+s10.PRO2.leaf.E_A.lo,0,0.9995591613606073,interval
+s10.PRO2.leaf.E_A.lo,1,2.6687524979200568,interval
+s10.PRO2.leaf.E_A.lo,2,8.831622585240334,interval
+s10.PRO2.leaf.E_A.lo,3,16.61267407019365,interval
+s10.PRO2.leaf.E_A.lo,4,27.115949352128677,interval
+s10.PRO2.leaf.E_A.lo,5,45.030311037805724,interval
+s10.PRO2.leaf.E_A.lo,6,68.74276912340233,interval
+s10.PRO2.leaf.E_A.lo,7,98.01457189766985,interval
+s10.PRO2.leaf.E_A.hi,0,0.9997592166517566,interval
+s10.PRO2.leaf.E_A.hi,1,2.891154505927207,interval
+s10.PRO2.leaf.E_A.hi,2,9.524858249260973,interval
+s10.PRO2.leaf.E_A.hi,3,19.548659812426774,interval
+s10.PRO2.leaf.E_A.hi,4,32.909608024695125,interval
+s10.PRO2.leaf.E_A.hi,5,55.16313759007727,interval
+s10.PRO2.leaf.E_A.hi,6,83.39319353556435,interval
+s10.PRO2.leaf.E_A.hi,7,119.19555193722493,interval
+s10.PRO2.leaf.E_T.ratio,0,0.9999684002904978,E_T
+s10.PRO2.leaf.E_T.ratio,1,1.0006528317884797,E_T
+s10.PRO2.leaf.E_T.ratio,2,1.0926908805064555,E_T
+s10.PRO2.leaf.E_T.ratio,3,1.2862086422872707,E_T
+s10.PRO2.leaf.E_T.ratio,4,1.7869600230161138,E_T
+s10.PRO2.leaf.E_T.ratio,5,2.964455189482739,E_T
+s10.PRO2.leaf.E_T.ratio,6,4.56700217674044,E_T
+s10.PRO2.leaf.E_T.ratio,7,7.335918524171751,E_T
+s10.PRO2.leaf.E_T.lo,0,0.9999599325883183,interval
+s10.PRO2.leaf.E_T.lo,1,0.9957336229888133,interval
+s10.PRO2.leaf.E_T.lo,2,1.0676583668835333,interval
+s10.PRO2.leaf.E_T.lo,3,1.2496828121111565,interval
+s10.PRO2.leaf.E_T.lo,4,1.6975156380095033,interval
+s10.PRO2.leaf.E_T.lo,5,2.683926549657759,interval
+s10.PRO2.leaf.E_T.lo,6,4.254869038498005,interval
+s10.PRO2.leaf.E_T.lo,7,6.662069270616541,interval
+s10.PRO2.leaf.E_T.hi,0,0.9999768680643822,interval
+s10.PRO2.leaf.E_T.hi,1,1.0055963428861263,interval
+s10.PRO2.leaf.E_T.hi,2,1.1183103110287513,interval
+s10.PRO2.leaf.E_T.hi,3,1.323802052378164,interval
+s10.PRO2.leaf.E_T.hi,4,1.881117353123243,interval
+s10.PRO2.leaf.E_T.hi,5,3.2743051673942953,interval
+s10.PRO2.leaf.E_T.hi,6,4.902033104575821,interval
+s10.PRO2.leaf.E_T.hi,7,8.077925702550653,interval
+s10.PRO2.leaf.E_S.ratio,0,0.9999937434746283,E_S
+s10.PRO2.leaf.E_S.ratio,1,0.9970177903359744,E_S
+s10.PRO2.leaf.E_S.ratio,2,0.9907961021066675,E_S
+s10.PRO2.leaf.E_S.ratio,3,0.9839655369197635,E_S
+s10.PRO2.leaf.E_S.ratio,4,0.9748944276365146,E_S
+s10.PRO2.leaf.E_S.ratio,5,0.9954375825908556,E_S
+s10.PRO2.leaf.E_S.ratio,6,1.076707670966298,E_S
+s10.PRO2.leaf.E_S.ratio,7,1.2775030050460117,E_S
+s10.PRO2.leaf.E_S.lo,0,0.9999918710484581,interval
+s10.PRO2.leaf.E_S.lo,1,0.9968700104862092,interval
+s10.PRO2.leaf.E_S.lo,2,0.9903472553488281,interval
+s10.PRO2.leaf.E_S.lo,3,0.9831928360246407,interval
+s10.PRO2.leaf.E_S.lo,4,0.9736758901412945,interval
+s10.PRO2.leaf.E_S.lo,5,0.9726562428534398,interval
+s10.PRO2.leaf.E_S.lo,6,1.0104703079000876,interval
+s10.PRO2.leaf.E_S.lo,7,1.1746809858516656,interval
+s10.PRO2.leaf.E_S.hi,0,0.9999956159043045,interval
+s10.PRO2.leaf.E_S.hi,1,0.9971655920931938,interval
+s10.PRO2.leaf.E_S.hi,2,0.9912451522915482,interval
+s10.PRO2.leaf.E_S.hi,3,0.9847388450881002,interval
+s10.PRO2.leaf.E_S.hi,4,0.9761144901090317,interval
+s10.PRO2.leaf.E_S.hi,5,1.0187525018370083,interval
+s10.PRO2.leaf.E_S.hi,6,1.1472869609863865,interval
+s10.PRO2.leaf.E_S.hi,7,1.3893252274942969,interval
+s10.PRO2.leaf.D_leaf_hill.ratio,0,5.050680309721786,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.ratio,1,5.050680309721786,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.ratio,2,5.050680309721786,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.ratio,3,5.050680309721786,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.ratio,4,5.050680309721786,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.ratio,5,5.050680309721786,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.ratio,6,5.050680309721786,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.ratio,7,5.050680309721786,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.lo,0,4.6807806264769845,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.lo,1,4.6807806264769845,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.lo,2,4.6807806264769845,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.lo,3,4.6807806264769845,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.lo,4,4.6807806264769845,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.lo,5,4.6807806264769845,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.lo,6,4.6807806264769845,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.lo,7,4.6807806264769845,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.hi,0,5.4498113940048345,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.hi,1,5.4498113940048345,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.hi,2,5.4498113940048345,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.hi,3,5.4498113940048345,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.hi,4,5.4498113940048345,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.hi,5,5.4498113940048345,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.hi,6,5.4498113940048345,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_hill.hi,7,5.4498113940048345,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.ratio,0,5.05080831408776,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.ratio,1,5.032332855234122,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.ratio,2,4.579698113285093,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.ratio,3,3.8638329734185595,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.ratio,4,2.755450612381626,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.ratio,5,1.6959733497695235,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.ratio,6,1.1907386996161164,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.ratio,7,0.8795434752902718,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.lo,0,4.680907661284662,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.lo,1,4.663572856125382,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.lo,2,4.259339911496796,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.lo,3,3.557646548898739,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.lo,4,2.520502087521466,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.lo,5,1.5486395670773165,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.lo,6,1.1293685980049213,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.lo,7,0.8063428082152332,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.hi,0,5.449939727855413,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.hi,1,5.4302516004668915,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.hi,2,4.924151451781315,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.hi,3,4.196371123797502,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.hi,4,3.012299856787805,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.hi,5,1.8573241083829655,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.hi,6,1.2554436640687452,dwell-scan D_leaf
+s10.PRO2.leaf.D_leaf_core.hi,7,0.9593893776246051,dwell-scan D_leaf

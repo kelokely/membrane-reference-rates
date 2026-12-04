@@ -1,0 +1,250 @@
+key,index,value,note
+f4a.PHEN.N.dt1.v,,0.9948926809100942,"log10 P_M, cm s-1"
+f4a.PHEN.N.dt2.v,,0.9818580508267161,"log10 P_M, cm s-1"
+f4a.PHEN.N.dt5.v,,0.9592780690807632,"log10 P_M, cm s-1"
+f4a.PHEN.N.dt10.v,,0.9416004045900044,"log10 P_M, cm s-1"
+f4a.PHEN.N.dt20.v,,0.9200260072547719,"log10 P_M, cm s-1"
+f4a.PHEN.N.dt50.v,,0.8764749841281394,"log10 P_M, cm s-1"
+f4a.PHEN.N.dt100.v,,0.8450871631217445,"log10 P_M, cm s-1"
+f4a.PHEN.N.dt1.lo,,0.9384756260814902,95% interval
+f4a.PHEN.N.dt2.lo,,0.9235178580009271,95% interval
+f4a.PHEN.N.dt5.lo,,0.902573944208418,95% interval
+f4a.PHEN.N.dt10.lo,,0.8795893788979798,95% interval
+f4a.PHEN.N.dt20.lo,,0.8601287281708676,95% interval
+f4a.PHEN.N.dt50.lo,,0.8205458504567291,95% interval
+f4a.PHEN.N.dt100.lo,,0.7901271820649463,95% interval
+f4a.PHEN.N.dt1.hi,,1.0513097357386982,95% interval
+f4a.PHEN.N.dt2.hi,,1.040198243652505,95% interval
+f4a.PHEN.N.dt5.hi,,1.0159821939531084,95% interval
+f4a.PHEN.N.dt10.hi,,1.003611430282029,95% interval
+f4a.PHEN.N.dt20.hi,,0.9799232863386762,95% interval
+f4a.PHEN.N.dt50.hi,,0.9324041177995497,95% interval
+f4a.PHEN.N.dt100.hi,,0.9000471441785427,95% interval
+f4a.PHEN.I.dt1.v,,1.0024668602083424,"log10 P_M, cm s-1"
+f4a.PHEN.I.dt2.v,,0.9882175626808132,"log10 P_M, cm s-1"
+f4a.PHEN.I.dt5.v,,0.9626170500272391,"log10 P_M, cm s-1"
+f4a.PHEN.I.dt10.v,,0.9436936798832218,"log10 P_M, cm s-1"
+f4a.PHEN.I.dt20.v,,0.9209268887150657,"log10 P_M, cm s-1"
+f4a.PHEN.I.dt50.v,,0.8713552050629172,"log10 P_M, cm s-1"
+f4a.PHEN.I.dt100.v,,0.8384652230963803,"log10 P_M, cm s-1"
+f4a.PHEN.I.dt1.lo,,0.952636073229407,95% interval
+f4a.PHEN.I.dt2.lo,,0.9360436839272626,95% interval
+f4a.PHEN.I.dt5.lo,,0.9119252979835282,95% interval
+f4a.PHEN.I.dt10.lo,,0.8887507673374402,95% interval
+f4a.PHEN.I.dt20.lo,,0.8670019125890929,95% interval
+f4a.PHEN.I.dt50.lo,,0.8209087052700776,95% interval
+f4a.PHEN.I.dt100.lo,,0.7847115113794247,95% interval
+f4a.PHEN.I.dt1.hi,,1.0522976471872778,95% interval
+f4a.PHEN.I.dt2.hi,,1.0403914414343638,95% interval
+f4a.PHEN.I.dt5.hi,,1.01330880207095,95% interval
+f4a.PHEN.I.dt10.hi,,0.9986365924290035,95% interval
+f4a.PHEN.I.dt20.hi,,0.9748518648410385,95% interval
+f4a.PHEN.I.dt50.hi,,0.9218017048557567,95% interval
+f4a.PHEN.I.dt100.hi,,0.8922189348133358,95% interval
+f4a.PHEN.W.dt1.v,,1.0949678151628945,"log10 P_M, cm s-1"
+f4a.PHEN.W.dt2.v,,1.0679191015232825,"log10 P_M, cm s-1"
+f4a.PHEN.W.dt5.v,,1.0207929764680683,"log10 P_M, cm s-1"
+f4a.PHEN.W.dt10.v,,0.9935009433810502,"log10 P_M, cm s-1"
+f4a.PHEN.W.dt20.v,,0.9538671770115292,"log10 P_M, cm s-1"
+f4a.PHEN.W.dt50.v,,0.8894213584593769,"log10 P_M, cm s-1"
+f4a.PHEN.W.dt100.v,,0.8492402576805773,"log10 P_M, cm s-1"
+f4a.PHEN.W.dt1.lo,,1.029081126712407,95% interval
+f4a.PHEN.W.dt2.lo,,1.001274831687771,95% interval
+f4a.PHEN.W.dt5.lo,,0.9572767812384391,95% interval
+f4a.PHEN.W.dt10.lo,,0.927909300502574,95% interval
+f4a.PHEN.W.dt20.lo,,0.8905653892192893,95% interval
+f4a.PHEN.W.dt50.lo,,0.8284788279644975,95% interval
+f4a.PHEN.W.dt100.lo,,0.7841622539783142,95% interval
+f4a.PHEN.W.dt1.hi,,1.1608545036133822,95% interval
+f4a.PHEN.W.dt2.hi,,1.134563371358794,95% interval
+f4a.PHEN.W.dt5.hi,,1.0843091716976976,95% interval
+f4a.PHEN.W.dt10.hi,,1.0590925862595264,95% interval
+f4a.PHEN.W.dt20.hi,,1.0171689648037692,95% interval
+f4a.PHEN.W.dt50.hi,,0.9503638889542563,95% interval
+f4a.PHEN.W.dt100.hi,,0.9143182613828404,95% interval
+f4a.PHEN.c.Delta_place.est,,0.007574179298248218,printed contrast
+f4a.PHEN.c.Delta_place.lo,,-0.016146120651903417,"printed contrast, paired 95% interval"
+f4a.PHEN.c.Delta_place.hi,,0.031294479248399856,"printed contrast, paired 95% interval"
+f4a.PHEN.c.Delta_dt_N.est,,0.14980551778834972,printed contrast
+f4a.PHEN.c.Delta_dt_N.lo,,0.115723883495665,"printed contrast, paired 95% interval"
+f4a.PHEN.c.Delta_dt_N.hi,,0.18388715208103446,"printed contrast, paired 95% interval"
+f4a.PHEN.c.Delta_dt_W.est,,0.24572755748231723,printed contrast
+f4a.PHEN.c.Delta_dt_W.lo,,0.20342217285893768,"printed contrast, paired 95% interval"
+f4a.PHEN.c.Delta_dt_W.hi,,0.2880329421056968,"printed contrast, paired 95% interval"
+f4a.PRO2.N.dt1.v,,-0.21990844350564753,"log10 P_M, cm s-1"
+f4a.PRO2.N.dt2.v,,-0.24175228242562774,"log10 P_M, cm s-1"
+f4a.PRO2.N.dt5.v,,-0.2805143224434543,"log10 P_M, cm s-1"
+f4a.PRO2.N.dt10.v,,-0.31684597847833285,"log10 P_M, cm s-1"
+f4a.PRO2.N.dt20.v,,-0.362934349252102,"log10 P_M, cm s-1"
+f4a.PRO2.N.dt50.v,,-0.39743958811171076,"log10 P_M, cm s-1"
+f4a.PRO2.N.dt100.v,,-0.4486459254755335,"log10 P_M, cm s-1"
+f4a.PRO2.N.dt1.lo,,-0.3091947664541346,95% interval
+f4a.PRO2.N.dt2.lo,,-0.327495531058843,95% interval
+f4a.PRO2.N.dt5.lo,,-0.37756054485474255,95% interval
+f4a.PRO2.N.dt10.lo,,-0.4113974863099461,95% interval
+f4a.PRO2.N.dt20.lo,,-0.4590252413664837,95% interval
+f4a.PRO2.N.dt50.lo,,-0.4898682685384168,95% interval
+f4a.PRO2.N.dt100.lo,,-0.5495329654170051,95% interval
+f4a.PRO2.N.dt1.hi,,-0.1306221205571605,95% interval
+f4a.PRO2.N.dt2.hi,,-0.1560090337924125,95% interval
+f4a.PRO2.N.dt5.hi,,-0.18346810003216607,95% interval
+f4a.PRO2.N.dt10.hi,,-0.2222944706467196,95% interval
+f4a.PRO2.N.dt20.hi,,-0.2668434571377203,95% interval
+f4a.PRO2.N.dt50.hi,,-0.3050109076850047,95% interval
+f4a.PRO2.N.dt100.hi,,-0.34775888553406187,95% interval
+f4a.PRO2.I.dt1.v,,-0.2595574551903326,"log10 P_M, cm s-1"
+f4a.PRO2.I.dt2.v,,-0.2823938280441629,"log10 P_M, cm s-1"
+f4a.PRO2.I.dt5.v,,-0.31216610255995025,"log10 P_M, cm s-1"
+f4a.PRO2.I.dt10.v,,-0.3438868654179199,"log10 P_M, cm s-1"
+f4a.PRO2.I.dt20.v,,-0.38525161645318473,"log10 P_M, cm s-1"
+f4a.PRO2.I.dt50.v,,-0.42306531013590565,"log10 P_M, cm s-1"
+f4a.PRO2.I.dt100.v,,-0.46969925379801225,"log10 P_M, cm s-1"
+f4a.PRO2.I.dt1.lo,,-0.3602164730667399,95% interval
+f4a.PRO2.I.dt2.lo,,-0.3767566456382623,95% interval
+f4a.PRO2.I.dt5.lo,,-0.41126454265040735,95% interval
+f4a.PRO2.I.dt10.lo,,-0.43244732527047436,95% interval
+f4a.PRO2.I.dt20.lo,,-0.4799540236668465,95% interval
+f4a.PRO2.I.dt50.lo,,-0.510498561620877,95% interval
+f4a.PRO2.I.dt100.lo,,-0.5659319878488871,95% interval
+f4a.PRO2.I.dt1.hi,,-0.15889843731392528,95% interval
+f4a.PRO2.I.dt2.hi,,-0.18803101045006354,95% interval
+f4a.PRO2.I.dt5.hi,,-0.21306766246949316,95% interval
+f4a.PRO2.I.dt10.hi,,-0.25532640556536546,95% interval
+f4a.PRO2.I.dt20.hi,,-0.290549209239523,95% interval
+f4a.PRO2.I.dt50.hi,,-0.33563205865093426,95% interval
+f4a.PRO2.I.dt100.hi,,-0.3734665197471374,95% interval
+f4a.PRO2.W.dt1.v,,-0.24538316032412943,"log10 P_M, cm s-1"
+f4a.PRO2.W.dt2.v,,-0.26855890687719075,"log10 P_M, cm s-1"
+f4a.PRO2.W.dt5.v,,-0.29882009864622283,"log10 P_M, cm s-1"
+f4a.PRO2.W.dt10.v,,-0.3315366653053484,"log10 P_M, cm s-1"
+f4a.PRO2.W.dt20.v,,-0.37377087642603346,"log10 P_M, cm s-1"
+f4a.PRO2.W.dt50.v,,-0.4120291122977635,"log10 P_M, cm s-1"
+f4a.PRO2.W.dt100.v,,-0.45923725321467046,"log10 P_M, cm s-1"
+f4a.PRO2.W.dt1.lo,,-0.34756337096521506,95% interval
+f4a.PRO2.W.dt2.lo,,-0.3644113614607125,95% interval
+f4a.PRO2.W.dt5.lo,,-0.3990333103173924,95% interval
+f4a.PRO2.W.dt10.lo,,-0.42106807962149606,95% interval
+f4a.PRO2.W.dt20.lo,,-0.4695551517903329,95% interval
+f4a.PRO2.W.dt50.lo,,-0.5003228067390566,95% interval
+f4a.PRO2.W.dt100.lo,,-0.55670556414002,95% interval
+f4a.PRO2.W.dt1.hi,,-0.1432029496830438,95% interval
+f4a.PRO2.W.dt2.hi,,-0.172706452293669,95% interval
+f4a.PRO2.W.dt5.hi,,-0.19860688697505324,95% interval
+f4a.PRO2.W.dt10.hi,,-0.24200525098920078,95% interval
+f4a.PRO2.W.dt20.hi,,-0.277986601061734,95% interval
+f4a.PRO2.W.dt50.hi,,-0.3237354178564704,95% interval
+f4a.PRO2.W.dt100.hi,,-0.3617689422893209,95% interval
+f4a.PRO2.c.Delta_place.est,,-0.03964901168468504,printed contrast
+f4a.PRO2.c.Delta_place.lo,,-0.06823883153886945,"printed contrast, paired 95% interval"
+f4a.PRO2.c.Delta_place.hi,,-0.011059191830500643,"printed contrast, paired 95% interval"
+f4a.PRO2.c.Delta_dt_N.est,,0.22873748196988597,printed contrast
+f4a.PRO2.c.Delta_dt_N.lo,,0.17714471390853048,"printed contrast, paired 95% interval"
+f4a.PRO2.c.Delta_dt_N.hi,,0.28033025003124146,"printed contrast, paired 95% interval"
+f4a.PRO2.c.Delta_dt_W.est,,0.21385409289054103,printed contrast
+f4a.PRO2.c.Delta_dt_W.lo,,0.15149714921386367,"printed contrast, paired 95% interval"
+f4a.PRO2.c.Delta_dt_W.hi,,0.27621103656721835,"printed contrast, paired 95% interval"
+f4a.BENZ.N.dt1.v,,0.8358954530365215,"log10 P_M, cm s-1"
+f4a.BENZ.N.dt2.v,,0.8359602058771225,"log10 P_M, cm s-1"
+f4a.BENZ.N.dt5.v,,0.835546483165956,"log10 P_M, cm s-1"
+f4a.BENZ.N.dt10.v,,0.8355281751345394,"log10 P_M, cm s-1"
+f4a.BENZ.N.dt20.v,,0.8351503673580822,"log10 P_M, cm s-1"
+f4a.BENZ.N.dt50.v,,0.8305430554572695,"log10 P_M, cm s-1"
+f4a.BENZ.N.dt100.v,,0.8292683475842004,"log10 P_M, cm s-1"
+f4a.BENZ.N.dt1.lo,,0.7694163319778764,95% interval
+f4a.BENZ.N.dt2.lo,,0.7696365022565073,95% interval
+f4a.BENZ.N.dt5.lo,,0.7690394464704062,95% interval
+f4a.BENZ.N.dt10.lo,,0.769322948223631,95% interval
+f4a.BENZ.N.dt20.lo,,0.7692784923186715,95% interval
+f4a.BENZ.N.dt50.lo,,0.7666200656357347,95% interval
+f4a.BENZ.N.dt100.lo,,0.7627412653959817,95% interval
+f4a.BENZ.N.dt1.hi,,0.9023745740951665,95% interval
+f4a.BENZ.N.dt2.hi,,0.9022839094977377,95% interval
+f4a.BENZ.N.dt5.hi,,0.9020535198615058,95% interval
+f4a.BENZ.N.dt10.hi,,0.9017334020454477,95% interval
+f4a.BENZ.N.dt20.hi,,0.901022242397493,95% interval
+f4a.BENZ.N.dt50.hi,,0.8944660452788042,95% interval
+f4a.BENZ.N.dt100.hi,,0.8957954297724191,95% interval
+f4a.BENZ.I.dt1.v,,0.8548362393177769,"log10 P_M, cm s-1"
+f4a.BENZ.I.dt2.v,,0.8548420208345844,"log10 P_M, cm s-1"
+f4a.BENZ.I.dt5.v,,0.8451282048112576,"log10 P_M, cm s-1"
+f4a.BENZ.I.dt10.v,,0.8403021762363161,"log10 P_M, cm s-1"
+f4a.BENZ.I.dt20.v,,0.8397946397145306,"log10 P_M, cm s-1"
+f4a.BENZ.I.dt50.v,,0.8284968237068009,"log10 P_M, cm s-1"
+f4a.BENZ.I.dt100.v,,0.826925664160183,"log10 P_M, cm s-1"
+f4a.BENZ.I.dt1.lo,,0.7746243021234052,95% interval
+f4a.BENZ.I.dt2.lo,,0.774837926041092,95% interval
+f4a.BENZ.I.dt5.lo,,0.7707386701496235,95% interval
+f4a.BENZ.I.dt10.lo,,0.768577371346026,95% interval
+f4a.BENZ.I.dt20.lo,,0.7684260377743217,95% interval
+f4a.BENZ.I.dt50.lo,,0.7641231635913384,95% interval
+f4a.BENZ.I.dt100.lo,,0.7598714611914645,95% interval
+f4a.BENZ.I.dt1.hi,,0.9350481765121486,95% interval
+f4a.BENZ.I.dt2.hi,,0.9348461156280767,95% interval
+f4a.BENZ.I.dt5.hi,,0.9195177394728917,95% interval
+f4a.BENZ.I.dt10.hi,,0.9120269811266062,95% interval
+f4a.BENZ.I.dt20.hi,,0.9111632416547395,95% interval
+f4a.BENZ.I.dt50.hi,,0.8928704838222634,95% interval
+f4a.BENZ.I.dt100.hi,,0.8939798671289014,95% interval
+f4a.BENZ.W.dt1.v,,1.0070798148761249,"log10 P_M, cm s-1"
+f4a.BENZ.W.dt2.v,,0.9665803993461255,"log10 P_M, cm s-1"
+f4a.BENZ.W.dt5.v,,0.9755460268772707,"log10 P_M, cm s-1"
+f4a.BENZ.W.dt10.v,,0.9409809199738892,"log10 P_M, cm s-1"
+f4a.BENZ.W.dt20.v,,0.9074410245069244,"log10 P_M, cm s-1"
+f4a.BENZ.W.dt50.v,,0.8884406687131592,"log10 P_M, cm s-1"
+f4a.BENZ.W.dt100.v,,0.8717357906093524,"log10 P_M, cm s-1"
+f4a.BENZ.W.dt1.lo,,0.8818691478291272,95% interval
+f4a.BENZ.W.dt2.lo,,0.8494505160918857,95% interval
+f4a.BENZ.W.dt5.lo,,0.8591641449420888,95% interval
+f4a.BENZ.W.dt10.lo,,0.8370714902637095,95% interval
+f4a.BENZ.W.dt20.lo,,0.8009228458601987,95% interval
+f4a.BENZ.W.dt50.lo,,0.8104057675251313,95% interval
+f4a.BENZ.W.dt100.lo,,0.7824660643853645,95% interval
+f4a.BENZ.W.dt1.hi,,1.1322904819231225,95% interval
+f4a.BENZ.W.dt2.hi,,1.0837102826003653,95% interval
+f4a.BENZ.W.dt5.hi,,1.0919279088124525,95% interval
+f4a.BENZ.W.dt10.hi,,1.044890349684069,95% interval
+f4a.BENZ.W.dt20.hi,,1.0139592031536502,95% interval
+f4a.BENZ.W.dt50.hi,,0.9664755699011871,95% interval
+f4a.BENZ.W.dt100.hi,,0.9610055168333402,95% interval
+f4a.BENZ.c.Delta_place.est,,0.018940786281255395,printed contrast
+f4a.BENZ.c.Delta_place.lo,,-0.01924206108159294,"printed contrast, paired 95% interval"
+f4a.BENZ.c.Delta_place.hi,,0.05712363364410373,"printed contrast, paired 95% interval"
+f4a.BENZ.c.Delta_dt_N.est,,0.006627105452321036,printed contrast
+f4a.BENZ.c.Delta_dt_N.lo,,-0.004725008038170608,"printed contrast, paired 95% interval"
+f4a.BENZ.c.Delta_dt_N.hi,,0.01797921894281268,"printed contrast, paired 95% interval"
+f4a.BENZ.c.Delta_dt_W.est,,0.1353440242667725,printed contrast
+f4a.BENZ.c.Delta_dt_W.lo,,0.07780013463667125,"printed contrast, paired 95% interval"
+f4a.BENZ.c.Delta_dt_W.hi,,0.19288791389687376,"printed contrast, paired 95% interval"
+f1a.def.N.water,,30.0,"N water milestone |d| (A), legend text"
+f1a.def.N.core,,10.0,"N core milestone |d| (A), legend text"
+f1a.def.W.water,,26.0,"W water milestone |d| (A), legend text"
+f1a.def.W.core,,15.0,"W core milestone |d| (A), legend text"
+f4b.PHEN.PM.v,,0.9948926809100942,"milestoning P_M at (N, 1 ps)"
+f4b.PHEN.PM.lo,,0.9384756260814902,95% interval
+f4b.PHEN.PM.hi,,1.0513097357386982,95% interval
+f4b.PHEN.model.lo,,1.0622909967379273,model range over members (cm s-1)
+f4b.PHEN.model.hi,,1.3428707414263306,model range over members (cm s-1)
+f4b.PHEN.model.central,,1.2340973251830807,central member (tick)
+f4b.PHEN.PI.v,,1.2201159226332714,ISD value P_I (no interval)
+f4b.PHEN.PC_not_tested,,true,direct counting not tested (fewer than 50 crossings): not drawn
+f4b.PRO2.PM.v,,-0.21990844350564753,"milestoning P_M at (N, 1 ps)"
+f4b.PRO2.PM.lo,,-0.3091947664541346,95% interval
+f4b.PRO2.PM.hi,,-0.1306221205571605,95% interval
+f4b.PRO2.model.lo,,-0.5581512632806556,model range over members (cm s-1)
+f4b.PRO2.model.hi,,0.021422879915189874,model range over members (cm s-1)
+f4b.PRO2.model.central,,-0.36274517141504425,central member (tick)
+f4b.PRO2.PI.v,,-0.3583119793229077,ISD value P_I (no interval)
+f4b.PRO2.PC.v,,-0.5399690822252827,direct counting P_C
+f4b.PRO2.PC.lo,,-0.6698151154037078,95% interval
+f4b.PRO2.PC.hi,,-0.4101230490468577,95% interval
+f4b.BENZ.PM.v,,0.8358954530365215,"milestoning P_M at (N, 1 ps)"
+f4b.BENZ.PM.lo,,0.7694163319778764,95% interval
+f4b.BENZ.PM.hi,,0.9023745740951665,95% interval
+f4b.BENZ.model.lo,,1.3745312407552883,model range over members (cm s-1)
+f4b.BENZ.model.hi,,1.5939809201537685,model range over members (cm s-1)
+f4b.BENZ.model.central,,1.5293298385870657,central member (tick)
+f4b.BENZ.PI.v,,1.5209380083744142,ISD value P_I (no interval)
+f4b.BENZ.PC_not_tested,,true,direct counting not tested (fewer than 50 crossings): not drawn
+f4b.PRO2.bench.est,,0.3200606387196352,printed benchmark contrast
+f4b.PRO2.bench.lo,,0.24771180546392962,"printed benchmark contrast, paired 95% interval"
+f4b.PRO2.bench.hi,,0.39240947197534076,"printed benchmark contrast, paired 95% interval"

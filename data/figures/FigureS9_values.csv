@@ -1,0 +1,2863 @@
+key,index,value,note
+bas.PHEN.hb.classes,0,water,acceptor classes
+bas.PHEN.hb.classes,1,phosphate,acceptor classes
+bas.PHEN.hb.classes,2,ester_carbonyl,acceptor classes
+bas.PHEN.hb.classes,3,other_solute,acceptor classes
+bas.PHEN.reliable,0,false,reliable
+bas.PHEN.reliable,1,false,reliable
+bas.PHEN.reliable,2,false,reliable
+bas.PHEN.reliable,3,true,reliable
+bas.PHEN.reliable,4,true,reliable
+bas.PHEN.reliable,5,true,reliable
+bas.PHEN.reliable,6,true,reliable
+bas.PHEN.reliable,7,true,reliable
+bas.PHEN.reliable,8,true,reliable
+bas.PHEN.reliable,9,true,reliable
+bas.PHEN.reliable,10,true,reliable
+bas.PHEN.reliable,11,true,reliable
+bas.PHEN.reliable,12,true,reliable
+bas.PHEN.reliable,13,true,reliable
+bas.PHEN.reliable,14,true,reliable
+bas.PHEN.reliable,15,true,reliable
+bas.PHEN.reliable,16,true,reliable
+bas.PHEN.reliable,17,true,reliable
+bas.PHEN.reliable,18,true,reliable
+bas.PHEN.reliable,19,true,reliable
+bas.PHEN.reliable,20,true,reliable
+bas.PHEN.reliable,21,false,reliable
+bas.PHEN.reliable,22,false,reliable
+bas.PHEN.reliable,23,false,reliable
+bas.PHEN.reliable,24,false,reliable
+bas.PHEN.reliable,25,false,reliable
+bas.PHEN.reliable,26,false,reliable
+bas.PHEN.reliable,27,false,reliable
+bas.PHEN.reliable,28,false,reliable
+bas.PHEN.reliable,29,false,reliable
+bas.PHEN.reliable,30,false,reliable
+bas.PHEN.reliable,31,false,reliable
+bas.PHEN.reliable,32,false,reliable
+bas.PHEN.reliable,33,false,reliable
+bas.PHEN.reliable,34,false,reliable
+bas.PHEN.reliable,35,true,reliable
+bas.PHEN.bin_A,,1.0,bin
+bas.PHEN.hb.p_donate,"0,0",0.21014,P(donate)
+bas.PHEN.hb.p_donate,"0,1",0.00725,P(donate)
+bas.PHEN.hb.p_donate,"0,2",0.0942,P(donate)
+bas.PHEN.hb.p_donate,"0,3",0.01449,P(donate)
+bas.PHEN.hb.p_donate,"1,0",0.28834,P(donate)
+bas.PHEN.hb.p_donate,"1,1",0.0,P(donate)
+bas.PHEN.hb.p_donate,"1,2",0.17791,P(donate)
+bas.PHEN.hb.p_donate,"1,3",0.0184,P(donate)
+bas.PHEN.hb.p_donate,"2,0",0.38043,P(donate)
+bas.PHEN.hb.p_donate,"2,1",0.01812,P(donate)
+bas.PHEN.hb.p_donate,"2,2",0.30072,P(donate)
+bas.PHEN.hb.p_donate,"2,3",0.02174,P(donate)
+bas.PHEN.hb.p_donate,"3,0",0.51287,P(donate)
+bas.PHEN.hb.p_donate,"3,1",0.00594,P(donate)
+bas.PHEN.hb.p_donate,"3,2",0.28515,P(donate)
+bas.PHEN.hb.p_donate,"3,3",0.00594,P(donate)
+bas.PHEN.hb.p_donate,"4,0",0.52381,P(donate)
+bas.PHEN.hb.p_donate,"4,1",0.02432,P(donate)
+bas.PHEN.hb.p_donate,"4,2",0.29686,P(donate)
+bas.PHEN.hb.p_donate,"4,3",0.01621,P(donate)
+bas.PHEN.hb.p_donate,"5,0",0.57182,P(donate)
+bas.PHEN.hb.p_donate,"5,1",0.04057,P(donate)
+bas.PHEN.hb.p_donate,"5,2",0.27796,P(donate)
+bas.PHEN.hb.p_donate,"5,3",0.01371,P(donate)
+bas.PHEN.hb.p_donate,"6,0",0.59279,P(donate)
+bas.PHEN.hb.p_donate,"6,1",0.03883,P(donate)
+bas.PHEN.hb.p_donate,"6,2",0.29288,P(donate)
+bas.PHEN.hb.p_donate,"6,3",0.01192,P(donate)
+bas.PHEN.hb.p_donate,"7,0",0.62135,P(donate)
+bas.PHEN.hb.p_donate,"7,1",0.03945,P(donate)
+bas.PHEN.hb.p_donate,"7,2",0.25731,P(donate)
+bas.PHEN.hb.p_donate,"7,3",0.01041,P(donate)
+bas.PHEN.hb.p_donate,"8,0",0.62835,P(donate)
+bas.PHEN.hb.p_donate,"8,1",0.06011,P(donate)
+bas.PHEN.hb.p_donate,"8,2",0.2414,P(donate)
+bas.PHEN.hb.p_donate,"8,3",0.00853,P(donate)
+bas.PHEN.hb.p_donate,"9,0",0.63134,P(donate)
+bas.PHEN.hb.p_donate,"9,1",0.06567,P(donate)
+bas.PHEN.hb.p_donate,"9,2",0.2419,P(donate)
+bas.PHEN.hb.p_donate,"9,3",0.00686,P(donate)
+bas.PHEN.hb.p_donate,"10,0",0.63015,P(donate)
+bas.PHEN.hb.p_donate,"10,1",0.07894,P(donate)
+bas.PHEN.hb.p_donate,"10,2",0.23116,P(donate)
+bas.PHEN.hb.p_donate,"10,3",0.00506,P(donate)
+bas.PHEN.hb.p_donate,"11,0",0.62051,P(donate)
+bas.PHEN.hb.p_donate,"11,1",0.09663,P(donate)
+bas.PHEN.hb.p_donate,"11,2",0.22286,P(donate)
+bas.PHEN.hb.p_donate,"11,3",0.00483,P(donate)
+bas.PHEN.hb.p_donate,"12,0",0.61019,P(donate)
+bas.PHEN.hb.p_donate,"12,1",0.11262,P(donate)
+bas.PHEN.hb.p_donate,"12,2",0.22163,P(donate)
+bas.PHEN.hb.p_donate,"12,3",0.0044,P(donate)
+bas.PHEN.hb.p_donate,"13,0",0.6103,P(donate)
+bas.PHEN.hb.p_donate,"13,1",0.13346,P(donate)
+bas.PHEN.hb.p_donate,"13,2",0.20294,P(donate)
+bas.PHEN.hb.p_donate,"13,3",0.00456,P(donate)
+bas.PHEN.hb.p_donate,"14,0",0.60025,P(donate)
+bas.PHEN.hb.p_donate,"14,1",0.15519,P(donate)
+bas.PHEN.hb.p_donate,"14,2",0.18936,P(donate)
+bas.PHEN.hb.p_donate,"14,3",0.00382,P(donate)
+bas.PHEN.hb.p_donate,"15,0",0.57334,P(donate)
+bas.PHEN.hb.p_donate,"15,1",0.18623,P(donate)
+bas.PHEN.hb.p_donate,"15,2",0.18134,P(donate)
+bas.PHEN.hb.p_donate,"15,3",0.00377,P(donate)
+bas.PHEN.hb.p_donate,"16,0",0.56848,P(donate)
+bas.PHEN.hb.p_donate,"16,1",0.20634,P(donate)
+bas.PHEN.hb.p_donate,"16,2",0.16947,P(donate)
+bas.PHEN.hb.p_donate,"16,3",0.00317,P(donate)
+bas.PHEN.hb.p_donate,"17,0",0.5654,P(donate)
+bas.PHEN.hb.p_donate,"17,1",0.22616,P(donate)
+bas.PHEN.hb.p_donate,"17,2",0.15617,P(donate)
+bas.PHEN.hb.p_donate,"17,3",0.00214,P(donate)
+bas.PHEN.hb.p_donate,"18,0",0.54545,P(donate)
+bas.PHEN.hb.p_donate,"18,1",0.25125,P(donate)
+bas.PHEN.hb.p_donate,"18,2",0.14685,P(donate)
+bas.PHEN.hb.p_donate,"18,3",0.0035,P(donate)
+bas.PHEN.hb.p_donate,"19,0",0.559,P(donate)
+bas.PHEN.hb.p_donate,"19,1",0.26946,P(donate)
+bas.PHEN.hb.p_donate,"19,2",0.11799,P(donate)
+bas.PHEN.hb.p_donate,"19,3",0.00251,P(donate)
+bas.PHEN.hb.p_donate,"20,0",0.56289,P(donate)
+bas.PHEN.hb.p_donate,"20,1",0.26415,P(donate)
+bas.PHEN.hb.p_donate,"20,2",0.12893,P(donate)
+bas.PHEN.hb.p_donate,"20,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"21,0",0.5625,P(donate)
+bas.PHEN.hb.p_donate,"21,1",0.28125,P(donate)
+bas.PHEN.hb.p_donate,"21,2",0.07933,P(donate)
+bas.PHEN.hb.p_donate,"21,3",0.0024,P(donate)
+bas.PHEN.hb.p_donate,"22,0",0.60076,P(donate)
+bas.PHEN.hb.p_donate,"22,1",0.30038,P(donate)
+bas.PHEN.hb.p_donate,"22,2",0.06464,P(donate)
+bas.PHEN.hb.p_donate,"22,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"23,0",0.66667,P(donate)
+bas.PHEN.hb.p_donate,"23,1",0.20773,P(donate)
+bas.PHEN.hb.p_donate,"23,2",0.0628,P(donate)
+bas.PHEN.hb.p_donate,"23,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"24,0",0.69643,P(donate)
+bas.PHEN.hb.p_donate,"24,1",0.24405,P(donate)
+bas.PHEN.hb.p_donate,"24,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"24,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"25,0",0.74713,P(donate)
+bas.PHEN.hb.p_donate,"25,1",0.14943,P(donate)
+bas.PHEN.hb.p_donate,"25,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"25,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"26,0",0.82576,P(donate)
+bas.PHEN.hb.p_donate,"26,1",0.07576,P(donate)
+bas.PHEN.hb.p_donate,"26,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"26,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"27,0",0.84828,P(donate)
+bas.PHEN.hb.p_donate,"27,1",0.02759,P(donate)
+bas.PHEN.hb.p_donate,"27,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"27,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"28,0",0.85106,P(donate)
+bas.PHEN.hb.p_donate,"28,1",0.02837,P(donate)
+bas.PHEN.hb.p_donate,"28,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"28,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"29,0",0.91429,P(donate)
+bas.PHEN.hb.p_donate,"29,1",0.01429,P(donate)
+bas.PHEN.hb.p_donate,"29,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"29,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"30,0",0.90179,P(donate)
+bas.PHEN.hb.p_donate,"30,1",0.00893,P(donate)
+bas.PHEN.hb.p_donate,"30,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"30,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"31,0",0.89655,P(donate)
+bas.PHEN.hb.p_donate,"31,1",0.00862,P(donate)
+bas.PHEN.hb.p_donate,"31,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"31,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"32,0",0.85437,P(donate)
+bas.PHEN.hb.p_donate,"32,1",0.0,P(donate)
+bas.PHEN.hb.p_donate,"32,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"32,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"33,0",0.87379,P(donate)
+bas.PHEN.hb.p_donate,"33,1",0.0,P(donate)
+bas.PHEN.hb.p_donate,"33,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"33,3",0.0,P(donate)
+bas.PHEN.hb.p_donate,"34,0",0.84483,P(donate)
+bas.PHEN.hb.p_donate,"34,1",0.0,P(donate)
+bas.PHEN.hb.p_donate,"34,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"34,3",0.00862,P(donate)
+bas.PHEN.hb.p_donate,"35,0",0.85185,P(donate)
+bas.PHEN.hb.p_donate,"35,1",0.0,P(donate)
+bas.PHEN.hb.p_donate,"35,2",0.0,P(donate)
+bas.PHEN.hb.p_donate,"35,3",0.0,P(donate)
+bas.PHEN.hb.wacc,0,0.0362,water H-bonds accepted
+bas.PHEN.hb.wacc,1,0.0613,water H-bonds accepted
+bas.PHEN.hb.wacc,2,0.087,water H-bonds accepted
+bas.PHEN.hb.wacc,3,0.1188,water H-bonds accepted
+bas.PHEN.hb.wacc,4,0.156,water H-bonds accepted
+bas.PHEN.hb.wacc,5,0.1656,water H-bonds accepted
+bas.PHEN.hb.wacc,6,0.1868,water H-bonds accepted
+bas.PHEN.hb.wacc,7,0.2066,water H-bonds accepted
+bas.PHEN.hb.wacc,8,0.2395,water H-bonds accepted
+bas.PHEN.hb.wacc,9,0.2569,water H-bonds accepted
+bas.PHEN.hb.wacc,10,0.273,water H-bonds accepted
+bas.PHEN.hb.wacc,11,0.3018,water H-bonds accepted
+bas.PHEN.hb.wacc,12,0.3159,water H-bonds accepted
+bas.PHEN.hb.wacc,13,0.3353,water H-bonds accepted
+bas.PHEN.hb.wacc,14,0.359,water H-bonds accepted
+bas.PHEN.hb.wacc,15,0.3726,water H-bonds accepted
+bas.PHEN.hb.wacc,16,0.3943,water H-bonds accepted
+bas.PHEN.hb.wacc,17,0.4303,water H-bonds accepted
+bas.PHEN.hb.wacc,18,0.4456,water H-bonds accepted
+bas.PHEN.hb.wacc,19,0.4368,water H-bonds accepted
+bas.PHEN.hb.wacc,20,0.4843,water H-bonds accepted
+bas.PHEN.hb.wacc,21,0.5264,water H-bonds accepted
+bas.PHEN.hb.wacc,22,0.6046,water H-bonds accepted
+bas.PHEN.hb.wacc,23,0.6522,water H-bonds accepted
+bas.PHEN.hb.wacc,24,0.8036,water H-bonds accepted
+bas.PHEN.hb.wacc,25,0.7701,water H-bonds accepted
+bas.PHEN.hb.wacc,26,0.9242,water H-bonds accepted
+bas.PHEN.hb.wacc,27,0.9241,water H-bonds accepted
+bas.PHEN.hb.wacc,28,0.8227,water H-bonds accepted
+bas.PHEN.hb.wacc,29,1.0286,water H-bonds accepted
+bas.PHEN.hb.wacc,30,1.0268,water H-bonds accepted
+bas.PHEN.hb.wacc,31,0.7931,water H-bonds accepted
+bas.PHEN.hb.wacc,32,1.0485,water H-bonds accepted
+bas.PHEN.hb.wacc,33,1.1165,water H-bonds accepted
+bas.PHEN.hb.wacc,34,1.0862,water H-bonds accepted
+bas.PHEN.hb.wacc,35,1.0519,water H-bonds accepted
+bas.PHEN.hb_sens.p_donate,"0,0",0.17391,P(donate)
+bas.PHEN.hb_sens.p_donate,"0,1",0.00725,P(donate)
+bas.PHEN.hb_sens.p_donate,"0,2",0.0942,P(donate)
+bas.PHEN.hb_sens.p_donate,"0,3",0.00725,P(donate)
+bas.PHEN.hb_sens.p_donate,"1,0",0.23313,P(donate)
+bas.PHEN.hb_sens.p_donate,"1,1",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"1,2",0.13497,P(donate)
+bas.PHEN.hb_sens.p_donate,"1,3",0.0184,P(donate)
+bas.PHEN.hb_sens.p_donate,"2,0",0.31884,P(donate)
+bas.PHEN.hb_sens.p_donate,"2,1",0.01449,P(donate)
+bas.PHEN.hb_sens.p_donate,"2,2",0.25725,P(donate)
+bas.PHEN.hb_sens.p_donate,"2,3",0.01449,P(donate)
+bas.PHEN.hb_sens.p_donate,"3,0",0.4297,P(donate)
+bas.PHEN.hb_sens.p_donate,"3,1",0.00198,P(donate)
+bas.PHEN.hb_sens.p_donate,"3,2",0.23564,P(donate)
+bas.PHEN.hb_sens.p_donate,"3,3",0.00198,P(donate)
+bas.PHEN.hb_sens.p_donate,"4,0",0.44073,P(donate)
+bas.PHEN.hb_sens.p_donate,"4,1",0.02026,P(donate)
+bas.PHEN.hb_sens.p_donate,"4,2",0.231,P(donate)
+bas.PHEN.hb_sens.p_donate,"4,3",0.01114,P(donate)
+bas.PHEN.hb_sens.p_donate,"5,0",0.48849,P(donate)
+bas.PHEN.hb_sens.p_donate,"5,1",0.03235,P(donate)
+bas.PHEN.hb_sens.p_donate,"5,2",0.22807,P(donate)
+bas.PHEN.hb_sens.p_donate,"5,3",0.00932,P(donate)
+bas.PHEN.hb_sens.p_donate,"6,0",0.50841,P(donate)
+bas.PHEN.hb_sens.p_donate,"6,1",0.03302,P(donate)
+bas.PHEN.hb_sens.p_donate,"6,2",0.23999,P(donate)
+bas.PHEN.hb_sens.p_donate,"6,3",0.00887,P(donate)
+bas.PHEN.hb_sens.p_donate,"7,0",0.52183,P(donate)
+bas.PHEN.hb_sens.p_donate,"7,1",0.03424,P(donate)
+bas.PHEN.hb_sens.p_donate,"7,2",0.21686,P(donate)
+bas.PHEN.hb_sens.p_donate,"7,3",0.00721,P(donate)
+bas.PHEN.hb_sens.p_donate,"8,0",0.53046,P(donate)
+bas.PHEN.hb_sens.p_donate,"8,1",0.04969,P(donate)
+bas.PHEN.hb_sens.p_donate,"8,2",0.20106,P(donate)
+bas.PHEN.hb_sens.p_donate,"8,3",0.00542,P(donate)
+bas.PHEN.hb_sens.p_donate,"9,0",0.53096,P(donate)
+bas.PHEN.hb_sens.p_donate,"9,1",0.05424,P(donate)
+bas.PHEN.hb_sens.p_donate,"9,2",0.19909,P(donate)
+bas.PHEN.hb_sens.p_donate,"9,3",0.00447,P(donate)
+bas.PHEN.hb_sens.p_donate,"10,0",0.53107,P(donate)
+bas.PHEN.hb_sens.p_donate,"10,1",0.06557,P(donate)
+bas.PHEN.hb_sens.p_donate,"10,2",0.19285,P(donate)
+bas.PHEN.hb_sens.p_donate,"10,3",0.00326,P(donate)
+bas.PHEN.hb_sens.p_donate,"11,0",0.52131,P(donate)
+bas.PHEN.hb_sens.p_donate,"11,1",0.07995,P(donate)
+bas.PHEN.hb_sens.p_donate,"11,2",0.18437,P(donate)
+bas.PHEN.hb_sens.p_donate,"11,3",0.00281,P(donate)
+bas.PHEN.hb_sens.p_donate,"12,0",0.51289,P(donate)
+bas.PHEN.hb_sens.p_donate,"12,1",0.09337,P(donate)
+bas.PHEN.hb_sens.p_donate,"12,2",0.181,P(donate)
+bas.PHEN.hb_sens.p_donate,"12,3",0.00291,P(donate)
+bas.PHEN.hb_sens.p_donate,"13,0",0.50663,P(donate)
+bas.PHEN.hb_sens.p_donate,"13,1",0.11021,P(donate)
+bas.PHEN.hb_sens.p_donate,"13,2",0.16428,P(donate)
+bas.PHEN.hb_sens.p_donate,"13,3",0.00362,P(donate)
+bas.PHEN.hb_sens.p_donate,"14,0",0.49666,P(donate)
+bas.PHEN.hb_sens.p_donate,"14,1",0.13077,P(donate)
+bas.PHEN.hb_sens.p_donate,"14,2",0.15572,P(donate)
+bas.PHEN.hb_sens.p_donate,"14,3",0.00223,P(donate)
+bas.PHEN.hb_sens.p_donate,"15,0",0.48072,P(donate)
+bas.PHEN.hb_sens.p_donate,"15,1",0.15619,P(donate)
+bas.PHEN.hb_sens.p_donate,"15,2",0.15074,P(donate)
+bas.PHEN.hb_sens.p_donate,"15,3",0.00265,P(donate)
+bas.PHEN.hb_sens.p_donate,"16,0",0.46997,P(donate)
+bas.PHEN.hb_sens.p_donate,"16,1",0.17324,P(donate)
+bas.PHEN.hb_sens.p_donate,"16,2",0.14153,P(donate)
+bas.PHEN.hb_sens.p_donate,"16,3",0.00218,P(donate)
+bas.PHEN.hb_sens.p_donate,"17,0",0.46822,P(donate)
+bas.PHEN.hb_sens.p_donate,"17,1",0.19438,P(donate)
+bas.PHEN.hb_sens.p_donate,"17,2",0.1305,P(donate)
+bas.PHEN.hb_sens.p_donate,"17,3",0.00153,P(donate)
+bas.PHEN.hb_sens.p_donate,"18,0",0.45455,P(donate)
+bas.PHEN.hb_sens.p_donate,"18,1",0.21479,P(donate)
+bas.PHEN.hb_sens.p_donate,"18,2",0.11588,P(donate)
+bas.PHEN.hb_sens.p_donate,"18,3",0.001,P(donate)
+bas.PHEN.hb_sens.p_donate,"19,0",0.46527,P(donate)
+bas.PHEN.hb_sens.p_donate,"19,1",0.24017,P(donate)
+bas.PHEN.hb_sens.p_donate,"19,2",0.09205,P(donate)
+bas.PHEN.hb_sens.p_donate,"19,3",0.00167,P(donate)
+bas.PHEN.hb_sens.p_donate,"20,0",0.4434,P(donate)
+bas.PHEN.hb_sens.p_donate,"20,1",0.22642,P(donate)
+bas.PHEN.hb_sens.p_donate,"20,2",0.10063,P(donate)
+bas.PHEN.hb_sens.p_donate,"20,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"21,0",0.42548,P(donate)
+bas.PHEN.hb_sens.p_donate,"21,1",0.23558,P(donate)
+bas.PHEN.hb_sens.p_donate,"21,2",0.0649,P(donate)
+bas.PHEN.hb_sens.p_donate,"21,3",0.0024,P(donate)
+bas.PHEN.hb_sens.p_donate,"22,0",0.4981,P(donate)
+bas.PHEN.hb_sens.p_donate,"22,1",0.26616,P(donate)
+bas.PHEN.hb_sens.p_donate,"22,2",0.04943,P(donate)
+bas.PHEN.hb_sens.p_donate,"22,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"23,0",0.5314,P(donate)
+bas.PHEN.hb_sens.p_donate,"23,1",0.18841,P(donate)
+bas.PHEN.hb_sens.p_donate,"23,2",0.05314,P(donate)
+bas.PHEN.hb_sens.p_donate,"23,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"24,0",0.55952,P(donate)
+bas.PHEN.hb_sens.p_donate,"24,1",0.22619,P(donate)
+bas.PHEN.hb_sens.p_donate,"24,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"24,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"25,0",0.58046,P(donate)
+bas.PHEN.hb_sens.p_donate,"25,1",0.12069,P(donate)
+bas.PHEN.hb_sens.p_donate,"25,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"25,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"26,0",0.68182,P(donate)
+bas.PHEN.hb_sens.p_donate,"26,1",0.06818,P(donate)
+bas.PHEN.hb_sens.p_donate,"26,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"26,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"27,0",0.64828,P(donate)
+bas.PHEN.hb_sens.p_donate,"27,1",0.02069,P(donate)
+bas.PHEN.hb_sens.p_donate,"27,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"27,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"28,0",0.66667,P(donate)
+bas.PHEN.hb_sens.p_donate,"28,1",0.02837,P(donate)
+bas.PHEN.hb_sens.p_donate,"28,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"28,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"29,0",0.75,P(donate)
+bas.PHEN.hb_sens.p_donate,"29,1",0.01429,P(donate)
+bas.PHEN.hb_sens.p_donate,"29,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"29,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"30,0",0.66964,P(donate)
+bas.PHEN.hb_sens.p_donate,"30,1",0.00893,P(donate)
+bas.PHEN.hb_sens.p_donate,"30,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"30,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"31,0",0.71552,P(donate)
+bas.PHEN.hb_sens.p_donate,"31,1",0.00862,P(donate)
+bas.PHEN.hb_sens.p_donate,"31,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"31,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"32,0",0.62136,P(donate)
+bas.PHEN.hb_sens.p_donate,"32,1",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"32,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"32,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"33,0",0.69903,P(donate)
+bas.PHEN.hb_sens.p_donate,"33,1",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"33,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"33,3",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"34,0",0.66379,P(donate)
+bas.PHEN.hb_sens.p_donate,"34,1",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"34,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"34,3",0.00862,P(donate)
+bas.PHEN.hb_sens.p_donate,"35,0",0.63259,P(donate)
+bas.PHEN.hb_sens.p_donate,"35,1",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"35,2",0.0,P(donate)
+bas.PHEN.hb_sens.p_donate,"35,3",0.0,P(donate)
+bas.PHEN.hb_sens.wacc,0,0.0145,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,1,0.0307,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,2,0.0543,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,3,0.0733,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,4,0.0892,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,5,0.0965,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,6,0.1061,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,7,0.1213,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,8,0.1422,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,9,0.1467,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,10,0.1645,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,11,0.1754,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,12,0.1869,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,13,0.1946,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,14,0.2163,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,15,0.2153,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,16,0.2327,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,17,0.2518,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,18,0.2732,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,19,0.2586,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,20,0.2846,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,21,0.3101,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,22,0.3194,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,23,0.3961,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,24,0.3929,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,25,0.4713,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,26,0.4394,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,27,0.4552,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,28,0.4043,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,29,0.6,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,30,0.5893,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,31,0.4138,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,32,0.4951,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,33,0.6311,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,34,0.6293,water H-bonds accepted
+bas.PHEN.hb_sens.wacc,35,0.5585,water H-bonds accepted
+f1a.def.N.water,,30.0,N water edge
+f1a.def.N.core,,10.0,N core edge
+f1a.def.W.water,,26.0,W water edge
+f1a.def.W.core,,15.0,W core edge
+bas.PRO2.hb.classes,0,water,acceptor classes
+bas.PRO2.hb.classes,1,phosphate,acceptor classes
+bas.PRO2.hb.classes,2,ester_carbonyl,acceptor classes
+bas.PRO2.hb.classes,3,other_solute,acceptor classes
+bas.PRO2.reliable,0,false,reliable
+bas.PRO2.reliable,1,false,reliable
+bas.PRO2.reliable,2,false,reliable
+bas.PRO2.reliable,3,false,reliable
+bas.PRO2.reliable,4,false,reliable
+bas.PRO2.reliable,5,false,reliable
+bas.PRO2.reliable,6,true,reliable
+bas.PRO2.reliable,7,true,reliable
+bas.PRO2.reliable,8,true,reliable
+bas.PRO2.reliable,9,true,reliable
+bas.PRO2.reliable,10,true,reliable
+bas.PRO2.reliable,11,true,reliable
+bas.PRO2.reliable,12,true,reliable
+bas.PRO2.reliable,13,true,reliable
+bas.PRO2.reliable,14,true,reliable
+bas.PRO2.reliable,15,true,reliable
+bas.PRO2.reliable,16,true,reliable
+bas.PRO2.reliable,17,true,reliable
+bas.PRO2.reliable,18,true,reliable
+bas.PRO2.reliable,19,true,reliable
+bas.PRO2.reliable,20,true,reliable
+bas.PRO2.reliable,21,true,reliable
+bas.PRO2.reliable,22,true,reliable
+bas.PRO2.reliable,23,true,reliable
+bas.PRO2.reliable,24,true,reliable
+bas.PRO2.reliable,25,true,reliable
+bas.PRO2.reliable,26,true,reliable
+bas.PRO2.reliable,27,true,reliable
+bas.PRO2.reliable,28,true,reliable
+bas.PRO2.reliable,29,true,reliable
+bas.PRO2.reliable,30,true,reliable
+bas.PRO2.reliable,31,true,reliable
+bas.PRO2.reliable,32,true,reliable
+bas.PRO2.reliable,33,true,reliable
+bas.PRO2.reliable,34,true,reliable
+bas.PRO2.reliable,35,true,reliable
+bas.PRO2.bin_A,,1.0,bin
+bas.PRO2.hb.p_donate,"0,0",0.05063,P(donate)
+bas.PRO2.hb.p_donate,"0,1",0.0,P(donate)
+bas.PRO2.hb.p_donate,"0,2",0.0,P(donate)
+bas.PRO2.hb.p_donate,"0,3",0.01266,P(donate)
+bas.PRO2.hb.p_donate,"1,0",0.09524,P(donate)
+bas.PRO2.hb.p_donate,"1,1",0.0,P(donate)
+bas.PRO2.hb.p_donate,"1,2",0.03571,P(donate)
+bas.PRO2.hb.p_donate,"1,3",0.02381,P(donate)
+bas.PRO2.hb.p_donate,"2,0",0.21569,P(donate)
+bas.PRO2.hb.p_donate,"2,1",0.0,P(donate)
+bas.PRO2.hb.p_donate,"2,2",0.12745,P(donate)
+bas.PRO2.hb.p_donate,"2,3",0.0098,P(donate)
+bas.PRO2.hb.p_donate,"3,0",0.30818,P(donate)
+bas.PRO2.hb.p_donate,"3,1",0.01258,P(donate)
+bas.PRO2.hb.p_donate,"3,2",0.1761,P(donate)
+bas.PRO2.hb.p_donate,"3,3",0.05031,P(donate)
+bas.PRO2.hb.p_donate,"4,0",0.4623,P(donate)
+bas.PRO2.hb.p_donate,"4,1",0.02623,P(donate)
+bas.PRO2.hb.p_donate,"4,2",0.19672,P(donate)
+bas.PRO2.hb.p_donate,"4,3",0.02623,P(donate)
+bas.PRO2.hb.p_donate,"5,0",0.53061,P(donate)
+bas.PRO2.hb.p_donate,"5,1",0.01633,P(donate)
+bas.PRO2.hb.p_donate,"5,2",0.2102,P(donate)
+bas.PRO2.hb.p_donate,"5,3",0.02857,P(donate)
+bas.PRO2.hb.p_donate,"6,0",0.54311,P(donate)
+bas.PRO2.hb.p_donate,"6,1",0.04262,P(donate)
+bas.PRO2.hb.p_donate,"6,2",0.22498,P(donate)
+bas.PRO2.hb.p_donate,"6,3",0.02379,P(donate)
+bas.PRO2.hb.p_donate,"7,0",0.5739,P(donate)
+bas.PRO2.hb.p_donate,"7,1",0.04112,P(donate)
+bas.PRO2.hb.p_donate,"7,2",0.23957,P(donate)
+bas.PRO2.hb.p_donate,"7,3",0.01967,P(donate)
+bas.PRO2.hb.p_donate,"8,0",0.58094,P(donate)
+bas.PRO2.hb.p_donate,"8,1",0.05484,P(donate)
+bas.PRO2.hb.p_donate,"8,2",0.23941,P(donate)
+bas.PRO2.hb.p_donate,"8,3",0.02156,P(donate)
+bas.PRO2.hb.p_donate,"9,0",0.58211,P(donate)
+bas.PRO2.hb.p_donate,"9,1",0.06322,P(donate)
+bas.PRO2.hb.p_donate,"9,2",0.24235,P(donate)
+bas.PRO2.hb.p_donate,"9,3",0.0185,P(donate)
+bas.PRO2.hb.p_donate,"10,0",0.58295,P(donate)
+bas.PRO2.hb.p_donate,"10,1",0.07682,P(donate)
+bas.PRO2.hb.p_donate,"10,2",0.23467,P(donate)
+bas.PRO2.hb.p_donate,"10,3",0.01418,P(donate)
+bas.PRO2.hb.p_donate,"11,0",0.58228,P(donate)
+bas.PRO2.hb.p_donate,"11,1",0.08626,P(donate)
+bas.PRO2.hb.p_donate,"11,2",0.23616,P(donate)
+bas.PRO2.hb.p_donate,"11,3",0.00951,P(donate)
+bas.PRO2.hb.p_donate,"12,0",0.57561,P(donate)
+bas.PRO2.hb.p_donate,"12,1",0.10357,P(donate)
+bas.PRO2.hb.p_donate,"12,2",0.22696,P(donate)
+bas.PRO2.hb.p_donate,"12,3",0.01127,P(donate)
+bas.PRO2.hb.p_donate,"13,0",0.5727,P(donate)
+bas.PRO2.hb.p_donate,"13,1",0.11978,P(donate)
+bas.PRO2.hb.p_donate,"13,2",0.21167,P(donate)
+bas.PRO2.hb.p_donate,"13,3",0.00906,P(donate)
+bas.PRO2.hb.p_donate,"14,0",0.57004,P(donate)
+bas.PRO2.hb.p_donate,"14,1",0.13141,P(donate)
+bas.PRO2.hb.p_donate,"14,2",0.20496,P(donate)
+bas.PRO2.hb.p_donate,"14,3",0.01196,P(donate)
+bas.PRO2.hb.p_donate,"15,0",0.564,P(donate)
+bas.PRO2.hb.p_donate,"15,1",0.15912,P(donate)
+bas.PRO2.hb.p_donate,"15,2",0.18971,P(donate)
+bas.PRO2.hb.p_donate,"15,3",0.00919,P(donate)
+bas.PRO2.hb.p_donate,"16,0",0.55561,P(donate)
+bas.PRO2.hb.p_donate,"16,1",0.18483,P(donate)
+bas.PRO2.hb.p_donate,"16,2",0.17655,P(donate)
+bas.PRO2.hb.p_donate,"16,3",0.00627,P(donate)
+bas.PRO2.hb.p_donate,"17,0",0.56425,P(donate)
+bas.PRO2.hb.p_donate,"17,1",0.20615,P(donate)
+bas.PRO2.hb.p_donate,"17,2",0.14403,P(donate)
+bas.PRO2.hb.p_donate,"17,3",0.00761,P(donate)
+bas.PRO2.hb.p_donate,"18,0",0.5841,P(donate)
+bas.PRO2.hb.p_donate,"18,1",0.20293,P(donate)
+bas.PRO2.hb.p_donate,"18,2",0.13598,P(donate)
+bas.PRO2.hb.p_donate,"18,3",0.00209,P(donate)
+bas.PRO2.hb.p_donate,"19,0",0.59548,P(donate)
+bas.PRO2.hb.p_donate,"19,1",0.2322,P(donate)
+bas.PRO2.hb.p_donate,"19,2",0.1,P(donate)
+bas.PRO2.hb.p_donate,"19,3",0.00395,P(donate)
+bas.PRO2.hb.p_donate,"20,0",0.61864,P(donate)
+bas.PRO2.hb.p_donate,"20,1",0.23082,P(donate)
+bas.PRO2.hb.p_donate,"20,2",0.06237,P(donate)
+bas.PRO2.hb.p_donate,"20,3",0.00143,P(donate)
+bas.PRO2.hb.p_donate,"21,0",0.67953,P(donate)
+bas.PRO2.hb.p_donate,"21,1",0.19883,P(donate)
+bas.PRO2.hb.p_donate,"21,2",0.03523,P(donate)
+bas.PRO2.hb.p_donate,"21,3",0.00084,P(donate)
+bas.PRO2.hb.p_donate,"22,0",0.67166,P(donate)
+bas.PRO2.hb.p_donate,"22,1",0.18441,P(donate)
+bas.PRO2.hb.p_donate,"22,2",0.01874,P(donate)
+bas.PRO2.hb.p_donate,"22,3",0.0015,P(donate)
+bas.PRO2.hb.p_donate,"23,0",0.74174,P(donate)
+bas.PRO2.hb.p_donate,"23,1",0.14767,P(donate)
+bas.PRO2.hb.p_donate,"23,2",0.00607,P(donate)
+bas.PRO2.hb.p_donate,"23,3",0.00067,P(donate)
+bas.PRO2.hb.p_donate,"24,0",0.78056,P(donate)
+bas.PRO2.hb.p_donate,"24,1",0.095,P(donate)
+bas.PRO2.hb.p_donate,"24,2",0.00444,P(donate)
+bas.PRO2.hb.p_donate,"24,3",0.00056,P(donate)
+bas.PRO2.hb.p_donate,"25,0",0.80993,P(donate)
+bas.PRO2.hb.p_donate,"25,1",0.05981,P(donate)
+bas.PRO2.hb.p_donate,"25,2",0.00253,P(donate)
+bas.PRO2.hb.p_donate,"25,3",0.00203,P(donate)
+bas.PRO2.hb.p_donate,"26,0",0.81937,P(donate)
+bas.PRO2.hb.p_donate,"26,1",0.03839,P(donate)
+bas.PRO2.hb.p_donate,"26,2",0.00087,P(donate)
+bas.PRO2.hb.p_donate,"26,3",0.00218,P(donate)
+bas.PRO2.hb.p_donate,"27,0",0.81841,P(donate)
+bas.PRO2.hb.p_donate,"27,1",0.02249,P(donate)
+bas.PRO2.hb.p_donate,"27,2",0.00042,P(donate)
+bas.PRO2.hb.p_donate,"27,3",0.00208,P(donate)
+bas.PRO2.hb.p_donate,"28,0",0.84941,P(donate)
+bas.PRO2.hb.p_donate,"28,1",0.01211,P(donate)
+bas.PRO2.hb.p_donate,"28,2",0.0004,P(donate)
+bas.PRO2.hb.p_donate,"28,3",0.00081,P(donate)
+bas.PRO2.hb.p_donate,"29,0",0.8361,P(donate)
+bas.PRO2.hb.p_donate,"29,1",0.00578,P(donate)
+bas.PRO2.hb.p_donate,"29,2",0.0,P(donate)
+bas.PRO2.hb.p_donate,"29,3",0.00231,P(donate)
+bas.PRO2.hb.p_donate,"30,0",0.83789,P(donate)
+bas.PRO2.hb.p_donate,"30,1",0.00111,P(donate)
+bas.PRO2.hb.p_donate,"30,2",0.0,P(donate)
+bas.PRO2.hb.p_donate,"30,3",0.00222,P(donate)
+bas.PRO2.hb.p_donate,"31,0",0.84132,P(donate)
+bas.PRO2.hb.p_donate,"31,1",0.00152,P(donate)
+bas.PRO2.hb.p_donate,"31,2",0.0,P(donate)
+bas.PRO2.hb.p_donate,"31,3",0.0019,P(donate)
+bas.PRO2.hb.p_donate,"32,0",0.85063,P(donate)
+bas.PRO2.hb.p_donate,"32,1",0.00075,P(donate)
+bas.PRO2.hb.p_donate,"32,2",0.0,P(donate)
+bas.PRO2.hb.p_donate,"32,3",0.00299,P(donate)
+bas.PRO2.hb.p_donate,"33,0",0.84728,P(donate)
+bas.PRO2.hb.p_donate,"33,1",0.00038,P(donate)
+bas.PRO2.hb.p_donate,"33,2",0.0,P(donate)
+bas.PRO2.hb.p_donate,"33,3",0.00188,P(donate)
+bas.PRO2.hb.p_donate,"34,0",0.83232,P(donate)
+bas.PRO2.hb.p_donate,"34,1",0.0,P(donate)
+bas.PRO2.hb.p_donate,"34,2",0.0,P(donate)
+bas.PRO2.hb.p_donate,"34,3",0.00229,P(donate)
+bas.PRO2.hb.p_donate,"35,0",0.84579,P(donate)
+bas.PRO2.hb.p_donate,"35,1",0.0,P(donate)
+bas.PRO2.hb.p_donate,"35,2",0.0,P(donate)
+bas.PRO2.hb.p_donate,"35,3",0.00135,P(donate)
+bas.PRO2.hb.wacc,0,0.0253,water H-bonds accepted
+bas.PRO2.hb.wacc,1,0.0833,water H-bonds accepted
+bas.PRO2.hb.wacc,2,0.2353,water H-bonds accepted
+bas.PRO2.hb.wacc,3,0.327,water H-bonds accepted
+bas.PRO2.hb.wacc,4,0.4787,water H-bonds accepted
+bas.PRO2.hb.wacc,5,0.5429,water H-bonds accepted
+bas.PRO2.hb.wacc,6,0.6036,water H-bonds accepted
+bas.PRO2.hb.wacc,7,0.6865,water H-bonds accepted
+bas.PRO2.hb.wacc,8,0.7035,water H-bonds accepted
+bas.PRO2.hb.wacc,9,0.754,water H-bonds accepted
+bas.PRO2.hb.wacc,10,0.7739,water H-bonds accepted
+bas.PRO2.hb.wacc,11,0.7899,water H-bonds accepted
+bas.PRO2.hb.wacc,12,0.8411,water H-bonds accepted
+bas.PRO2.hb.wacc,13,0.8717,water H-bonds accepted
+bas.PRO2.hb.wacc,14,0.904,water H-bonds accepted
+bas.PRO2.hb.wacc,15,0.9303,water H-bonds accepted
+bas.PRO2.hb.wacc,16,0.9646,water H-bonds accepted
+bas.PRO2.hb.wacc,17,0.9997,water H-bonds accepted
+bas.PRO2.hb.wacc,18,1.0452,water H-bonds accepted
+bas.PRO2.hb.wacc,19,1.113,water H-bonds accepted
+bas.PRO2.hb.wacc,20,1.1326,water H-bonds accepted
+bas.PRO2.hb.wacc,21,1.2307,water H-bonds accepted
+bas.PRO2.hb.wacc,22,1.2676,water H-bonds accepted
+bas.PRO2.hb.wacc,23,1.3277,water H-bonds accepted
+bas.PRO2.hb.wacc,24,1.3633,water H-bonds accepted
+bas.PRO2.hb.wacc,25,1.3908,water H-bonds accepted
+bas.PRO2.hb.wacc,26,1.4315,water H-bonds accepted
+bas.PRO2.hb.wacc,27,1.4552,water H-bonds accepted
+bas.PRO2.hb.wacc,28,1.4832,water H-bonds accepted
+bas.PRO2.hb.wacc,29,1.5102,water H-bonds accepted
+bas.PRO2.hb.wacc,30,1.5133,water H-bonds accepted
+bas.PRO2.hb.wacc,31,1.5335,water H-bonds accepted
+bas.PRO2.hb.wacc,32,1.5403,water H-bonds accepted
+bas.PRO2.hb.wacc,33,1.5381,water H-bonds accepted
+bas.PRO2.hb.wacc,34,1.5351,water H-bonds accepted
+bas.PRO2.hb.wacc,35,1.5584,water H-bonds accepted
+bas.PRO2.hb_sens.p_donate,"0,0",0.02532,P(donate)
+bas.PRO2.hb_sens.p_donate,"0,1",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"0,2",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"0,3",0.01266,P(donate)
+bas.PRO2.hb_sens.p_donate,"1,0",0.09524,P(donate)
+bas.PRO2.hb_sens.p_donate,"1,1",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"1,2",0.03571,P(donate)
+bas.PRO2.hb_sens.p_donate,"1,3",0.02381,P(donate)
+bas.PRO2.hb_sens.p_donate,"2,0",0.18627,P(donate)
+bas.PRO2.hb_sens.p_donate,"2,1",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"2,2",0.08824,P(donate)
+bas.PRO2.hb_sens.p_donate,"2,3",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"3,0",0.25157,P(donate)
+bas.PRO2.hb_sens.p_donate,"3,1",0.01258,P(donate)
+bas.PRO2.hb_sens.p_donate,"3,2",0.16352,P(donate)
+bas.PRO2.hb_sens.p_donate,"3,3",0.02516,P(donate)
+bas.PRO2.hb_sens.p_donate,"4,0",0.35738,P(donate)
+bas.PRO2.hb_sens.p_donate,"4,1",0.01967,P(donate)
+bas.PRO2.hb_sens.p_donate,"4,2",0.15738,P(donate)
+bas.PRO2.hb_sens.p_donate,"4,3",0.01311,P(donate)
+bas.PRO2.hb_sens.p_donate,"5,0",0.42857,P(donate)
+bas.PRO2.hb_sens.p_donate,"5,1",0.01429,P(donate)
+bas.PRO2.hb_sens.p_donate,"5,2",0.17959,P(donate)
+bas.PRO2.hb_sens.p_donate,"5,3",0.01837,P(donate)
+bas.PRO2.hb_sens.p_donate,"6,0",0.43211,P(donate)
+bas.PRO2.hb_sens.p_donate,"6,1",0.03072,P(donate)
+bas.PRO2.hb_sens.p_donate,"6,2",0.1665,P(donate)
+bas.PRO2.hb_sens.p_donate,"6,3",0.01883,P(donate)
+bas.PRO2.hb_sens.p_donate,"7,0",0.4559,P(donate)
+bas.PRO2.hb_sens.p_donate,"7,1",0.03456,P(donate)
+bas.PRO2.hb_sens.p_donate,"7,2",0.19011,P(donate)
+bas.PRO2.hb_sens.p_donate,"7,3",0.0149,P(donate)
+bas.PRO2.hb_sens.p_donate,"8,0",0.46861,P(donate)
+bas.PRO2.hb_sens.p_donate,"8,1",0.04387,P(donate)
+bas.PRO2.hb_sens.p_donate,"8,2",0.19365,P(donate)
+bas.PRO2.hb_sens.p_donate,"8,3",0.01702,P(donate)
+bas.PRO2.hb_sens.p_donate,"9,0",0.4662,P(donate)
+bas.PRO2.hb_sens.p_donate,"9,1",0.0514,P(donate)
+bas.PRO2.hb_sens.p_donate,"9,2",0.19995,P(donate)
+bas.PRO2.hb_sens.p_donate,"9,3",0.01414,P(donate)
+bas.PRO2.hb_sens.p_donate,"10,0",0.46552,P(donate)
+bas.PRO2.hb_sens.p_donate,"10,1",0.06264,P(donate)
+bas.PRO2.hb_sens.p_donate,"10,2",0.18582,P(donate)
+bas.PRO2.hb_sens.p_donate,"10,3",0.0092,P(donate)
+bas.PRO2.hb_sens.p_donate,"11,0",0.46685,P(donate)
+bas.PRO2.hb_sens.p_donate,"11,1",0.06941,P(donate)
+bas.PRO2.hb_sens.p_donate,"11,2",0.19279,P(donate)
+bas.PRO2.hb_sens.p_donate,"11,3",0.00593,P(donate)
+bas.PRO2.hb_sens.p_donate,"12,0",0.46049,P(donate)
+bas.PRO2.hb_sens.p_donate,"12,1",0.08602,P(donate)
+bas.PRO2.hb_sens.p_donate,"12,2",0.18531,P(donate)
+bas.PRO2.hb_sens.p_donate,"12,3",0.00813,P(donate)
+bas.PRO2.hb_sens.p_donate,"13,0",0.45774,P(donate)
+bas.PRO2.hb_sens.p_donate,"13,1",0.09543,P(donate)
+bas.PRO2.hb_sens.p_donate,"13,2",0.17174,P(donate)
+bas.PRO2.hb_sens.p_donate,"13,3",0.00609,P(donate)
+bas.PRO2.hb_sens.p_donate,"14,0",0.45762,P(donate)
+bas.PRO2.hb_sens.p_donate,"14,1",0.10869,P(donate)
+bas.PRO2.hb_sens.p_donate,"14,2",0.16669,P(donate)
+bas.PRO2.hb_sens.p_donate,"14,3",0.00837,P(donate)
+bas.PRO2.hb_sens.p_donate,"15,0",0.4482,P(donate)
+bas.PRO2.hb_sens.p_donate,"15,1",0.13013,P(donate)
+bas.PRO2.hb_sens.p_donate,"15,2",0.15276,P(donate)
+bas.PRO2.hb_sens.p_donate,"15,3",0.00672,P(donate)
+bas.PRO2.hb_sens.p_donate,"16,0",0.44328,P(donate)
+bas.PRO2.hb_sens.p_donate,"16,1",0.15507,P(donate)
+bas.PRO2.hb_sens.p_donate,"16,2",0.14052,P(donate)
+bas.PRO2.hb_sens.p_donate,"16,3",0.00358,P(donate)
+bas.PRO2.hb_sens.p_donate,"17,0",0.44062,P(donate)
+bas.PRO2.hb_sens.p_donate,"17,1",0.1754,P(donate)
+bas.PRO2.hb_sens.p_donate,"17,2",0.11541,P(donate)
+bas.PRO2.hb_sens.p_donate,"17,3",0.00426,P(donate)
+bas.PRO2.hb_sens.p_donate,"18,0",0.45983,P(donate)
+bas.PRO2.hb_sens.p_donate,"18,1",0.17029,P(donate)
+bas.PRO2.hb_sens.p_donate,"18,2",0.11213,P(donate)
+bas.PRO2.hb_sens.p_donate,"18,3",0.00042,P(donate)
+bas.PRO2.hb_sens.p_donate,"19,0",0.46158,P(donate)
+bas.PRO2.hb_sens.p_donate,"19,1",0.19661,P(donate)
+bas.PRO2.hb_sens.p_donate,"19,2",0.08023,P(donate)
+bas.PRO2.hb_sens.p_donate,"19,3",0.00282,P(donate)
+bas.PRO2.hb_sens.p_donate,"20,0",0.49032,P(donate)
+bas.PRO2.hb_sens.p_donate,"20,1",0.18925,P(donate)
+bas.PRO2.hb_sens.p_donate,"20,2",0.05233,P(donate)
+bas.PRO2.hb_sens.p_donate,"20,3",0.00143,P(donate)
+bas.PRO2.hb_sens.p_donate,"21,0",0.51258,P(donate)
+bas.PRO2.hb_sens.p_donate,"21,1",0.16275,P(donate)
+bas.PRO2.hb_sens.p_donate,"21,2",0.02768,P(donate)
+bas.PRO2.hb_sens.p_donate,"21,3",0.00084,P(donate)
+bas.PRO2.hb_sens.p_donate,"22,0",0.4985,P(donate)
+bas.PRO2.hb_sens.p_donate,"22,1",0.15592,P(donate)
+bas.PRO2.hb_sens.p_donate,"22,2",0.01199,P(donate)
+bas.PRO2.hb_sens.p_donate,"22,3",0.0015,P(donate)
+bas.PRO2.hb_sens.p_donate,"23,0",0.559,P(donate)
+bas.PRO2.hb_sens.p_donate,"23,1",0.11733,P(donate)
+bas.PRO2.hb_sens.p_donate,"23,2",0.00472,P(donate)
+bas.PRO2.hb_sens.p_donate,"23,3",0.00067,P(donate)
+bas.PRO2.hb_sens.p_donate,"24,0",0.57944,P(donate)
+bas.PRO2.hb_sens.p_donate,"24,1",0.08167,P(donate)
+bas.PRO2.hb_sens.p_donate,"24,2",0.00333,P(donate)
+bas.PRO2.hb_sens.p_donate,"24,3",0.00056,P(donate)
+bas.PRO2.hb_sens.p_donate,"25,0",0.58388,P(donate)
+bas.PRO2.hb_sens.p_donate,"25,1",0.05068,P(donate)
+bas.PRO2.hb_sens.p_donate,"25,2",0.00101,P(donate)
+bas.PRO2.hb_sens.p_donate,"25,3",0.00152,P(donate)
+bas.PRO2.hb_sens.p_donate,"26,0",0.58901,P(donate)
+bas.PRO2.hb_sens.p_donate,"26,1",0.03141,P(donate)
+bas.PRO2.hb_sens.p_donate,"26,2",0.00087,P(donate)
+bas.PRO2.hb_sens.p_donate,"26,3",0.00131,P(donate)
+bas.PRO2.hb_sens.p_donate,"27,0",0.5985,P(donate)
+bas.PRO2.hb_sens.p_donate,"27,1",0.01708,P(donate)
+bas.PRO2.hb_sens.p_donate,"27,2",0.00042,P(donate)
+bas.PRO2.hb_sens.p_donate,"27,3",0.00167,P(donate)
+bas.PRO2.hb_sens.p_donate,"28,0",0.62293,P(donate)
+bas.PRO2.hb_sens.p_donate,"28,1",0.0105,P(donate)
+bas.PRO2.hb_sens.p_donate,"28,2",0.0004,P(donate)
+bas.PRO2.hb_sens.p_donate,"28,3",0.0004,P(donate)
+bas.PRO2.hb_sens.p_donate,"29,0",0.60123,P(donate)
+bas.PRO2.hb_sens.p_donate,"29,1",0.00501,P(donate)
+bas.PRO2.hb_sens.p_donate,"29,2",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"29,3",0.00193,P(donate)
+bas.PRO2.hb_sens.p_donate,"30,0",0.62038,P(donate)
+bas.PRO2.hb_sens.p_donate,"30,1",0.00074,P(donate)
+bas.PRO2.hb_sens.p_donate,"30,2",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"30,3",0.00185,P(donate)
+bas.PRO2.hb_sens.p_donate,"31,0",0.60464,P(donate)
+bas.PRO2.hb_sens.p_donate,"31,1",0.00076,P(donate)
+bas.PRO2.hb_sens.p_donate,"31,2",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"31,3",0.00152,P(donate)
+bas.PRO2.hb_sens.p_donate,"32,0",0.6124,P(donate)
+bas.PRO2.hb_sens.p_donate,"32,1",0.00075,P(donate)
+bas.PRO2.hb_sens.p_donate,"32,2",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"32,3",0.00224,P(donate)
+bas.PRO2.hb_sens.p_donate,"33,0",0.61276,P(donate)
+bas.PRO2.hb_sens.p_donate,"33,1",0.00038,P(donate)
+bas.PRO2.hb_sens.p_donate,"33,2",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"33,3",0.0015,P(donate)
+bas.PRO2.hb_sens.p_donate,"34,0",0.5968,P(donate)
+bas.PRO2.hb_sens.p_donate,"34,1",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"34,2",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"34,3",0.00114,P(donate)
+bas.PRO2.hb_sens.p_donate,"35,0",0.6152,P(donate)
+bas.PRO2.hb_sens.p_donate,"35,1",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"35,2",0.0,P(donate)
+bas.PRO2.hb_sens.p_donate,"35,3",0.00105,P(donate)
+bas.PRO2.hb_sens.wacc,0,0.0127,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,1,0.0595,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,2,0.1569,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,3,0.2579,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,4,0.3443,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,5,0.3837,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,6,0.4143,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,7,0.4887,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,8,0.5,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,9,0.5405,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,10,0.5579,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,11,0.5672,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,12,0.5924,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,13,0.616,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,14,0.6388,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,15,0.6653,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,16,0.7053,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,17,0.7192,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,18,0.7418,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,19,0.787,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,20,0.7971,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,21,0.9002,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,22,0.8846,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,23,0.9171,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,24,0.975,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,25,0.9635,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,26,0.9738,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,27,0.9925,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,28,1.0367,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,29,1.0274,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,30,1.0451,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,31,1.0426,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,32,1.0497,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,33,1.0623,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,34,1.0404,water H-bonds accepted
+bas.PRO2.hb_sens.wacc,35,1.0502,water H-bonds accepted
+s8.orient.BENZ.counts,"0,0",1011,|d| x cos counts
+s8.orient.BENZ.counts,"0,1",948,|d| x cos counts
+s8.orient.BENZ.counts,"0,2",959,|d| x cos counts
+s8.orient.BENZ.counts,"0,3",893,|d| x cos counts
+s8.orient.BENZ.counts,"0,4",849,|d| x cos counts
+s8.orient.BENZ.counts,"0,5",850,|d| x cos counts
+s8.orient.BENZ.counts,"0,6",797,|d| x cos counts
+s8.orient.BENZ.counts,"0,7",698,|d| x cos counts
+s8.orient.BENZ.counts,"0,8",588,|d| x cos counts
+s8.orient.BENZ.counts,"0,9",601,|d| x cos counts
+s8.orient.BENZ.counts,"1,0",999,|d| x cos counts
+s8.orient.BENZ.counts,"1,1",986,|d| x cos counts
+s8.orient.BENZ.counts,"1,2",1005,|d| x cos counts
+s8.orient.BENZ.counts,"1,3",861,|d| x cos counts
+s8.orient.BENZ.counts,"1,4",840,|d| x cos counts
+s8.orient.BENZ.counts,"1,5",808,|d| x cos counts
+s8.orient.BENZ.counts,"1,6",734,|d| x cos counts
+s8.orient.BENZ.counts,"1,7",679,|d| x cos counts
+s8.orient.BENZ.counts,"1,8",614,|d| x cos counts
+s8.orient.BENZ.counts,"1,9",544,|d| x cos counts
+s8.orient.BENZ.counts,"2,0",1020,|d| x cos counts
+s8.orient.BENZ.counts,"2,1",920,|d| x cos counts
+s8.orient.BENZ.counts,"2,2",923,|d| x cos counts
+s8.orient.BENZ.counts,"2,3",885,|d| x cos counts
+s8.orient.BENZ.counts,"2,4",850,|d| x cos counts
+s8.orient.BENZ.counts,"2,5",804,|d| x cos counts
+s8.orient.BENZ.counts,"2,6",734,|d| x cos counts
+s8.orient.BENZ.counts,"2,7",646,|d| x cos counts
+s8.orient.BENZ.counts,"2,8",595,|d| x cos counts
+s8.orient.BENZ.counts,"2,9",475,|d| x cos counts
+s8.orient.BENZ.counts,"3,0",918,|d| x cos counts
+s8.orient.BENZ.counts,"3,1",989,|d| x cos counts
+s8.orient.BENZ.counts,"3,2",888,|d| x cos counts
+s8.orient.BENZ.counts,"3,3",822,|d| x cos counts
+s8.orient.BENZ.counts,"3,4",813,|d| x cos counts
+s8.orient.BENZ.counts,"3,5",694,|d| x cos counts
+s8.orient.BENZ.counts,"3,6",630,|d| x cos counts
+s8.orient.BENZ.counts,"3,7",548,|d| x cos counts
+s8.orient.BENZ.counts,"3,8",475,|d| x cos counts
+s8.orient.BENZ.counts,"3,9",422,|d| x cos counts
+s8.orient.BENZ.counts,"4,0",960,|d| x cos counts
+s8.orient.BENZ.counts,"4,1",931,|d| x cos counts
+s8.orient.BENZ.counts,"4,2",868,|d| x cos counts
+s8.orient.BENZ.counts,"4,3",861,|d| x cos counts
+s8.orient.BENZ.counts,"4,4",770,|d| x cos counts
+s8.orient.BENZ.counts,"4,5",637,|d| x cos counts
+s8.orient.BENZ.counts,"4,6",589,|d| x cos counts
+s8.orient.BENZ.counts,"4,7",525,|d| x cos counts
+s8.orient.BENZ.counts,"4,8",393,|d| x cos counts
+s8.orient.BENZ.counts,"4,9",382,|d| x cos counts
+s8.orient.BENZ.counts,"5,0",951,|d| x cos counts
+s8.orient.BENZ.counts,"5,1",869,|d| x cos counts
+s8.orient.BENZ.counts,"5,2",859,|d| x cos counts
+s8.orient.BENZ.counts,"5,3",798,|d| x cos counts
+s8.orient.BENZ.counts,"5,4",713,|d| x cos counts
+s8.orient.BENZ.counts,"5,5",648,|d| x cos counts
+s8.orient.BENZ.counts,"5,6",550,|d| x cos counts
+s8.orient.BENZ.counts,"5,7",450,|d| x cos counts
+s8.orient.BENZ.counts,"5,8",340,|d| x cos counts
+s8.orient.BENZ.counts,"5,9",278,|d| x cos counts
+s8.orient.BENZ.counts,"6,0",996,|d| x cos counts
+s8.orient.BENZ.counts,"6,1",999,|d| x cos counts
+s8.orient.BENZ.counts,"6,2",930,|d| x cos counts
+s8.orient.BENZ.counts,"6,3",814,|d| x cos counts
+s8.orient.BENZ.counts,"6,4",698,|d| x cos counts
+s8.orient.BENZ.counts,"6,5",656,|d| x cos counts
+s8.orient.BENZ.counts,"6,6",547,|d| x cos counts
+s8.orient.BENZ.counts,"6,7",410,|d| x cos counts
+s8.orient.BENZ.counts,"6,8",339,|d| x cos counts
+s8.orient.BENZ.counts,"6,9",261,|d| x cos counts
+s8.orient.BENZ.counts,"7,0",1113,|d| x cos counts
+s8.orient.BENZ.counts,"7,1",964,|d| x cos counts
+s8.orient.BENZ.counts,"7,2",936,|d| x cos counts
+s8.orient.BENZ.counts,"7,3",869,|d| x cos counts
+s8.orient.BENZ.counts,"7,4",774,|d| x cos counts
+s8.orient.BENZ.counts,"7,5",639,|d| x cos counts
+s8.orient.BENZ.counts,"7,6",499,|d| x cos counts
+s8.orient.BENZ.counts,"7,7",407,|d| x cos counts
+s8.orient.BENZ.counts,"7,8",338,|d| x cos counts
+s8.orient.BENZ.counts,"7,9",249,|d| x cos counts
+s8.orient.BENZ.counts,"8,0",1191,|d| x cos counts
+s8.orient.BENZ.counts,"8,1",1169,|d| x cos counts
+s8.orient.BENZ.counts,"8,2",1023,|d| x cos counts
+s8.orient.BENZ.counts,"8,3",905,|d| x cos counts
+s8.orient.BENZ.counts,"8,4",803,|d| x cos counts
+s8.orient.BENZ.counts,"8,5",703,|d| x cos counts
+s8.orient.BENZ.counts,"8,6",572,|d| x cos counts
+s8.orient.BENZ.counts,"8,7",454,|d| x cos counts
+s8.orient.BENZ.counts,"8,8",321,|d| x cos counts
+s8.orient.BENZ.counts,"8,9",251,|d| x cos counts
+s8.orient.BENZ.counts,"9,0",1200,|d| x cos counts
+s8.orient.BENZ.counts,"9,1",1270,|d| x cos counts
+s8.orient.BENZ.counts,"9,2",1096,|d| x cos counts
+s8.orient.BENZ.counts,"9,3",948,|d| x cos counts
+s8.orient.BENZ.counts,"9,4",814,|d| x cos counts
+s8.orient.BENZ.counts,"9,5",723,|d| x cos counts
+s8.orient.BENZ.counts,"9,6",594,|d| x cos counts
+s8.orient.BENZ.counts,"9,7",458,|d| x cos counts
+s8.orient.BENZ.counts,"9,8",352,|d| x cos counts
+s8.orient.BENZ.counts,"9,9",296,|d| x cos counts
+s8.orient.BENZ.counts,"10,0",1303,|d| x cos counts
+s8.orient.BENZ.counts,"10,1",1226,|d| x cos counts
+s8.orient.BENZ.counts,"10,2",1068,|d| x cos counts
+s8.orient.BENZ.counts,"10,3",921,|d| x cos counts
+s8.orient.BENZ.counts,"10,4",831,|d| x cos counts
+s8.orient.BENZ.counts,"10,5",697,|d| x cos counts
+s8.orient.BENZ.counts,"10,6",544,|d| x cos counts
+s8.orient.BENZ.counts,"10,7",428,|d| x cos counts
+s8.orient.BENZ.counts,"10,8",399,|d| x cos counts
+s8.orient.BENZ.counts,"10,9",308,|d| x cos counts
+s8.orient.BENZ.counts,"11,0",1082,|d| x cos counts
+s8.orient.BENZ.counts,"11,1",1084,|d| x cos counts
+s8.orient.BENZ.counts,"11,2",985,|d| x cos counts
+s8.orient.BENZ.counts,"11,3",893,|d| x cos counts
+s8.orient.BENZ.counts,"11,4",804,|d| x cos counts
+s8.orient.BENZ.counts,"11,5",643,|d| x cos counts
+s8.orient.BENZ.counts,"11,6",524,|d| x cos counts
+s8.orient.BENZ.counts,"11,7",440,|d| x cos counts
+s8.orient.BENZ.counts,"11,8",381,|d| x cos counts
+s8.orient.BENZ.counts,"11,9",299,|d| x cos counts
+s8.orient.BENZ.counts,"12,0",974,|d| x cos counts
+s8.orient.BENZ.counts,"12,1",975,|d| x cos counts
+s8.orient.BENZ.counts,"12,2",836,|d| x cos counts
+s8.orient.BENZ.counts,"12,3",823,|d| x cos counts
+s8.orient.BENZ.counts,"12,4",610,|d| x cos counts
+s8.orient.BENZ.counts,"12,5",579,|d| x cos counts
+s8.orient.BENZ.counts,"12,6",489,|d| x cos counts
+s8.orient.BENZ.counts,"12,7",418,|d| x cos counts
+s8.orient.BENZ.counts,"12,8",354,|d| x cos counts
+s8.orient.BENZ.counts,"12,9",317,|d| x cos counts
+s8.orient.BENZ.counts,"13,0",747,|d| x cos counts
+s8.orient.BENZ.counts,"13,1",711,|d| x cos counts
+s8.orient.BENZ.counts,"13,2",646,|d| x cos counts
+s8.orient.BENZ.counts,"13,3",580,|d| x cos counts
+s8.orient.BENZ.counts,"13,4",532,|d| x cos counts
+s8.orient.BENZ.counts,"13,5",446,|d| x cos counts
+s8.orient.BENZ.counts,"13,6",370,|d| x cos counts
+s8.orient.BENZ.counts,"13,7",350,|d| x cos counts
+s8.orient.BENZ.counts,"13,8",276,|d| x cos counts
+s8.orient.BENZ.counts,"13,9",274,|d| x cos counts
+s8.orient.BENZ.counts,"14,0",534,|d| x cos counts
+s8.orient.BENZ.counts,"14,1",509,|d| x cos counts
+s8.orient.BENZ.counts,"14,2",449,|d| x cos counts
+s8.orient.BENZ.counts,"14,3",438,|d| x cos counts
+s8.orient.BENZ.counts,"14,4",399,|d| x cos counts
+s8.orient.BENZ.counts,"14,5",358,|d| x cos counts
+s8.orient.BENZ.counts,"14,6",308,|d| x cos counts
+s8.orient.BENZ.counts,"14,7",248,|d| x cos counts
+s8.orient.BENZ.counts,"14,8",233,|d| x cos counts
+s8.orient.BENZ.counts,"14,9",221,|d| x cos counts
+s8.orient.BENZ.counts,"15,0",311,|d| x cos counts
+s8.orient.BENZ.counts,"15,1",321,|d| x cos counts
+s8.orient.BENZ.counts,"15,2",309,|d| x cos counts
+s8.orient.BENZ.counts,"15,3",272,|d| x cos counts
+s8.orient.BENZ.counts,"15,4",242,|d| x cos counts
+s8.orient.BENZ.counts,"15,5",229,|d| x cos counts
+s8.orient.BENZ.counts,"15,6",189,|d| x cos counts
+s8.orient.BENZ.counts,"15,7",210,|d| x cos counts
+s8.orient.BENZ.counts,"15,8",163,|d| x cos counts
+s8.orient.BENZ.counts,"15,9",168,|d| x cos counts
+s8.orient.BENZ.counts,"16,0",193,|d| x cos counts
+s8.orient.BENZ.counts,"16,1",172,|d| x cos counts
+s8.orient.BENZ.counts,"16,2",166,|d| x cos counts
+s8.orient.BENZ.counts,"16,3",154,|d| x cos counts
+s8.orient.BENZ.counts,"16,4",167,|d| x cos counts
+s8.orient.BENZ.counts,"16,5",118,|d| x cos counts
+s8.orient.BENZ.counts,"16,6",134,|d| x cos counts
+s8.orient.BENZ.counts,"16,7",117,|d| x cos counts
+s8.orient.BENZ.counts,"16,8",142,|d| x cos counts
+s8.orient.BENZ.counts,"16,9",119,|d| x cos counts
+s8.orient.BENZ.counts,"17,0",99,|d| x cos counts
+s8.orient.BENZ.counts,"17,1",111,|d| x cos counts
+s8.orient.BENZ.counts,"17,2",87,|d| x cos counts
+s8.orient.BENZ.counts,"17,3",85,|d| x cos counts
+s8.orient.BENZ.counts,"17,4",76,|d| x cos counts
+s8.orient.BENZ.counts,"17,5",74,|d| x cos counts
+s8.orient.BENZ.counts,"17,6",77,|d| x cos counts
+s8.orient.BENZ.counts,"17,7",83,|d| x cos counts
+s8.orient.BENZ.counts,"17,8",75,|d| x cos counts
+s8.orient.BENZ.counts,"17,9",80,|d| x cos counts
+s8.orient.BENZ.counts,"18,0",45,|d| x cos counts
+s8.orient.BENZ.counts,"18,1",42,|d| x cos counts
+s8.orient.BENZ.counts,"18,2",30,|d| x cos counts
+s8.orient.BENZ.counts,"18,3",38,|d| x cos counts
+s8.orient.BENZ.counts,"18,4",52,|d| x cos counts
+s8.orient.BENZ.counts,"18,5",52,|d| x cos counts
+s8.orient.BENZ.counts,"18,6",53,|d| x cos counts
+s8.orient.BENZ.counts,"18,7",53,|d| x cos counts
+s8.orient.BENZ.counts,"18,8",29,|d| x cos counts
+s8.orient.BENZ.counts,"18,9",37,|d| x cos counts
+s8.orient.BENZ.counts,"19,0",21,|d| x cos counts
+s8.orient.BENZ.counts,"19,1",18,|d| x cos counts
+s8.orient.BENZ.counts,"19,2",21,|d| x cos counts
+s8.orient.BENZ.counts,"19,3",19,|d| x cos counts
+s8.orient.BENZ.counts,"19,4",21,|d| x cos counts
+s8.orient.BENZ.counts,"19,5",31,|d| x cos counts
+s8.orient.BENZ.counts,"19,6",21,|d| x cos counts
+s8.orient.BENZ.counts,"19,7",24,|d| x cos counts
+s8.orient.BENZ.counts,"19,8",27,|d| x cos counts
+s8.orient.BENZ.counts,"19,9",21,|d| x cos counts
+s8.orient.BENZ.counts,"20,0",18,|d| x cos counts
+s8.orient.BENZ.counts,"20,1",7,|d| x cos counts
+s8.orient.BENZ.counts,"20,2",13,|d| x cos counts
+s8.orient.BENZ.counts,"20,3",11,|d| x cos counts
+s8.orient.BENZ.counts,"20,4",7,|d| x cos counts
+s8.orient.BENZ.counts,"20,5",18,|d| x cos counts
+s8.orient.BENZ.counts,"20,6",8,|d| x cos counts
+s8.orient.BENZ.counts,"20,7",15,|d| x cos counts
+s8.orient.BENZ.counts,"20,8",10,|d| x cos counts
+s8.orient.BENZ.counts,"20,9",10,|d| x cos counts
+s8.orient.BENZ.counts,"21,0",3,|d| x cos counts
+s8.orient.BENZ.counts,"21,1",8,|d| x cos counts
+s8.orient.BENZ.counts,"21,2",8,|d| x cos counts
+s8.orient.BENZ.counts,"21,3",4,|d| x cos counts
+s8.orient.BENZ.counts,"21,4",9,|d| x cos counts
+s8.orient.BENZ.counts,"21,5",7,|d| x cos counts
+s8.orient.BENZ.counts,"21,6",10,|d| x cos counts
+s8.orient.BENZ.counts,"21,7",5,|d| x cos counts
+s8.orient.BENZ.counts,"21,8",7,|d| x cos counts
+s8.orient.BENZ.counts,"21,9",9,|d| x cos counts
+s8.orient.BENZ.counts,"22,0",3,|d| x cos counts
+s8.orient.BENZ.counts,"22,1",5,|d| x cos counts
+s8.orient.BENZ.counts,"22,2",6,|d| x cos counts
+s8.orient.BENZ.counts,"22,3",2,|d| x cos counts
+s8.orient.BENZ.counts,"22,4",2,|d| x cos counts
+s8.orient.BENZ.counts,"22,5",4,|d| x cos counts
+s8.orient.BENZ.counts,"22,6",1,|d| x cos counts
+s8.orient.BENZ.counts,"22,7",6,|d| x cos counts
+s8.orient.BENZ.counts,"22,8",6,|d| x cos counts
+s8.orient.BENZ.counts,"22,9",1,|d| x cos counts
+s8.orient.BENZ.counts,"23,0",3,|d| x cos counts
+s8.orient.BENZ.counts,"23,1",5,|d| x cos counts
+s8.orient.BENZ.counts,"23,2",0,|d| x cos counts
+s8.orient.BENZ.counts,"23,3",3,|d| x cos counts
+s8.orient.BENZ.counts,"23,4",7,|d| x cos counts
+s8.orient.BENZ.counts,"23,5",4,|d| x cos counts
+s8.orient.BENZ.counts,"23,6",1,|d| x cos counts
+s8.orient.BENZ.counts,"23,7",2,|d| x cos counts
+s8.orient.BENZ.counts,"23,8",4,|d| x cos counts
+s8.orient.BENZ.counts,"23,9",6,|d| x cos counts
+s8.orient.BENZ.counts,"24,0",7,|d| x cos counts
+s8.orient.BENZ.counts,"24,1",3,|d| x cos counts
+s8.orient.BENZ.counts,"24,2",6,|d| x cos counts
+s8.orient.BENZ.counts,"24,3",3,|d| x cos counts
+s8.orient.BENZ.counts,"24,4",5,|d| x cos counts
+s8.orient.BENZ.counts,"24,5",7,|d| x cos counts
+s8.orient.BENZ.counts,"24,6",5,|d| x cos counts
+s8.orient.BENZ.counts,"24,7",1,|d| x cos counts
+s8.orient.BENZ.counts,"24,8",6,|d| x cos counts
+s8.orient.BENZ.counts,"24,9",7,|d| x cos counts
+s8.orient.BENZ.counts,"25,0",1,|d| x cos counts
+s8.orient.BENZ.counts,"25,1",4,|d| x cos counts
+s8.orient.BENZ.counts,"25,2",5,|d| x cos counts
+s8.orient.BENZ.counts,"25,3",7,|d| x cos counts
+s8.orient.BENZ.counts,"25,4",3,|d| x cos counts
+s8.orient.BENZ.counts,"25,5",0,|d| x cos counts
+s8.orient.BENZ.counts,"25,6",6,|d| x cos counts
+s8.orient.BENZ.counts,"25,7",6,|d| x cos counts
+s8.orient.BENZ.counts,"25,8",4,|d| x cos counts
+s8.orient.BENZ.counts,"25,9",5,|d| x cos counts
+s8.orient.BENZ.counts,"26,0",4,|d| x cos counts
+s8.orient.BENZ.counts,"26,1",3,|d| x cos counts
+s8.orient.BENZ.counts,"26,2",2,|d| x cos counts
+s8.orient.BENZ.counts,"26,3",6,|d| x cos counts
+s8.orient.BENZ.counts,"26,4",9,|d| x cos counts
+s8.orient.BENZ.counts,"26,5",8,|d| x cos counts
+s8.orient.BENZ.counts,"26,6",4,|d| x cos counts
+s8.orient.BENZ.counts,"26,7",5,|d| x cos counts
+s8.orient.BENZ.counts,"26,8",3,|d| x cos counts
+s8.orient.BENZ.counts,"26,9",6,|d| x cos counts
+s8.orient.BENZ.counts,"27,0",6,|d| x cos counts
+s8.orient.BENZ.counts,"27,1",7,|d| x cos counts
+s8.orient.BENZ.counts,"27,2",1,|d| x cos counts
+s8.orient.BENZ.counts,"27,3",6,|d| x cos counts
+s8.orient.BENZ.counts,"27,4",5,|d| x cos counts
+s8.orient.BENZ.counts,"27,5",4,|d| x cos counts
+s8.orient.BENZ.counts,"27,6",5,|d| x cos counts
+s8.orient.BENZ.counts,"27,7",8,|d| x cos counts
+s8.orient.BENZ.counts,"27,8",1,|d| x cos counts
+s8.orient.BENZ.counts,"27,9",11,|d| x cos counts
+s8.orient.BENZ.counts,"28,0",7,|d| x cos counts
+s8.orient.BENZ.counts,"28,1",5,|d| x cos counts
+s8.orient.BENZ.counts,"28,2",3,|d| x cos counts
+s8.orient.BENZ.counts,"28,3",5,|d| x cos counts
+s8.orient.BENZ.counts,"28,4",7,|d| x cos counts
+s8.orient.BENZ.counts,"28,5",7,|d| x cos counts
+s8.orient.BENZ.counts,"28,6",6,|d| x cos counts
+s8.orient.BENZ.counts,"28,7",5,|d| x cos counts
+s8.orient.BENZ.counts,"28,8",6,|d| x cos counts
+s8.orient.BENZ.counts,"28,9",7,|d| x cos counts
+s8.orient.BENZ.counts,"29,0",5,|d| x cos counts
+s8.orient.BENZ.counts,"29,1",4,|d| x cos counts
+s8.orient.BENZ.counts,"29,2",4,|d| x cos counts
+s8.orient.BENZ.counts,"29,3",6,|d| x cos counts
+s8.orient.BENZ.counts,"29,4",4,|d| x cos counts
+s8.orient.BENZ.counts,"29,5",7,|d| x cos counts
+s8.orient.BENZ.counts,"29,6",2,|d| x cos counts
+s8.orient.BENZ.counts,"29,7",5,|d| x cos counts
+s8.orient.BENZ.counts,"29,8",2,|d| x cos counts
+s8.orient.BENZ.counts,"29,9",3,|d| x cos counts
+s8.orient.BENZ.counts,"30,0",4,|d| x cos counts
+s8.orient.BENZ.counts,"30,1",7,|d| x cos counts
+s8.orient.BENZ.counts,"30,2",3,|d| x cos counts
+s8.orient.BENZ.counts,"30,3",6,|d| x cos counts
+s8.orient.BENZ.counts,"30,4",4,|d| x cos counts
+s8.orient.BENZ.counts,"30,5",3,|d| x cos counts
+s8.orient.BENZ.counts,"30,6",11,|d| x cos counts
+s8.orient.BENZ.counts,"30,7",5,|d| x cos counts
+s8.orient.BENZ.counts,"30,8",3,|d| x cos counts
+s8.orient.BENZ.counts,"30,9",6,|d| x cos counts
+s8.orient.BENZ.counts,"31,0",5,|d| x cos counts
+s8.orient.BENZ.counts,"31,1",2,|d| x cos counts
+s8.orient.BENZ.counts,"31,2",4,|d| x cos counts
+s8.orient.BENZ.counts,"31,3",9,|d| x cos counts
+s8.orient.BENZ.counts,"31,4",6,|d| x cos counts
+s8.orient.BENZ.counts,"31,5",5,|d| x cos counts
+s8.orient.BENZ.counts,"31,6",5,|d| x cos counts
+s8.orient.BENZ.counts,"31,7",7,|d| x cos counts
+s8.orient.BENZ.counts,"31,8",6,|d| x cos counts
+s8.orient.BENZ.counts,"31,9",10,|d| x cos counts
+s8.orient.BENZ.counts,"32,0",5,|d| x cos counts
+s8.orient.BENZ.counts,"32,1",7,|d| x cos counts
+s8.orient.BENZ.counts,"32,2",9,|d| x cos counts
+s8.orient.BENZ.counts,"32,3",10,|d| x cos counts
+s8.orient.BENZ.counts,"32,4",9,|d| x cos counts
+s8.orient.BENZ.counts,"32,5",7,|d| x cos counts
+s8.orient.BENZ.counts,"32,6",11,|d| x cos counts
+s8.orient.BENZ.counts,"32,7",11,|d| x cos counts
+s8.orient.BENZ.counts,"32,8",6,|d| x cos counts
+s8.orient.BENZ.counts,"32,9",8,|d| x cos counts
+s8.orient.BENZ.counts,"33,0",11,|d| x cos counts
+s8.orient.BENZ.counts,"33,1",6,|d| x cos counts
+s8.orient.BENZ.counts,"33,2",2,|d| x cos counts
+s8.orient.BENZ.counts,"33,3",4,|d| x cos counts
+s8.orient.BENZ.counts,"33,4",1,|d| x cos counts
+s8.orient.BENZ.counts,"33,5",3,|d| x cos counts
+s8.orient.BENZ.counts,"33,6",2,|d| x cos counts
+s8.orient.BENZ.counts,"33,7",2,|d| x cos counts
+s8.orient.BENZ.counts,"33,8",4,|d| x cos counts
+s8.orient.BENZ.counts,"33,9",4,|d| x cos counts
+s8.orient.BENZ.counts,"34,0",3,|d| x cos counts
+s8.orient.BENZ.counts,"34,1",8,|d| x cos counts
+s8.orient.BENZ.counts,"34,2",3,|d| x cos counts
+s8.orient.BENZ.counts,"34,3",6,|d| x cos counts
+s8.orient.BENZ.counts,"34,4",4,|d| x cos counts
+s8.orient.BENZ.counts,"34,5",1,|d| x cos counts
+s8.orient.BENZ.counts,"34,6",4,|d| x cos counts
+s8.orient.BENZ.counts,"34,7",5,|d| x cos counts
+s8.orient.BENZ.counts,"34,8",5,|d| x cos counts
+s8.orient.BENZ.counts,"34,9",5,|d| x cos counts
+s8.orient.BENZ.counts,"35,0",7,|d| x cos counts
+s8.orient.BENZ.counts,"35,1",5,|d| x cos counts
+s8.orient.BENZ.counts,"35,2",6,|d| x cos counts
+s8.orient.BENZ.counts,"35,3",10,|d| x cos counts
+s8.orient.BENZ.counts,"35,4",8,|d| x cos counts
+s8.orient.BENZ.counts,"35,5",5,|d| x cos counts
+s8.orient.BENZ.counts,"35,6",6,|d| x cos counts
+s8.orient.BENZ.counts,"35,7",4,|d| x cos counts
+s8.orient.BENZ.counts,"35,8",5,|d| x cos counts
+s8.orient.BENZ.counts,"35,9",5,|d| x cos counts
+s8.orient.BENZ.counts,"36,0",5,|d| x cos counts
+s8.orient.BENZ.counts,"36,1",6,|d| x cos counts
+s8.orient.BENZ.counts,"36,2",10,|d| x cos counts
+s8.orient.BENZ.counts,"36,3",3,|d| x cos counts
+s8.orient.BENZ.counts,"36,4",10,|d| x cos counts
+s8.orient.BENZ.counts,"36,5",5,|d| x cos counts
+s8.orient.BENZ.counts,"36,6",5,|d| x cos counts
+s8.orient.BENZ.counts,"36,7",3,|d| x cos counts
+s8.orient.BENZ.counts,"36,8",4,|d| x cos counts
+s8.orient.BENZ.counts,"36,9",1,|d| x cos counts
+s8.orient.BENZ.counts,"37,0",4,|d| x cos counts
+s8.orient.BENZ.counts,"37,1",3,|d| x cos counts
+s8.orient.BENZ.counts,"37,2",4,|d| x cos counts
+s8.orient.BENZ.counts,"37,3",6,|d| x cos counts
+s8.orient.BENZ.counts,"37,4",8,|d| x cos counts
+s8.orient.BENZ.counts,"37,5",10,|d| x cos counts
+s8.orient.BENZ.counts,"37,6",7,|d| x cos counts
+s8.orient.BENZ.counts,"37,7",3,|d| x cos counts
+s8.orient.BENZ.counts,"37,8",3,|d| x cos counts
+s8.orient.BENZ.counts,"37,9",6,|d| x cos counts
+s8.orient.BENZ.counts,"38,0",9,|d| x cos counts
+s8.orient.BENZ.counts,"38,1",9,|d| x cos counts
+s8.orient.BENZ.counts,"38,2",4,|d| x cos counts
+s8.orient.BENZ.counts,"38,3",4,|d| x cos counts
+s8.orient.BENZ.counts,"38,4",7,|d| x cos counts
+s8.orient.BENZ.counts,"38,5",5,|d| x cos counts
+s8.orient.BENZ.counts,"38,6",6,|d| x cos counts
+s8.orient.BENZ.counts,"38,7",7,|d| x cos counts
+s8.orient.BENZ.counts,"38,8",7,|d| x cos counts
+s8.orient.BENZ.counts,"38,9",3,|d| x cos counts
+s8.orient.BENZ.counts,"39,0",14,|d| x cos counts
+s8.orient.BENZ.counts,"39,1",15,|d| x cos counts
+s8.orient.BENZ.counts,"39,2",22,|d| x cos counts
+s8.orient.BENZ.counts,"39,3",10,|d| x cos counts
+s8.orient.BENZ.counts,"39,4",14,|d| x cos counts
+s8.orient.BENZ.counts,"39,5",19,|d| x cos counts
+s8.orient.BENZ.counts,"39,6",16,|d| x cos counts
+s8.orient.BENZ.counts,"39,7",13,|d| x cos counts
+s8.orient.BENZ.counts,"39,8",16,|d| x cos counts
+s8.orient.BENZ.counts,"39,9",19,|d| x cos counts
+s8.orient.BENZ.cos_edges,0,0.0,cos edges
+s8.orient.BENZ.cos_edges,1,0.1,cos edges
+s8.orient.BENZ.cos_edges,2,0.2,cos edges
+s8.orient.BENZ.cos_edges,3,0.30000000000000004,cos edges
+s8.orient.BENZ.cos_edges,4,0.4,cos edges
+s8.orient.BENZ.cos_edges,5,0.5,cos edges
+s8.orient.BENZ.cos_edges,6,0.6000000000000001,cos edges
+s8.orient.BENZ.cos_edges,7,0.7000000000000001,cos edges
+s8.orient.BENZ.cos_edges,8,0.8,cos edges
+s8.orient.BENZ.cos_edges,9,0.9,cos edges
+s8.orient.BENZ.cos_edges,10,1.0,cos edges
+s8.orient.BENZ.vector,,ring normal |cos|,vector
+s8.orient.PHEN.counts,"0,0",9,|d| x cos counts
+s8.orient.PHEN.counts,"0,1",4,|d| x cos counts
+s8.orient.PHEN.counts,"0,2",7,|d| x cos counts
+s8.orient.PHEN.counts,"0,3",6,|d| x cos counts
+s8.orient.PHEN.counts,"0,4",3,|d| x cos counts
+s8.orient.PHEN.counts,"0,5",8,|d| x cos counts
+s8.orient.PHEN.counts,"0,6",5,|d| x cos counts
+s8.orient.PHEN.counts,"0,7",3,|d| x cos counts
+s8.orient.PHEN.counts,"0,8",3,|d| x cos counts
+s8.orient.PHEN.counts,"0,9",9,|d| x cos counts
+s8.orient.PHEN.counts,"0,10",5,|d| x cos counts
+s8.orient.PHEN.counts,"0,11",2,|d| x cos counts
+s8.orient.PHEN.counts,"0,12",5,|d| x cos counts
+s8.orient.PHEN.counts,"0,13",6,|d| x cos counts
+s8.orient.PHEN.counts,"0,14",7,|d| x cos counts
+s8.orient.PHEN.counts,"0,15",8,|d| x cos counts
+s8.orient.PHEN.counts,"0,16",6,|d| x cos counts
+s8.orient.PHEN.counts,"0,17",6,|d| x cos counts
+s8.orient.PHEN.counts,"0,18",14,|d| x cos counts
+s8.orient.PHEN.counts,"0,19",22,|d| x cos counts
+s8.orient.PHEN.counts,"1,0",5,|d| x cos counts
+s8.orient.PHEN.counts,"1,1",2,|d| x cos counts
+s8.orient.PHEN.counts,"1,2",7,|d| x cos counts
+s8.orient.PHEN.counts,"1,3",4,|d| x cos counts
+s8.orient.PHEN.counts,"1,4",3,|d| x cos counts
+s8.orient.PHEN.counts,"1,5",4,|d| x cos counts
+s8.orient.PHEN.counts,"1,6",7,|d| x cos counts
+s8.orient.PHEN.counts,"1,7",3,|d| x cos counts
+s8.orient.PHEN.counts,"1,8",5,|d| x cos counts
+s8.orient.PHEN.counts,"1,9",3,|d| x cos counts
+s8.orient.PHEN.counts,"1,10",5,|d| x cos counts
+s8.orient.PHEN.counts,"1,11",5,|d| x cos counts
+s8.orient.PHEN.counts,"1,12",9,|d| x cos counts
+s8.orient.PHEN.counts,"1,13",9,|d| x cos counts
+s8.orient.PHEN.counts,"1,14",11,|d| x cos counts
+s8.orient.PHEN.counts,"1,15",10,|d| x cos counts
+s8.orient.PHEN.counts,"1,16",10,|d| x cos counts
+s8.orient.PHEN.counts,"1,17",19,|d| x cos counts
+s8.orient.PHEN.counts,"1,18",19,|d| x cos counts
+s8.orient.PHEN.counts,"1,19",23,|d| x cos counts
+s8.orient.PHEN.counts,"2,0",3,|d| x cos counts
+s8.orient.PHEN.counts,"2,1",5,|d| x cos counts
+s8.orient.PHEN.counts,"2,2",3,|d| x cos counts
+s8.orient.PHEN.counts,"2,3",7,|d| x cos counts
+s8.orient.PHEN.counts,"2,4",3,|d| x cos counts
+s8.orient.PHEN.counts,"2,5",4,|d| x cos counts
+s8.orient.PHEN.counts,"2,6",8,|d| x cos counts
+s8.orient.PHEN.counts,"2,7",6,|d| x cos counts
+s8.orient.PHEN.counts,"2,8",4,|d| x cos counts
+s8.orient.PHEN.counts,"2,9",8,|d| x cos counts
+s8.orient.PHEN.counts,"2,10",7,|d| x cos counts
+s8.orient.PHEN.counts,"2,11",11,|d| x cos counts
+s8.orient.PHEN.counts,"2,12",11,|d| x cos counts
+s8.orient.PHEN.counts,"2,13",10,|d| x cos counts
+s8.orient.PHEN.counts,"2,14",10,|d| x cos counts
+s8.orient.PHEN.counts,"2,15",27,|d| x cos counts
+s8.orient.PHEN.counts,"2,16",26,|d| x cos counts
+s8.orient.PHEN.counts,"2,17",38,|d| x cos counts
+s8.orient.PHEN.counts,"2,18",41,|d| x cos counts
+s8.orient.PHEN.counts,"2,19",44,|d| x cos counts
+s8.orient.PHEN.counts,"3,0",7,|d| x cos counts
+s8.orient.PHEN.counts,"3,1",5,|d| x cos counts
+s8.orient.PHEN.counts,"3,2",1,|d| x cos counts
+s8.orient.PHEN.counts,"3,3",5,|d| x cos counts
+s8.orient.PHEN.counts,"3,4",10,|d| x cos counts
+s8.orient.PHEN.counts,"3,5",0,|d| x cos counts
+s8.orient.PHEN.counts,"3,6",4,|d| x cos counts
+s8.orient.PHEN.counts,"3,7",10,|d| x cos counts
+s8.orient.PHEN.counts,"3,8",2,|d| x cos counts
+s8.orient.PHEN.counts,"3,9",7,|d| x cos counts
+s8.orient.PHEN.counts,"3,10",13,|d| x cos counts
+s8.orient.PHEN.counts,"3,11",13,|d| x cos counts
+s8.orient.PHEN.counts,"3,12",29,|d| x cos counts
+s8.orient.PHEN.counts,"3,13",21,|d| x cos counts
+s8.orient.PHEN.counts,"3,14",35,|d| x cos counts
+s8.orient.PHEN.counts,"3,15",33,|d| x cos counts
+s8.orient.PHEN.counts,"3,16",41,|d| x cos counts
+s8.orient.PHEN.counts,"3,17",73,|d| x cos counts
+s8.orient.PHEN.counts,"3,18",84,|d| x cos counts
+s8.orient.PHEN.counts,"3,19",112,|d| x cos counts
+s8.orient.PHEN.counts,"4,0",6,|d| x cos counts
+s8.orient.PHEN.counts,"4,1",6,|d| x cos counts
+s8.orient.PHEN.counts,"4,2",2,|d| x cos counts
+s8.orient.PHEN.counts,"4,3",3,|d| x cos counts
+s8.orient.PHEN.counts,"4,4",6,|d| x cos counts
+s8.orient.PHEN.counts,"4,5",13,|d| x cos counts
+s8.orient.PHEN.counts,"4,6",6,|d| x cos counts
+s8.orient.PHEN.counts,"4,7",10,|d| x cos counts
+s8.orient.PHEN.counts,"4,8",8,|d| x cos counts
+s8.orient.PHEN.counts,"4,9",17,|d| x cos counts
+s8.orient.PHEN.counts,"4,10",21,|d| x cos counts
+s8.orient.PHEN.counts,"4,11",27,|d| x cos counts
+s8.orient.PHEN.counts,"4,12",40,|d| x cos counts
+s8.orient.PHEN.counts,"4,13",50,|d| x cos counts
+s8.orient.PHEN.counts,"4,14",62,|d| x cos counts
+s8.orient.PHEN.counts,"4,15",72,|d| x cos counts
+s8.orient.PHEN.counts,"4,16",87,|d| x cos counts
+s8.orient.PHEN.counts,"4,17",129,|d| x cos counts
+s8.orient.PHEN.counts,"4,18",181,|d| x cos counts
+s8.orient.PHEN.counts,"4,19",241,|d| x cos counts
+s8.orient.PHEN.counts,"5,0",4,|d| x cos counts
+s8.orient.PHEN.counts,"5,1",11,|d| x cos counts
+s8.orient.PHEN.counts,"5,2",9,|d| x cos counts
+s8.orient.PHEN.counts,"5,3",5,|d| x cos counts
+s8.orient.PHEN.counts,"5,4",8,|d| x cos counts
+s8.orient.PHEN.counts,"5,5",11,|d| x cos counts
+s8.orient.PHEN.counts,"5,6",17,|d| x cos counts
+s8.orient.PHEN.counts,"5,7",23,|d| x cos counts
+s8.orient.PHEN.counts,"5,8",23,|d| x cos counts
+s8.orient.PHEN.counts,"5,9",30,|d| x cos counts
+s8.orient.PHEN.counts,"5,10",40,|d| x cos counts
+s8.orient.PHEN.counts,"5,11",57,|d| x cos counts
+s8.orient.PHEN.counts,"5,12",66,|d| x cos counts
+s8.orient.PHEN.counts,"5,13",86,|d| x cos counts
+s8.orient.PHEN.counts,"5,14",101,|d| x cos counts
+s8.orient.PHEN.counts,"5,15",136,|d| x cos counts
+s8.orient.PHEN.counts,"5,16",189,|d| x cos counts
+s8.orient.PHEN.counts,"5,17",241,|d| x cos counts
+s8.orient.PHEN.counts,"5,18",323,|d| x cos counts
+s8.orient.PHEN.counts,"5,19",444,|d| x cos counts
+s8.orient.PHEN.counts,"6,0",4,|d| x cos counts
+s8.orient.PHEN.counts,"6,1",3,|d| x cos counts
+s8.orient.PHEN.counts,"6,2",6,|d| x cos counts
+s8.orient.PHEN.counts,"6,3",4,|d| x cos counts
+s8.orient.PHEN.counts,"6,4",16,|d| x cos counts
+s8.orient.PHEN.counts,"6,5",19,|d| x cos counts
+s8.orient.PHEN.counts,"6,6",30,|d| x cos counts
+s8.orient.PHEN.counts,"6,7",26,|d| x cos counts
+s8.orient.PHEN.counts,"6,8",47,|d| x cos counts
+s8.orient.PHEN.counts,"6,9",62,|d| x cos counts
+s8.orient.PHEN.counts,"6,10",80,|d| x cos counts
+s8.orient.PHEN.counts,"6,11",95,|d| x cos counts
+s8.orient.PHEN.counts,"6,12",127,|d| x cos counts
+s8.orient.PHEN.counts,"6,13",165,|d| x cos counts
+s8.orient.PHEN.counts,"6,14",188,|d| x cos counts
+s8.orient.PHEN.counts,"6,15",274,|d| x cos counts
+s8.orient.PHEN.counts,"6,16",340,|d| x cos counts
+s8.orient.PHEN.counts,"6,17",426,|d| x cos counts
+s8.orient.PHEN.counts,"6,18",558,|d| x cos counts
+s8.orient.PHEN.counts,"6,19",801,|d| x cos counts
+s8.orient.PHEN.counts,"7,0",10,|d| x cos counts
+s8.orient.PHEN.counts,"7,1",9,|d| x cos counts
+s8.orient.PHEN.counts,"7,2",9,|d| x cos counts
+s8.orient.PHEN.counts,"7,3",10,|d| x cos counts
+s8.orient.PHEN.counts,"7,4",12,|d| x cos counts
+s8.orient.PHEN.counts,"7,5",31,|d| x cos counts
+s8.orient.PHEN.counts,"7,6",42,|d| x cos counts
+s8.orient.PHEN.counts,"7,7",45,|d| x cos counts
+s8.orient.PHEN.counts,"7,8",59,|d| x cos counts
+s8.orient.PHEN.counts,"7,9",111,|d| x cos counts
+s8.orient.PHEN.counts,"7,10",117,|d| x cos counts
+s8.orient.PHEN.counts,"7,11",152,|d| x cos counts
+s8.orient.PHEN.counts,"7,12",210,|d| x cos counts
+s8.orient.PHEN.counts,"7,13",253,|d| x cos counts
+s8.orient.PHEN.counts,"7,14",298,|d| x cos counts
+s8.orient.PHEN.counts,"7,15",361,|d| x cos counts
+s8.orient.PHEN.counts,"7,16",513,|d| x cos counts
+s8.orient.PHEN.counts,"7,17",651,|d| x cos counts
+s8.orient.PHEN.counts,"7,18",837,|d| x cos counts
+s8.orient.PHEN.counts,"7,19",1264,|d| x cos counts
+s8.orient.PHEN.counts,"8,0",10,|d| x cos counts
+s8.orient.PHEN.counts,"8,1",8,|d| x cos counts
+s8.orient.PHEN.counts,"8,2",20,|d| x cos counts
+s8.orient.PHEN.counts,"8,3",29,|d| x cos counts
+s8.orient.PHEN.counts,"8,4",38,|d| x cos counts
+s8.orient.PHEN.counts,"8,5",51,|d| x cos counts
+s8.orient.PHEN.counts,"8,6",68,|d| x cos counts
+s8.orient.PHEN.counts,"8,7",97,|d| x cos counts
+s8.orient.PHEN.counts,"8,8",123,|d| x cos counts
+s8.orient.PHEN.counts,"8,9",146,|d| x cos counts
+s8.orient.PHEN.counts,"8,10",175,|d| x cos counts
+s8.orient.PHEN.counts,"8,11",232,|d| x cos counts
+s8.orient.PHEN.counts,"8,12",319,|d| x cos counts
+s8.orient.PHEN.counts,"8,13",368,|d| x cos counts
+s8.orient.PHEN.counts,"8,14",449,|d| x cos counts
+s8.orient.PHEN.counts,"8,15",560,|d| x cos counts
+s8.orient.PHEN.counts,"8,16",675,|d| x cos counts
+s8.orient.PHEN.counts,"8,17",903,|d| x cos counts
+s8.orient.PHEN.counts,"8,18",1268,|d| x cos counts
+s8.orient.PHEN.counts,"8,19",1847,|d| x cos counts
+s8.orient.PHEN.counts,"9,0",17,|d| x cos counts
+s8.orient.PHEN.counts,"9,1",17,|d| x cos counts
+s8.orient.PHEN.counts,"9,2",21,|d| x cos counts
+s8.orient.PHEN.counts,"9,3",36,|d| x cos counts
+s8.orient.PHEN.counts,"9,4",47,|d| x cos counts
+s8.orient.PHEN.counts,"9,5",74,|d| x cos counts
+s8.orient.PHEN.counts,"9,6",94,|d| x cos counts
+s8.orient.PHEN.counts,"9,7",125,|d| x cos counts
+s8.orient.PHEN.counts,"9,8",165,|d| x cos counts
+s8.orient.PHEN.counts,"9,9",211,|d| x cos counts
+s8.orient.PHEN.counts,"9,10",271,|d| x cos counts
+s8.orient.PHEN.counts,"9,11",330,|d| x cos counts
+s8.orient.PHEN.counts,"9,12",401,|d| x cos counts
+s8.orient.PHEN.counts,"9,13",501,|d| x cos counts
+s8.orient.PHEN.counts,"9,14",561,|d| x cos counts
+s8.orient.PHEN.counts,"9,15",699,|d| x cos counts
+s8.orient.PHEN.counts,"9,16",925,|d| x cos counts
+s8.orient.PHEN.counts,"9,17",1226,|d| x cos counts
+s8.orient.PHEN.counts,"9,18",1581,|d| x cos counts
+s8.orient.PHEN.counts,"9,19",2322,|d| x cos counts
+s8.orient.PHEN.counts,"10,0",16,|d| x cos counts
+s8.orient.PHEN.counts,"10,1",27,|d| x cos counts
+s8.orient.PHEN.counts,"10,2",48,|d| x cos counts
+s8.orient.PHEN.counts,"10,3",53,|d| x cos counts
+s8.orient.PHEN.counts,"10,4",87,|d| x cos counts
+s8.orient.PHEN.counts,"10,5",111,|d| x cos counts
+s8.orient.PHEN.counts,"10,6",148,|d| x cos counts
+s8.orient.PHEN.counts,"10,7",187,|d| x cos counts
+s8.orient.PHEN.counts,"10,8",253,|d| x cos counts
+s8.orient.PHEN.counts,"10,9",276,|d| x cos counts
+s8.orient.PHEN.counts,"10,10",340,|d| x cos counts
+s8.orient.PHEN.counts,"10,11",415,|d| x cos counts
+s8.orient.PHEN.counts,"10,12",487,|d| x cos counts
+s8.orient.PHEN.counts,"10,13",557,|d| x cos counts
+s8.orient.PHEN.counts,"10,14",726,|d| x cos counts
+s8.orient.PHEN.counts,"10,15",901,|d| x cos counts
+s8.orient.PHEN.counts,"10,16",1140,|d| x cos counts
+s8.orient.PHEN.counts,"10,17",1362,|d| x cos counts
+s8.orient.PHEN.counts,"10,18",1900,|d| x cos counts
+s8.orient.PHEN.counts,"10,19",2633,|d| x cos counts
+s8.orient.PHEN.counts,"11,0",20,|d| x cos counts
+s8.orient.PHEN.counts,"11,1",40,|d| x cos counts
+s8.orient.PHEN.counts,"11,2",67,|d| x cos counts
+s8.orient.PHEN.counts,"11,3",67,|d| x cos counts
+s8.orient.PHEN.counts,"11,4",110,|d| x cos counts
+s8.orient.PHEN.counts,"11,5",151,|d| x cos counts
+s8.orient.PHEN.counts,"11,6",179,|d| x cos counts
+s8.orient.PHEN.counts,"11,7",218,|d| x cos counts
+s8.orient.PHEN.counts,"11,8",262,|d| x cos counts
+s8.orient.PHEN.counts,"11,9",297,|d| x cos counts
+s8.orient.PHEN.counts,"11,10",383,|d| x cos counts
+s8.orient.PHEN.counts,"11,11",505,|d| x cos counts
+s8.orient.PHEN.counts,"11,12",523,|d| x cos counts
+s8.orient.PHEN.counts,"11,13",645,|d| x cos counts
+s8.orient.PHEN.counts,"11,14",760,|d| x cos counts
+s8.orient.PHEN.counts,"11,15",932,|d| x cos counts
+s8.orient.PHEN.counts,"11,16",1252,|d| x cos counts
+s8.orient.PHEN.counts,"11,17",1540,|d| x cos counts
+s8.orient.PHEN.counts,"11,18",2032,|d| x cos counts
+s8.orient.PHEN.counts,"11,19",2850,|d| x cos counts
+s8.orient.PHEN.counts,"12,0",23,|d| x cos counts
+s8.orient.PHEN.counts,"12,1",53,|d| x cos counts
+s8.orient.PHEN.counts,"12,2",77,|d| x cos counts
+s8.orient.PHEN.counts,"12,3",101,|d| x cos counts
+s8.orient.PHEN.counts,"12,4",114,|d| x cos counts
+s8.orient.PHEN.counts,"12,5",146,|d| x cos counts
+s8.orient.PHEN.counts,"12,6",201,|d| x cos counts
+s8.orient.PHEN.counts,"12,7",248,|d| x cos counts
+s8.orient.PHEN.counts,"12,8",273,|d| x cos counts
+s8.orient.PHEN.counts,"12,9",362,|d| x cos counts
+s8.orient.PHEN.counts,"12,10",428,|d| x cos counts
+s8.orient.PHEN.counts,"12,11",503,|d| x cos counts
+s8.orient.PHEN.counts,"12,12",624,|d| x cos counts
+s8.orient.PHEN.counts,"12,13",700,|d| x cos counts
+s8.orient.PHEN.counts,"12,14",781,|d| x cos counts
+s8.orient.PHEN.counts,"12,15",943,|d| x cos counts
+s8.orient.PHEN.counts,"12,16",1142,|d| x cos counts
+s8.orient.PHEN.counts,"12,17",1438,|d| x cos counts
+s8.orient.PHEN.counts,"12,18",1954,|d| x cos counts
+s8.orient.PHEN.counts,"12,19",2613,|d| x cos counts
+s8.orient.PHEN.counts,"13,0",33,|d| x cos counts
+s8.orient.PHEN.counts,"13,1",52,|d| x cos counts
+s8.orient.PHEN.counts,"13,2",73,|d| x cos counts
+s8.orient.PHEN.counts,"13,3",81,|d| x cos counts
+s8.orient.PHEN.counts,"13,4",139,|d| x cos counts
+s8.orient.PHEN.counts,"13,5",178,|d| x cos counts
+s8.orient.PHEN.counts,"13,6",213,|d| x cos counts
+s8.orient.PHEN.counts,"13,7",232,|d| x cos counts
+s8.orient.PHEN.counts,"13,8",283,|d| x cos counts
+s8.orient.PHEN.counts,"13,9",366,|d| x cos counts
+s8.orient.PHEN.counts,"13,10",384,|d| x cos counts
+s8.orient.PHEN.counts,"13,11",469,|d| x cos counts
+s8.orient.PHEN.counts,"13,12",537,|d| x cos counts
+s8.orient.PHEN.counts,"13,13",609,|d| x cos counts
+s8.orient.PHEN.counts,"13,14",743,|d| x cos counts
+s8.orient.PHEN.counts,"13,15",865,|d| x cos counts
+s8.orient.PHEN.counts,"13,16",1071,|d| x cos counts
+s8.orient.PHEN.counts,"13,17",1319,|d| x cos counts
+s8.orient.PHEN.counts,"13,18",1743,|d| x cos counts
+s8.orient.PHEN.counts,"13,19",2224,|d| x cos counts
+s8.orient.PHEN.counts,"14,0",29,|d| x cos counts
+s8.orient.PHEN.counts,"14,1",52,|d| x cos counts
+s8.orient.PHEN.counts,"14,2",71,|d| x cos counts
+s8.orient.PHEN.counts,"14,3",88,|d| x cos counts
+s8.orient.PHEN.counts,"14,4",121,|d| x cos counts
+s8.orient.PHEN.counts,"14,5",177,|d| x cos counts
+s8.orient.PHEN.counts,"14,6",176,|d| x cos counts
+s8.orient.PHEN.counts,"14,7",219,|d| x cos counts
+s8.orient.PHEN.counts,"14,8",266,|d| x cos counts
+s8.orient.PHEN.counts,"14,9",297,|d| x cos counts
+s8.orient.PHEN.counts,"14,10",343,|d| x cos counts
+s8.orient.PHEN.counts,"14,11",378,|d| x cos counts
+s8.orient.PHEN.counts,"14,12",427,|d| x cos counts
+s8.orient.PHEN.counts,"14,13",519,|d| x cos counts
+s8.orient.PHEN.counts,"14,14",645,|d| x cos counts
+s8.orient.PHEN.counts,"14,15",642,|d| x cos counts
+s8.orient.PHEN.counts,"14,16",842,|d| x cos counts
+s8.orient.PHEN.counts,"14,17",1048,|d| x cos counts
+s8.orient.PHEN.counts,"14,18",1373,|d| x cos counts
+s8.orient.PHEN.counts,"14,19",1708,|d| x cos counts
+s8.orient.PHEN.counts,"15,0",34,|d| x cos counts
+s8.orient.PHEN.counts,"15,1",45,|d| x cos counts
+s8.orient.PHEN.counts,"15,2",65,|d| x cos counts
+s8.orient.PHEN.counts,"15,3",90,|d| x cos counts
+s8.orient.PHEN.counts,"15,4",113,|d| x cos counts
+s8.orient.PHEN.counts,"15,5",145,|d| x cos counts
+s8.orient.PHEN.counts,"15,6",156,|d| x cos counts
+s8.orient.PHEN.counts,"15,7",200,|d| x cos counts
+s8.orient.PHEN.counts,"15,8",228,|d| x cos counts
+s8.orient.PHEN.counts,"15,9",248,|d| x cos counts
+s8.orient.PHEN.counts,"15,10",255,|d| x cos counts
+s8.orient.PHEN.counts,"15,11",296,|d| x cos counts
+s8.orient.PHEN.counts,"15,12",362,|d| x cos counts
+s8.orient.PHEN.counts,"15,13",400,|d| x cos counts
+s8.orient.PHEN.counts,"15,14",462,|d| x cos counts
+s8.orient.PHEN.counts,"15,15",570,|d| x cos counts
+s8.orient.PHEN.counts,"15,16",659,|d| x cos counts
+s8.orient.PHEN.counts,"15,17",785,|d| x cos counts
+s8.orient.PHEN.counts,"15,18",897,|d| x cos counts
+s8.orient.PHEN.counts,"15,19",1148,|d| x cos counts
+s8.orient.PHEN.counts,"16,0",38,|d| x cos counts
+s8.orient.PHEN.counts,"16,1",42,|d| x cos counts
+s8.orient.PHEN.counts,"16,2",52,|d| x cos counts
+s8.orient.PHEN.counts,"16,3",73,|d| x cos counts
+s8.orient.PHEN.counts,"16,4",88,|d| x cos counts
+s8.orient.PHEN.counts,"16,5",115,|d| x cos counts
+s8.orient.PHEN.counts,"16,6",133,|d| x cos counts
+s8.orient.PHEN.counts,"16,7",139,|d| x cos counts
+s8.orient.PHEN.counts,"16,8",153,|d| x cos counts
+s8.orient.PHEN.counts,"16,9",188,|d| x cos counts
+s8.orient.PHEN.counts,"16,10",216,|d| x cos counts
+s8.orient.PHEN.counts,"16,11",256,|d| x cos counts
+s8.orient.PHEN.counts,"16,12",266,|d| x cos counts
+s8.orient.PHEN.counts,"16,13",280,|d| x cos counts
+s8.orient.PHEN.counts,"16,14",341,|d| x cos counts
+s8.orient.PHEN.counts,"16,15",384,|d| x cos counts
+s8.orient.PHEN.counts,"16,16",441,|d| x cos counts
+s8.orient.PHEN.counts,"16,17",502,|d| x cos counts
+s8.orient.PHEN.counts,"16,18",587,|d| x cos counts
+s8.orient.PHEN.counts,"16,19",751,|d| x cos counts
+s8.orient.PHEN.counts,"17,0",17,|d| x cos counts
+s8.orient.PHEN.counts,"17,1",46,|d| x cos counts
+s8.orient.PHEN.counts,"17,2",48,|d| x cos counts
+s8.orient.PHEN.counts,"17,3",63,|d| x cos counts
+s8.orient.PHEN.counts,"17,4",75,|d| x cos counts
+s8.orient.PHEN.counts,"17,5",75,|d| x cos counts
+s8.orient.PHEN.counts,"17,6",85,|d| x cos counts
+s8.orient.PHEN.counts,"17,7",116,|d| x cos counts
+s8.orient.PHEN.counts,"17,8",132,|d| x cos counts
+s8.orient.PHEN.counts,"17,9",144,|d| x cos counts
+s8.orient.PHEN.counts,"17,10",111,|d| x cos counts
+s8.orient.PHEN.counts,"17,11",151,|d| x cos counts
+s8.orient.PHEN.counts,"17,12",157,|d| x cos counts
+s8.orient.PHEN.counts,"17,13",210,|d| x cos counts
+s8.orient.PHEN.counts,"17,14",224,|d| x cos counts
+s8.orient.PHEN.counts,"17,15",246,|d| x cos counts
+s8.orient.PHEN.counts,"17,16",278,|d| x cos counts
+s8.orient.PHEN.counts,"17,17",293,|d| x cos counts
+s8.orient.PHEN.counts,"17,18",383,|d| x cos counts
+s8.orient.PHEN.counts,"17,19",418,|d| x cos counts
+s8.orient.PHEN.counts,"18,0",23,|d| x cos counts
+s8.orient.PHEN.counts,"18,1",25,|d| x cos counts
+s8.orient.PHEN.counts,"18,2",30,|d| x cos counts
+s8.orient.PHEN.counts,"18,3",44,|d| x cos counts
+s8.orient.PHEN.counts,"18,4",40,|d| x cos counts
+s8.orient.PHEN.counts,"18,5",51,|d| x cos counts
+s8.orient.PHEN.counts,"18,6",57,|d| x cos counts
+s8.orient.PHEN.counts,"18,7",71,|d| x cos counts
+s8.orient.PHEN.counts,"18,8",65,|d| x cos counts
+s8.orient.PHEN.counts,"18,9",80,|d| x cos counts
+s8.orient.PHEN.counts,"18,10",86,|d| x cos counts
+s8.orient.PHEN.counts,"18,11",86,|d| x cos counts
+s8.orient.PHEN.counts,"18,12",129,|d| x cos counts
+s8.orient.PHEN.counts,"18,13",141,|d| x cos counts
+s8.orient.PHEN.counts,"18,14",130,|d| x cos counts
+s8.orient.PHEN.counts,"18,15",156,|d| x cos counts
+s8.orient.PHEN.counts,"18,16",154,|d| x cos counts
+s8.orient.PHEN.counts,"18,17",213,|d| x cos counts
+s8.orient.PHEN.counts,"18,18",193,|d| x cos counts
+s8.orient.PHEN.counts,"18,19",228,|d| x cos counts
+s8.orient.PHEN.counts,"19,0",18,|d| x cos counts
+s8.orient.PHEN.counts,"19,1",21,|d| x cos counts
+s8.orient.PHEN.counts,"19,2",26,|d| x cos counts
+s8.orient.PHEN.counts,"19,3",25,|d| x cos counts
+s8.orient.PHEN.counts,"19,4",26,|d| x cos counts
+s8.orient.PHEN.counts,"19,5",30,|d| x cos counts
+s8.orient.PHEN.counts,"19,6",44,|d| x cos counts
+s8.orient.PHEN.counts,"19,7",41,|d| x cos counts
+s8.orient.PHEN.counts,"19,8",43,|d| x cos counts
+s8.orient.PHEN.counts,"19,9",43,|d| x cos counts
+s8.orient.PHEN.counts,"19,10",52,|d| x cos counts
+s8.orient.PHEN.counts,"19,11",58,|d| x cos counts
+s8.orient.PHEN.counts,"19,12",50,|d| x cos counts
+s8.orient.PHEN.counts,"19,13",75,|d| x cos counts
+s8.orient.PHEN.counts,"19,14",79,|d| x cos counts
+s8.orient.PHEN.counts,"19,15",92,|d| x cos counts
+s8.orient.PHEN.counts,"19,16",89,|d| x cos counts
+s8.orient.PHEN.counts,"19,17",130,|d| x cos counts
+s8.orient.PHEN.counts,"19,18",130,|d| x cos counts
+s8.orient.PHEN.counts,"19,19",123,|d| x cos counts
+s8.orient.PHEN.counts,"20,0",13,|d| x cos counts
+s8.orient.PHEN.counts,"20,1",20,|d| x cos counts
+s8.orient.PHEN.counts,"20,2",17,|d| x cos counts
+s8.orient.PHEN.counts,"20,3",20,|d| x cos counts
+s8.orient.PHEN.counts,"20,4",17,|d| x cos counts
+s8.orient.PHEN.counts,"20,5",22,|d| x cos counts
+s8.orient.PHEN.counts,"20,6",19,|d| x cos counts
+s8.orient.PHEN.counts,"20,7",33,|d| x cos counts
+s8.orient.PHEN.counts,"20,8",21,|d| x cos counts
+s8.orient.PHEN.counts,"20,9",31,|d| x cos counts
+s8.orient.PHEN.counts,"20,10",27,|d| x cos counts
+s8.orient.PHEN.counts,"20,11",28,|d| x cos counts
+s8.orient.PHEN.counts,"20,12",35,|d| x cos counts
+s8.orient.PHEN.counts,"20,13",38,|d| x cos counts
+s8.orient.PHEN.counts,"20,14",35,|d| x cos counts
+s8.orient.PHEN.counts,"20,15",48,|d| x cos counts
+s8.orient.PHEN.counts,"20,16",38,|d| x cos counts
+s8.orient.PHEN.counts,"20,17",57,|d| x cos counts
+s8.orient.PHEN.counts,"20,18",64,|d| x cos counts
+s8.orient.PHEN.counts,"20,19",53,|d| x cos counts
+s8.orient.PHEN.counts,"21,0",5,|d| x cos counts
+s8.orient.PHEN.counts,"21,1",13,|d| x cos counts
+s8.orient.PHEN.counts,"21,2",11,|d| x cos counts
+s8.orient.PHEN.counts,"21,3",17,|d| x cos counts
+s8.orient.PHEN.counts,"21,4",17,|d| x cos counts
+s8.orient.PHEN.counts,"21,5",13,|d| x cos counts
+s8.orient.PHEN.counts,"21,6",14,|d| x cos counts
+s8.orient.PHEN.counts,"21,7",10,|d| x cos counts
+s8.orient.PHEN.counts,"21,8",24,|d| x cos counts
+s8.orient.PHEN.counts,"21,9",18,|d| x cos counts
+s8.orient.PHEN.counts,"21,10",21,|d| x cos counts
+s8.orient.PHEN.counts,"21,11",17,|d| x cos counts
+s8.orient.PHEN.counts,"21,12",28,|d| x cos counts
+s8.orient.PHEN.counts,"21,13",28,|d| x cos counts
+s8.orient.PHEN.counts,"21,14",17,|d| x cos counts
+s8.orient.PHEN.counts,"21,15",39,|d| x cos counts
+s8.orient.PHEN.counts,"21,16",29,|d| x cos counts
+s8.orient.PHEN.counts,"21,17",31,|d| x cos counts
+s8.orient.PHEN.counts,"21,18",30,|d| x cos counts
+s8.orient.PHEN.counts,"21,19",34,|d| x cos counts
+s8.orient.PHEN.counts,"22,0",13,|d| x cos counts
+s8.orient.PHEN.counts,"22,1",8,|d| x cos counts
+s8.orient.PHEN.counts,"22,2",4,|d| x cos counts
+s8.orient.PHEN.counts,"22,3",14,|d| x cos counts
+s8.orient.PHEN.counts,"22,4",10,|d| x cos counts
+s8.orient.PHEN.counts,"22,5",12,|d| x cos counts
+s8.orient.PHEN.counts,"22,6",16,|d| x cos counts
+s8.orient.PHEN.counts,"22,7",6,|d| x cos counts
+s8.orient.PHEN.counts,"22,8",14,|d| x cos counts
+s8.orient.PHEN.counts,"22,9",11,|d| x cos counts
+s8.orient.PHEN.counts,"22,10",14,|d| x cos counts
+s8.orient.PHEN.counts,"22,11",11,|d| x cos counts
+s8.orient.PHEN.counts,"22,12",18,|d| x cos counts
+s8.orient.PHEN.counts,"22,13",14,|d| x cos counts
+s8.orient.PHEN.counts,"22,14",13,|d| x cos counts
+s8.orient.PHEN.counts,"22,15",11,|d| x cos counts
+s8.orient.PHEN.counts,"22,16",15,|d| x cos counts
+s8.orient.PHEN.counts,"22,17",19,|d| x cos counts
+s8.orient.PHEN.counts,"22,18",23,|d| x cos counts
+s8.orient.PHEN.counts,"22,19",17,|d| x cos counts
+s8.orient.PHEN.counts,"23,0",15,|d| x cos counts
+s8.orient.PHEN.counts,"23,1",13,|d| x cos counts
+s8.orient.PHEN.counts,"23,2",10,|d| x cos counts
+s8.orient.PHEN.counts,"23,3",16,|d| x cos counts
+s8.orient.PHEN.counts,"23,4",12,|d| x cos counts
+s8.orient.PHEN.counts,"23,5",7,|d| x cos counts
+s8.orient.PHEN.counts,"23,6",14,|d| x cos counts
+s8.orient.PHEN.counts,"23,7",11,|d| x cos counts
+s8.orient.PHEN.counts,"23,8",11,|d| x cos counts
+s8.orient.PHEN.counts,"23,9",4,|d| x cos counts
+s8.orient.PHEN.counts,"23,10",12,|d| x cos counts
+s8.orient.PHEN.counts,"23,11",8,|d| x cos counts
+s8.orient.PHEN.counts,"23,12",9,|d| x cos counts
+s8.orient.PHEN.counts,"23,13",6,|d| x cos counts
+s8.orient.PHEN.counts,"23,14",8,|d| x cos counts
+s8.orient.PHEN.counts,"23,15",8,|d| x cos counts
+s8.orient.PHEN.counts,"23,16",9,|d| x cos counts
+s8.orient.PHEN.counts,"23,17",11,|d| x cos counts
+s8.orient.PHEN.counts,"23,18",14,|d| x cos counts
+s8.orient.PHEN.counts,"23,19",9,|d| x cos counts
+s8.orient.PHEN.counts,"24,0",11,|d| x cos counts
+s8.orient.PHEN.counts,"24,1",11,|d| x cos counts
+s8.orient.PHEN.counts,"24,2",12,|d| x cos counts
+s8.orient.PHEN.counts,"24,3",11,|d| x cos counts
+s8.orient.PHEN.counts,"24,4",10,|d| x cos counts
+s8.orient.PHEN.counts,"24,5",11,|d| x cos counts
+s8.orient.PHEN.counts,"24,6",12,|d| x cos counts
+s8.orient.PHEN.counts,"24,7",3,|d| x cos counts
+s8.orient.PHEN.counts,"24,8",6,|d| x cos counts
+s8.orient.PHEN.counts,"24,9",13,|d| x cos counts
+s8.orient.PHEN.counts,"24,10",6,|d| x cos counts
+s8.orient.PHEN.counts,"24,11",11,|d| x cos counts
+s8.orient.PHEN.counts,"24,12",8,|d| x cos counts
+s8.orient.PHEN.counts,"24,13",4,|d| x cos counts
+s8.orient.PHEN.counts,"24,14",5,|d| x cos counts
+s8.orient.PHEN.counts,"24,15",5,|d| x cos counts
+s8.orient.PHEN.counts,"24,16",11,|d| x cos counts
+s8.orient.PHEN.counts,"24,17",2,|d| x cos counts
+s8.orient.PHEN.counts,"24,18",8,|d| x cos counts
+s8.orient.PHEN.counts,"24,19",8,|d| x cos counts
+s8.orient.PHEN.counts,"25,0",10,|d| x cos counts
+s8.orient.PHEN.counts,"25,1",8,|d| x cos counts
+s8.orient.PHEN.counts,"25,2",9,|d| x cos counts
+s8.orient.PHEN.counts,"25,3",15,|d| x cos counts
+s8.orient.PHEN.counts,"25,4",15,|d| x cos counts
+s8.orient.PHEN.counts,"25,5",9,|d| x cos counts
+s8.orient.PHEN.counts,"25,6",10,|d| x cos counts
+s8.orient.PHEN.counts,"25,7",12,|d| x cos counts
+s8.orient.PHEN.counts,"25,8",10,|d| x cos counts
+s8.orient.PHEN.counts,"25,9",9,|d| x cos counts
+s8.orient.PHEN.counts,"25,10",8,|d| x cos counts
+s8.orient.PHEN.counts,"25,11",10,|d| x cos counts
+s8.orient.PHEN.counts,"25,12",6,|d| x cos counts
+s8.orient.PHEN.counts,"25,13",4,|d| x cos counts
+s8.orient.PHEN.counts,"25,14",12,|d| x cos counts
+s8.orient.PHEN.counts,"25,15",6,|d| x cos counts
+s8.orient.PHEN.counts,"25,16",7,|d| x cos counts
+s8.orient.PHEN.counts,"25,17",4,|d| x cos counts
+s8.orient.PHEN.counts,"25,18",4,|d| x cos counts
+s8.orient.PHEN.counts,"25,19",6,|d| x cos counts
+s8.orient.PHEN.counts,"26,0",7,|d| x cos counts
+s8.orient.PHEN.counts,"26,1",8,|d| x cos counts
+s8.orient.PHEN.counts,"26,2",5,|d| x cos counts
+s8.orient.PHEN.counts,"26,3",5,|d| x cos counts
+s8.orient.PHEN.counts,"26,4",11,|d| x cos counts
+s8.orient.PHEN.counts,"26,5",6,|d| x cos counts
+s8.orient.PHEN.counts,"26,6",7,|d| x cos counts
+s8.orient.PHEN.counts,"26,7",11,|d| x cos counts
+s8.orient.PHEN.counts,"26,8",6,|d| x cos counts
+s8.orient.PHEN.counts,"26,9",5,|d| x cos counts
+s8.orient.PHEN.counts,"26,10",5,|d| x cos counts
+s8.orient.PHEN.counts,"26,11",7,|d| x cos counts
+s8.orient.PHEN.counts,"26,12",10,|d| x cos counts
+s8.orient.PHEN.counts,"26,13",6,|d| x cos counts
+s8.orient.PHEN.counts,"26,14",7,|d| x cos counts
+s8.orient.PHEN.counts,"26,15",6,|d| x cos counts
+s8.orient.PHEN.counts,"26,16",5,|d| x cos counts
+s8.orient.PHEN.counts,"26,17",7,|d| x cos counts
+s8.orient.PHEN.counts,"26,18",5,|d| x cos counts
+s8.orient.PHEN.counts,"26,19",3,|d| x cos counts
+s8.orient.PHEN.counts,"27,0",2,|d| x cos counts
+s8.orient.PHEN.counts,"27,1",7,|d| x cos counts
+s8.orient.PHEN.counts,"27,2",7,|d| x cos counts
+s8.orient.PHEN.counts,"27,3",8,|d| x cos counts
+s8.orient.PHEN.counts,"27,4",10,|d| x cos counts
+s8.orient.PHEN.counts,"27,5",5,|d| x cos counts
+s8.orient.PHEN.counts,"27,6",9,|d| x cos counts
+s8.orient.PHEN.counts,"27,7",15,|d| x cos counts
+s8.orient.PHEN.counts,"27,8",8,|d| x cos counts
+s8.orient.PHEN.counts,"27,9",5,|d| x cos counts
+s8.orient.PHEN.counts,"27,10",9,|d| x cos counts
+s8.orient.PHEN.counts,"27,11",12,|d| x cos counts
+s8.orient.PHEN.counts,"27,12",4,|d| x cos counts
+s8.orient.PHEN.counts,"27,13",8,|d| x cos counts
+s8.orient.PHEN.counts,"27,14",7,|d| x cos counts
+s8.orient.PHEN.counts,"27,15",7,|d| x cos counts
+s8.orient.PHEN.counts,"27,16",7,|d| x cos counts
+s8.orient.PHEN.counts,"27,17",3,|d| x cos counts
+s8.orient.PHEN.counts,"27,18",7,|d| x cos counts
+s8.orient.PHEN.counts,"27,19",5,|d| x cos counts
+s8.orient.PHEN.counts,"28,0",11,|d| x cos counts
+s8.orient.PHEN.counts,"28,1",9,|d| x cos counts
+s8.orient.PHEN.counts,"28,2",13,|d| x cos counts
+s8.orient.PHEN.counts,"28,3",7,|d| x cos counts
+s8.orient.PHEN.counts,"28,4",8,|d| x cos counts
+s8.orient.PHEN.counts,"28,5",9,|d| x cos counts
+s8.orient.PHEN.counts,"28,6",10,|d| x cos counts
+s8.orient.PHEN.counts,"28,7",5,|d| x cos counts
+s8.orient.PHEN.counts,"28,8",3,|d| x cos counts
+s8.orient.PHEN.counts,"28,9",4,|d| x cos counts
+s8.orient.PHEN.counts,"28,10",4,|d| x cos counts
+s8.orient.PHEN.counts,"28,11",5,|d| x cos counts
+s8.orient.PHEN.counts,"28,12",11,|d| x cos counts
+s8.orient.PHEN.counts,"28,13",5,|d| x cos counts
+s8.orient.PHEN.counts,"28,14",7,|d| x cos counts
+s8.orient.PHEN.counts,"28,15",5,|d| x cos counts
+s8.orient.PHEN.counts,"28,16",7,|d| x cos counts
+s8.orient.PHEN.counts,"28,17",8,|d| x cos counts
+s8.orient.PHEN.counts,"28,18",3,|d| x cos counts
+s8.orient.PHEN.counts,"28,19",7,|d| x cos counts
+s8.orient.PHEN.counts,"29,0",7,|d| x cos counts
+s8.orient.PHEN.counts,"29,1",12,|d| x cos counts
+s8.orient.PHEN.counts,"29,2",5,|d| x cos counts
+s8.orient.PHEN.counts,"29,3",8,|d| x cos counts
+s8.orient.PHEN.counts,"29,4",4,|d| x cos counts
+s8.orient.PHEN.counts,"29,5",3,|d| x cos counts
+s8.orient.PHEN.counts,"29,6",9,|d| x cos counts
+s8.orient.PHEN.counts,"29,7",8,|d| x cos counts
+s8.orient.PHEN.counts,"29,8",6,|d| x cos counts
+s8.orient.PHEN.counts,"29,9",8,|d| x cos counts
+s8.orient.PHEN.counts,"29,10",4,|d| x cos counts
+s8.orient.PHEN.counts,"29,11",11,|d| x cos counts
+s8.orient.PHEN.counts,"29,12",8,|d| x cos counts
+s8.orient.PHEN.counts,"29,13",8,|d| x cos counts
+s8.orient.PHEN.counts,"29,14",4,|d| x cos counts
+s8.orient.PHEN.counts,"29,15",7,|d| x cos counts
+s8.orient.PHEN.counts,"29,16",6,|d| x cos counts
+s8.orient.PHEN.counts,"29,17",8,|d| x cos counts
+s8.orient.PHEN.counts,"29,18",10,|d| x cos counts
+s8.orient.PHEN.counts,"29,19",4,|d| x cos counts
+s8.orient.PHEN.counts,"30,0",1,|d| x cos counts
+s8.orient.PHEN.counts,"30,1",7,|d| x cos counts
+s8.orient.PHEN.counts,"30,2",7,|d| x cos counts
+s8.orient.PHEN.counts,"30,3",9,|d| x cos counts
+s8.orient.PHEN.counts,"30,4",6,|d| x cos counts
+s8.orient.PHEN.counts,"30,5",3,|d| x cos counts
+s8.orient.PHEN.counts,"30,6",8,|d| x cos counts
+s8.orient.PHEN.counts,"30,7",3,|d| x cos counts
+s8.orient.PHEN.counts,"30,8",7,|d| x cos counts
+s8.orient.PHEN.counts,"30,9",10,|d| x cos counts
+s8.orient.PHEN.counts,"30,10",10,|d| x cos counts
+s8.orient.PHEN.counts,"30,11",4,|d| x cos counts
+s8.orient.PHEN.counts,"30,12",5,|d| x cos counts
+s8.orient.PHEN.counts,"30,13",6,|d| x cos counts
+s8.orient.PHEN.counts,"30,14",4,|d| x cos counts
+s8.orient.PHEN.counts,"30,15",4,|d| x cos counts
+s8.orient.PHEN.counts,"30,16",6,|d| x cos counts
+s8.orient.PHEN.counts,"30,17",6,|d| x cos counts
+s8.orient.PHEN.counts,"30,18",3,|d| x cos counts
+s8.orient.PHEN.counts,"30,19",3,|d| x cos counts
+s8.orient.PHEN.counts,"31,0",6,|d| x cos counts
+s8.orient.PHEN.counts,"31,1",6,|d| x cos counts
+s8.orient.PHEN.counts,"31,2",8,|d| x cos counts
+s8.orient.PHEN.counts,"31,3",5,|d| x cos counts
+s8.orient.PHEN.counts,"31,4",9,|d| x cos counts
+s8.orient.PHEN.counts,"31,5",6,|d| x cos counts
+s8.orient.PHEN.counts,"31,6",6,|d| x cos counts
+s8.orient.PHEN.counts,"31,7",7,|d| x cos counts
+s8.orient.PHEN.counts,"31,8",3,|d| x cos counts
+s8.orient.PHEN.counts,"31,9",9,|d| x cos counts
+s8.orient.PHEN.counts,"31,10",7,|d| x cos counts
+s8.orient.PHEN.counts,"31,11",6,|d| x cos counts
+s8.orient.PHEN.counts,"31,12",3,|d| x cos counts
+s8.orient.PHEN.counts,"31,13",6,|d| x cos counts
+s8.orient.PHEN.counts,"31,14",6,|d| x cos counts
+s8.orient.PHEN.counts,"31,15",2,|d| x cos counts
+s8.orient.PHEN.counts,"31,16",8,|d| x cos counts
+s8.orient.PHEN.counts,"31,17",3,|d| x cos counts
+s8.orient.PHEN.counts,"31,18",3,|d| x cos counts
+s8.orient.PHEN.counts,"31,19",7,|d| x cos counts
+s8.orient.PHEN.counts,"32,0",6,|d| x cos counts
+s8.orient.PHEN.counts,"32,1",3,|d| x cos counts
+s8.orient.PHEN.counts,"32,2",6,|d| x cos counts
+s8.orient.PHEN.counts,"32,3",5,|d| x cos counts
+s8.orient.PHEN.counts,"32,4",10,|d| x cos counts
+s8.orient.PHEN.counts,"32,5",6,|d| x cos counts
+s8.orient.PHEN.counts,"32,6",4,|d| x cos counts
+s8.orient.PHEN.counts,"32,7",6,|d| x cos counts
+s8.orient.PHEN.counts,"32,8",4,|d| x cos counts
+s8.orient.PHEN.counts,"32,9",3,|d| x cos counts
+s8.orient.PHEN.counts,"32,10",5,|d| x cos counts
+s8.orient.PHEN.counts,"32,11",2,|d| x cos counts
+s8.orient.PHEN.counts,"32,12",8,|d| x cos counts
+s8.orient.PHEN.counts,"32,13",5,|d| x cos counts
+s8.orient.PHEN.counts,"32,14",5,|d| x cos counts
+s8.orient.PHEN.counts,"32,15",5,|d| x cos counts
+s8.orient.PHEN.counts,"32,16",5,|d| x cos counts
+s8.orient.PHEN.counts,"32,17",3,|d| x cos counts
+s8.orient.PHEN.counts,"32,18",2,|d| x cos counts
+s8.orient.PHEN.counts,"32,19",10,|d| x cos counts
+s8.orient.PHEN.counts,"33,0",9,|d| x cos counts
+s8.orient.PHEN.counts,"33,1",3,|d| x cos counts
+s8.orient.PHEN.counts,"33,2",3,|d| x cos counts
+s8.orient.PHEN.counts,"33,3",6,|d| x cos counts
+s8.orient.PHEN.counts,"33,4",6,|d| x cos counts
+s8.orient.PHEN.counts,"33,5",6,|d| x cos counts
+s8.orient.PHEN.counts,"33,6",8,|d| x cos counts
+s8.orient.PHEN.counts,"33,7",2,|d| x cos counts
+s8.orient.PHEN.counts,"33,8",9,|d| x cos counts
+s8.orient.PHEN.counts,"33,9",3,|d| x cos counts
+s8.orient.PHEN.counts,"33,10",2,|d| x cos counts
+s8.orient.PHEN.counts,"33,11",7,|d| x cos counts
+s8.orient.PHEN.counts,"33,12",8,|d| x cos counts
+s8.orient.PHEN.counts,"33,13",6,|d| x cos counts
+s8.orient.PHEN.counts,"33,14",2,|d| x cos counts
+s8.orient.PHEN.counts,"33,15",6,|d| x cos counts
+s8.orient.PHEN.counts,"33,16",6,|d| x cos counts
+s8.orient.PHEN.counts,"33,17",2,|d| x cos counts
+s8.orient.PHEN.counts,"33,18",7,|d| x cos counts
+s8.orient.PHEN.counts,"33,19",2,|d| x cos counts
+s8.orient.PHEN.counts,"34,0",6,|d| x cos counts
+s8.orient.PHEN.counts,"34,1",7,|d| x cos counts
+s8.orient.PHEN.counts,"34,2",6,|d| x cos counts
+s8.orient.PHEN.counts,"34,3",4,|d| x cos counts
+s8.orient.PHEN.counts,"34,4",8,|d| x cos counts
+s8.orient.PHEN.counts,"34,5",4,|d| x cos counts
+s8.orient.PHEN.counts,"34,6",5,|d| x cos counts
+s8.orient.PHEN.counts,"34,7",6,|d| x cos counts
+s8.orient.PHEN.counts,"34,8",5,|d| x cos counts
+s8.orient.PHEN.counts,"34,9",3,|d| x cos counts
+s8.orient.PHEN.counts,"34,10",8,|d| x cos counts
+s8.orient.PHEN.counts,"34,11",3,|d| x cos counts
+s8.orient.PHEN.counts,"34,12",4,|d| x cos counts
+s8.orient.PHEN.counts,"34,13",8,|d| x cos counts
+s8.orient.PHEN.counts,"34,14",1,|d| x cos counts
+s8.orient.PHEN.counts,"34,15",10,|d| x cos counts
+s8.orient.PHEN.counts,"34,16",6,|d| x cos counts
+s8.orient.PHEN.counts,"34,17",10,|d| x cos counts
+s8.orient.PHEN.counts,"34,18",8,|d| x cos counts
+s8.orient.PHEN.counts,"34,19",4,|d| x cos counts
+s8.orient.PHEN.counts,"35,0",4,|d| x cos counts
+s8.orient.PHEN.counts,"35,1",8,|d| x cos counts
+s8.orient.PHEN.counts,"35,2",3,|d| x cos counts
+s8.orient.PHEN.counts,"35,3",7,|d| x cos counts
+s8.orient.PHEN.counts,"35,4",3,|d| x cos counts
+s8.orient.PHEN.counts,"35,5",6,|d| x cos counts
+s8.orient.PHEN.counts,"35,6",3,|d| x cos counts
+s8.orient.PHEN.counts,"35,7",1,|d| x cos counts
+s8.orient.PHEN.counts,"35,8",10,|d| x cos counts
+s8.orient.PHEN.counts,"35,9",9,|d| x cos counts
+s8.orient.PHEN.counts,"35,10",5,|d| x cos counts
+s8.orient.PHEN.counts,"35,11",8,|d| x cos counts
+s8.orient.PHEN.counts,"35,12",8,|d| x cos counts
+s8.orient.PHEN.counts,"35,13",2,|d| x cos counts
+s8.orient.PHEN.counts,"35,14",3,|d| x cos counts
+s8.orient.PHEN.counts,"35,15",4,|d| x cos counts
+s8.orient.PHEN.counts,"35,16",5,|d| x cos counts
+s8.orient.PHEN.counts,"35,17",6,|d| x cos counts
+s8.orient.PHEN.counts,"35,18",3,|d| x cos counts
+s8.orient.PHEN.counts,"35,19",5,|d| x cos counts
+s8.orient.PHEN.counts,"36,0",3,|d| x cos counts
+s8.orient.PHEN.counts,"36,1",9,|d| x cos counts
+s8.orient.PHEN.counts,"36,2",5,|d| x cos counts
+s8.orient.PHEN.counts,"36,3",8,|d| x cos counts
+s8.orient.PHEN.counts,"36,4",9,|d| x cos counts
+s8.orient.PHEN.counts,"36,5",6,|d| x cos counts
+s8.orient.PHEN.counts,"36,6",4,|d| x cos counts
+s8.orient.PHEN.counts,"36,7",7,|d| x cos counts
+s8.orient.PHEN.counts,"36,8",7,|d| x cos counts
+s8.orient.PHEN.counts,"36,9",5,|d| x cos counts
+s8.orient.PHEN.counts,"36,10",6,|d| x cos counts
+s8.orient.PHEN.counts,"36,11",3,|d| x cos counts
+s8.orient.PHEN.counts,"36,12",7,|d| x cos counts
+s8.orient.PHEN.counts,"36,13",4,|d| x cos counts
+s8.orient.PHEN.counts,"36,14",6,|d| x cos counts
+s8.orient.PHEN.counts,"36,15",6,|d| x cos counts
+s8.orient.PHEN.counts,"36,16",5,|d| x cos counts
+s8.orient.PHEN.counts,"36,17",1,|d| x cos counts
+s8.orient.PHEN.counts,"36,18",2,|d| x cos counts
+s8.orient.PHEN.counts,"36,19",8,|d| x cos counts
+s8.orient.PHEN.counts,"37,0",6,|d| x cos counts
+s8.orient.PHEN.counts,"37,1",4,|d| x cos counts
+s8.orient.PHEN.counts,"37,2",5,|d| x cos counts
+s8.orient.PHEN.counts,"37,3",3,|d| x cos counts
+s8.orient.PHEN.counts,"37,4",8,|d| x cos counts
+s8.orient.PHEN.counts,"37,5",5,|d| x cos counts
+s8.orient.PHEN.counts,"37,6",3,|d| x cos counts
+s8.orient.PHEN.counts,"37,7",3,|d| x cos counts
+s8.orient.PHEN.counts,"37,8",6,|d| x cos counts
+s8.orient.PHEN.counts,"37,9",9,|d| x cos counts
+s8.orient.PHEN.counts,"37,10",3,|d| x cos counts
+s8.orient.PHEN.counts,"37,11",6,|d| x cos counts
+s8.orient.PHEN.counts,"37,12",4,|d| x cos counts
+s8.orient.PHEN.counts,"37,13",8,|d| x cos counts
+s8.orient.PHEN.counts,"37,14",6,|d| x cos counts
+s8.orient.PHEN.counts,"37,15",5,|d| x cos counts
+s8.orient.PHEN.counts,"37,16",5,|d| x cos counts
+s8.orient.PHEN.counts,"37,17",4,|d| x cos counts
+s8.orient.PHEN.counts,"37,18",6,|d| x cos counts
+s8.orient.PHEN.counts,"37,19",5,|d| x cos counts
+s8.orient.PHEN.counts,"38,0",4,|d| x cos counts
+s8.orient.PHEN.counts,"38,1",4,|d| x cos counts
+s8.orient.PHEN.counts,"38,2",5,|d| x cos counts
+s8.orient.PHEN.counts,"38,3",8,|d| x cos counts
+s8.orient.PHEN.counts,"38,4",3,|d| x cos counts
+s8.orient.PHEN.counts,"38,5",9,|d| x cos counts
+s8.orient.PHEN.counts,"38,6",5,|d| x cos counts
+s8.orient.PHEN.counts,"38,7",4,|d| x cos counts
+s8.orient.PHEN.counts,"38,8",3,|d| x cos counts
+s8.orient.PHEN.counts,"38,9",7,|d| x cos counts
+s8.orient.PHEN.counts,"38,10",2,|d| x cos counts
+s8.orient.PHEN.counts,"38,11",6,|d| x cos counts
+s8.orient.PHEN.counts,"38,12",3,|d| x cos counts
+s8.orient.PHEN.counts,"38,13",5,|d| x cos counts
+s8.orient.PHEN.counts,"38,14",1,|d| x cos counts
+s8.orient.PHEN.counts,"38,15",4,|d| x cos counts
+s8.orient.PHEN.counts,"38,16",1,|d| x cos counts
+s8.orient.PHEN.counts,"38,17",6,|d| x cos counts
+s8.orient.PHEN.counts,"38,18",9,|d| x cos counts
+s8.orient.PHEN.counts,"38,19",3,|d| x cos counts
+s8.orient.PHEN.counts,"39,0",14,|d| x cos counts
+s8.orient.PHEN.counts,"39,1",15,|d| x cos counts
+s8.orient.PHEN.counts,"39,2",11,|d| x cos counts
+s8.orient.PHEN.counts,"39,3",9,|d| x cos counts
+s8.orient.PHEN.counts,"39,4",15,|d| x cos counts
+s8.orient.PHEN.counts,"39,5",12,|d| x cos counts
+s8.orient.PHEN.counts,"39,6",11,|d| x cos counts
+s8.orient.PHEN.counts,"39,7",14,|d| x cos counts
+s8.orient.PHEN.counts,"39,8",14,|d| x cos counts
+s8.orient.PHEN.counts,"39,9",14,|d| x cos counts
+s8.orient.PHEN.counts,"39,10",14,|d| x cos counts
+s8.orient.PHEN.counts,"39,11",13,|d| x cos counts
+s8.orient.PHEN.counts,"39,12",12,|d| x cos counts
+s8.orient.PHEN.counts,"39,13",13,|d| x cos counts
+s8.orient.PHEN.counts,"39,14",18,|d| x cos counts
+s8.orient.PHEN.counts,"39,15",13,|d| x cos counts
+s8.orient.PHEN.counts,"39,16",11,|d| x cos counts
+s8.orient.PHEN.counts,"39,17",12,|d| x cos counts
+s8.orient.PHEN.counts,"39,18",16,|d| x cos counts
+s8.orient.PHEN.counts,"39,19",14,|d| x cos counts
+s8.orient.PHEN.cos_edges,0,-1.0,cos edges
+s8.orient.PHEN.cos_edges,1,-0.9,cos edges
+s8.orient.PHEN.cos_edges,2,-0.8,cos edges
+s8.orient.PHEN.cos_edges,3,-0.7,cos edges
+s8.orient.PHEN.cos_edges,4,-0.6,cos edges
+s8.orient.PHEN.cos_edges,5,-0.5,cos edges
+s8.orient.PHEN.cos_edges,6,-0.3999999999999999,cos edges
+s8.orient.PHEN.cos_edges,7,-0.29999999999999993,cos edges
+s8.orient.PHEN.cos_edges,8,-0.19999999999999996,cos edges
+s8.orient.PHEN.cos_edges,9,-0.09999999999999998,cos edges
+s8.orient.PHEN.cos_edges,10,0.0,cos edges
+s8.orient.PHEN.cos_edges,11,0.10000000000000009,cos edges
+s8.orient.PHEN.cos_edges,12,0.20000000000000018,cos edges
+s8.orient.PHEN.cos_edges,13,0.30000000000000004,cos edges
+s8.orient.PHEN.cos_edges,14,0.40000000000000013,cos edges
+s8.orient.PHEN.cos_edges,15,0.5,cos edges
+s8.orient.PHEN.cos_edges,16,0.6000000000000001,cos edges
+s8.orient.PHEN.cos_edges,17,0.7000000000000002,cos edges
+s8.orient.PHEN.cos_edges,18,0.8,cos edges
+s8.orient.PHEN.cos_edges,19,0.9000000000000001,cos edges
+s8.orient.PHEN.cos_edges,20,1.0,cos edges
+s8.orient.PHEN.vector,,"CZ->OH, signed outward",vector
+s8.orient.PRO2.counts,"0,0",1,|d| x cos counts
+s8.orient.PRO2.counts,"0,1",4,|d| x cos counts
+s8.orient.PRO2.counts,"0,2",2,|d| x cos counts
+s8.orient.PRO2.counts,"0,3",4,|d| x cos counts
+s8.orient.PRO2.counts,"0,4",2,|d| x cos counts
+s8.orient.PRO2.counts,"0,5",5,|d| x cos counts
+s8.orient.PRO2.counts,"0,6",7,|d| x cos counts
+s8.orient.PRO2.counts,"0,7",5,|d| x cos counts
+s8.orient.PRO2.counts,"0,8",5,|d| x cos counts
+s8.orient.PRO2.counts,"0,9",3,|d| x cos counts
+s8.orient.PRO2.counts,"0,10",2,|d| x cos counts
+s8.orient.PRO2.counts,"0,11",5,|d| x cos counts
+s8.orient.PRO2.counts,"0,12",6,|d| x cos counts
+s8.orient.PRO2.counts,"0,13",3,|d| x cos counts
+s8.orient.PRO2.counts,"0,14",3,|d| x cos counts
+s8.orient.PRO2.counts,"0,15",4,|d| x cos counts
+s8.orient.PRO2.counts,"0,16",2,|d| x cos counts
+s8.orient.PRO2.counts,"0,17",6,|d| x cos counts
+s8.orient.PRO2.counts,"0,18",3,|d| x cos counts
+s8.orient.PRO2.counts,"0,19",7,|d| x cos counts
+s8.orient.PRO2.counts,"1,0",3,|d| x cos counts
+s8.orient.PRO2.counts,"1,1",2,|d| x cos counts
+s8.orient.PRO2.counts,"1,2",1,|d| x cos counts
+s8.orient.PRO2.counts,"1,3",4,|d| x cos counts
+s8.orient.PRO2.counts,"1,4",4,|d| x cos counts
+s8.orient.PRO2.counts,"1,5",3,|d| x cos counts
+s8.orient.PRO2.counts,"1,6",3,|d| x cos counts
+s8.orient.PRO2.counts,"1,7",2,|d| x cos counts
+s8.orient.PRO2.counts,"1,8",7,|d| x cos counts
+s8.orient.PRO2.counts,"1,9",6,|d| x cos counts
+s8.orient.PRO2.counts,"1,10",5,|d| x cos counts
+s8.orient.PRO2.counts,"1,11",6,|d| x cos counts
+s8.orient.PRO2.counts,"1,12",3,|d| x cos counts
+s8.orient.PRO2.counts,"1,13",5,|d| x cos counts
+s8.orient.PRO2.counts,"1,14",8,|d| x cos counts
+s8.orient.PRO2.counts,"1,15",5,|d| x cos counts
+s8.orient.PRO2.counts,"1,16",5,|d| x cos counts
+s8.orient.PRO2.counts,"1,17",5,|d| x cos counts
+s8.orient.PRO2.counts,"1,18",3,|d| x cos counts
+s8.orient.PRO2.counts,"1,19",4,|d| x cos counts
+s8.orient.PRO2.counts,"2,0",0,|d| x cos counts
+s8.orient.PRO2.counts,"2,1",1,|d| x cos counts
+s8.orient.PRO2.counts,"2,2",3,|d| x cos counts
+s8.orient.PRO2.counts,"2,3",4,|d| x cos counts
+s8.orient.PRO2.counts,"2,4",8,|d| x cos counts
+s8.orient.PRO2.counts,"2,5",1,|d| x cos counts
+s8.orient.PRO2.counts,"2,6",2,|d| x cos counts
+s8.orient.PRO2.counts,"2,7",4,|d| x cos counts
+s8.orient.PRO2.counts,"2,8",3,|d| x cos counts
+s8.orient.PRO2.counts,"2,9",5,|d| x cos counts
+s8.orient.PRO2.counts,"2,10",3,|d| x cos counts
+s8.orient.PRO2.counts,"2,11",5,|d| x cos counts
+s8.orient.PRO2.counts,"2,12",1,|d| x cos counts
+s8.orient.PRO2.counts,"2,13",4,|d| x cos counts
+s8.orient.PRO2.counts,"2,14",6,|d| x cos counts
+s8.orient.PRO2.counts,"2,15",12,|d| x cos counts
+s8.orient.PRO2.counts,"2,16",8,|d| x cos counts
+s8.orient.PRO2.counts,"2,17",10,|d| x cos counts
+s8.orient.PRO2.counts,"2,18",14,|d| x cos counts
+s8.orient.PRO2.counts,"2,19",8,|d| x cos counts
+s8.orient.PRO2.counts,"3,0",4,|d| x cos counts
+s8.orient.PRO2.counts,"3,1",3,|d| x cos counts
+s8.orient.PRO2.counts,"3,2",8,|d| x cos counts
+s8.orient.PRO2.counts,"3,3",3,|d| x cos counts
+s8.orient.PRO2.counts,"3,4",2,|d| x cos counts
+s8.orient.PRO2.counts,"3,5",5,|d| x cos counts
+s8.orient.PRO2.counts,"3,6",1,|d| x cos counts
+s8.orient.PRO2.counts,"3,7",3,|d| x cos counts
+s8.orient.PRO2.counts,"3,8",6,|d| x cos counts
+s8.orient.PRO2.counts,"3,9",2,|d| x cos counts
+s8.orient.PRO2.counts,"3,10",8,|d| x cos counts
+s8.orient.PRO2.counts,"3,11",2,|d| x cos counts
+s8.orient.PRO2.counts,"3,12",10,|d| x cos counts
+s8.orient.PRO2.counts,"3,13",14,|d| x cos counts
+s8.orient.PRO2.counts,"3,14",8,|d| x cos counts
+s8.orient.PRO2.counts,"3,15",8,|d| x cos counts
+s8.orient.PRO2.counts,"3,16",15,|d| x cos counts
+s8.orient.PRO2.counts,"3,17",12,|d| x cos counts
+s8.orient.PRO2.counts,"3,18",23,|d| x cos counts
+s8.orient.PRO2.counts,"3,19",22,|d| x cos counts
+s8.orient.PRO2.counts,"4,0",2,|d| x cos counts
+s8.orient.PRO2.counts,"4,1",1,|d| x cos counts
+s8.orient.PRO2.counts,"4,2",7,|d| x cos counts
+s8.orient.PRO2.counts,"4,3",4,|d| x cos counts
+s8.orient.PRO2.counts,"4,4",5,|d| x cos counts
+s8.orient.PRO2.counts,"4,5",6,|d| x cos counts
+s8.orient.PRO2.counts,"4,6",5,|d| x cos counts
+s8.orient.PRO2.counts,"4,7",8,|d| x cos counts
+s8.orient.PRO2.counts,"4,8",9,|d| x cos counts
+s8.orient.PRO2.counts,"4,9",6,|d| x cos counts
+s8.orient.PRO2.counts,"4,10",10,|d| x cos counts
+s8.orient.PRO2.counts,"4,11",7,|d| x cos counts
+s8.orient.PRO2.counts,"4,12",12,|d| x cos counts
+s8.orient.PRO2.counts,"4,13",16,|d| x cos counts
+s8.orient.PRO2.counts,"4,14",18,|d| x cos counts
+s8.orient.PRO2.counts,"4,15",31,|d| x cos counts
+s8.orient.PRO2.counts,"4,16",32,|d| x cos counts
+s8.orient.PRO2.counts,"4,17",28,|d| x cos counts
+s8.orient.PRO2.counts,"4,18",48,|d| x cos counts
+s8.orient.PRO2.counts,"4,19",50,|d| x cos counts
+s8.orient.PRO2.counts,"5,0",2,|d| x cos counts
+s8.orient.PRO2.counts,"5,1",4,|d| x cos counts
+s8.orient.PRO2.counts,"5,2",3,|d| x cos counts
+s8.orient.PRO2.counts,"5,3",7,|d| x cos counts
+s8.orient.PRO2.counts,"5,4",4,|d| x cos counts
+s8.orient.PRO2.counts,"5,5",6,|d| x cos counts
+s8.orient.PRO2.counts,"5,6",1,|d| x cos counts
+s8.orient.PRO2.counts,"5,7",7,|d| x cos counts
+s8.orient.PRO2.counts,"5,8",6,|d| x cos counts
+s8.orient.PRO2.counts,"5,9",10,|d| x cos counts
+s8.orient.PRO2.counts,"5,10",19,|d| x cos counts
+s8.orient.PRO2.counts,"5,11",23,|d| x cos counts
+s8.orient.PRO2.counts,"5,12",14,|d| x cos counts
+s8.orient.PRO2.counts,"5,13",21,|d| x cos counts
+s8.orient.PRO2.counts,"5,14",33,|d| x cos counts
+s8.orient.PRO2.counts,"5,15",45,|d| x cos counts
+s8.orient.PRO2.counts,"5,16",38,|d| x cos counts
+s8.orient.PRO2.counts,"5,17",60,|d| x cos counts
+s8.orient.PRO2.counts,"5,18",83,|d| x cos counts
+s8.orient.PRO2.counts,"5,19",104,|d| x cos counts
+s8.orient.PRO2.counts,"6,0",3,|d| x cos counts
+s8.orient.PRO2.counts,"6,1",3,|d| x cos counts
+s8.orient.PRO2.counts,"6,2",5,|d| x cos counts
+s8.orient.PRO2.counts,"6,3",6,|d| x cos counts
+s8.orient.PRO2.counts,"6,4",7,|d| x cos counts
+s8.orient.PRO2.counts,"6,5",6,|d| x cos counts
+s8.orient.PRO2.counts,"6,6",11,|d| x cos counts
+s8.orient.PRO2.counts,"6,7",6,|d| x cos counts
+s8.orient.PRO2.counts,"6,8",20,|d| x cos counts
+s8.orient.PRO2.counts,"6,9",24,|d| x cos counts
+s8.orient.PRO2.counts,"6,10",30,|d| x cos counts
+s8.orient.PRO2.counts,"6,11",36,|d| x cos counts
+s8.orient.PRO2.counts,"6,12",42,|d| x cos counts
+s8.orient.PRO2.counts,"6,13",46,|d| x cos counts
+s8.orient.PRO2.counts,"6,14",88,|d| x cos counts
+s8.orient.PRO2.counts,"6,15",82,|d| x cos counts
+s8.orient.PRO2.counts,"6,16",107,|d| x cos counts
+s8.orient.PRO2.counts,"6,17",141,|d| x cos counts
+s8.orient.PRO2.counts,"6,18",156,|d| x cos counts
+s8.orient.PRO2.counts,"6,19",190,|d| x cos counts
+s8.orient.PRO2.counts,"7,0",1,|d| x cos counts
+s8.orient.PRO2.counts,"7,1",6,|d| x cos counts
+s8.orient.PRO2.counts,"7,2",6,|d| x cos counts
+s8.orient.PRO2.counts,"7,3",10,|d| x cos counts
+s8.orient.PRO2.counts,"7,4",12,|d| x cos counts
+s8.orient.PRO2.counts,"7,5",13,|d| x cos counts
+s8.orient.PRO2.counts,"7,6",20,|d| x cos counts
+s8.orient.PRO2.counts,"7,7",20,|d| x cos counts
+s8.orient.PRO2.counts,"7,8",24,|d| x cos counts
+s8.orient.PRO2.counts,"7,9",42,|d| x cos counts
+s8.orient.PRO2.counts,"7,10",51,|d| x cos counts
+s8.orient.PRO2.counts,"7,11",52,|d| x cos counts
+s8.orient.PRO2.counts,"7,12",91,|d| x cos counts
+s8.orient.PRO2.counts,"7,13",75,|d| x cos counts
+s8.orient.PRO2.counts,"7,14",101,|d| x cos counts
+s8.orient.PRO2.counts,"7,15",145,|d| x cos counts
+s8.orient.PRO2.counts,"7,16",166,|d| x cos counts
+s8.orient.PRO2.counts,"7,17",246,|d| x cos counts
+s8.orient.PRO2.counts,"7,18",264,|d| x cos counts
+s8.orient.PRO2.counts,"7,19",333,|d| x cos counts
+s8.orient.PRO2.counts,"8,0",4,|d| x cos counts
+s8.orient.PRO2.counts,"8,1",7,|d| x cos counts
+s8.orient.PRO2.counts,"8,2",9,|d| x cos counts
+s8.orient.PRO2.counts,"8,3",10,|d| x cos counts
+s8.orient.PRO2.counts,"8,4",12,|d| x cos counts
+s8.orient.PRO2.counts,"8,5",9,|d| x cos counts
+s8.orient.PRO2.counts,"8,6",34,|d| x cos counts
+s8.orient.PRO2.counts,"8,7",21,|d| x cos counts
+s8.orient.PRO2.counts,"8,8",34,|d| x cos counts
+s8.orient.PRO2.counts,"8,9",50,|d| x cos counts
+s8.orient.PRO2.counts,"8,10",67,|d| x cos counts
+s8.orient.PRO2.counts,"8,11",96,|d| x cos counts
+s8.orient.PRO2.counts,"8,12",114,|d| x cos counts
+s8.orient.PRO2.counts,"8,13",144,|d| x cos counts
+s8.orient.PRO2.counts,"8,14",184,|d| x cos counts
+s8.orient.PRO2.counts,"8,15",250,|d| x cos counts
+s8.orient.PRO2.counts,"8,16",281,|d| x cos counts
+s8.orient.PRO2.counts,"8,17",352,|d| x cos counts
+s8.orient.PRO2.counts,"8,18",422,|d| x cos counts
+s8.orient.PRO2.counts,"8,19",544,|d| x cos counts
+s8.orient.PRO2.counts,"9,0",5,|d| x cos counts
+s8.orient.PRO2.counts,"9,1",11,|d| x cos counts
+s8.orient.PRO2.counts,"9,2",15,|d| x cos counts
+s8.orient.PRO2.counts,"9,3",9,|d| x cos counts
+s8.orient.PRO2.counts,"9,4",29,|d| x cos counts
+s8.orient.PRO2.counts,"9,5",20,|d| x cos counts
+s8.orient.PRO2.counts,"9,6",29,|d| x cos counts
+s8.orient.PRO2.counts,"9,7",43,|d| x cos counts
+s8.orient.PRO2.counts,"9,8",70,|d| x cos counts
+s8.orient.PRO2.counts,"9,9",87,|d| x cos counts
+s8.orient.PRO2.counts,"9,10",114,|d| x cos counts
+s8.orient.PRO2.counts,"9,11",143,|d| x cos counts
+s8.orient.PRO2.counts,"9,12",185,|d| x cos counts
+s8.orient.PRO2.counts,"9,13",231,|d| x cos counts
+s8.orient.PRO2.counts,"9,14",250,|d| x cos counts
+s8.orient.PRO2.counts,"9,15",363,|d| x cos counts
+s8.orient.PRO2.counts,"9,16",376,|d| x cos counts
+s8.orient.PRO2.counts,"9,17",503,|d| x cos counts
+s8.orient.PRO2.counts,"9,18",613,|d| x cos counts
+s8.orient.PRO2.counts,"9,19",795,|d| x cos counts
+s8.orient.PRO2.counts,"10,0",5,|d| x cos counts
+s8.orient.PRO2.counts,"10,1",17,|d| x cos counts
+s8.orient.PRO2.counts,"10,2",15,|d| x cos counts
+s8.orient.PRO2.counts,"10,3",22,|d| x cos counts
+s8.orient.PRO2.counts,"10,4",41,|d| x cos counts
+s8.orient.PRO2.counts,"10,5",39,|d| x cos counts
+s8.orient.PRO2.counts,"10,6",48,|d| x cos counts
+s8.orient.PRO2.counts,"10,7",63,|d| x cos counts
+s8.orient.PRO2.counts,"10,8",95,|d| x cos counts
+s8.orient.PRO2.counts,"10,9",108,|d| x cos counts
+s8.orient.PRO2.counts,"10,10",149,|d| x cos counts
+s8.orient.PRO2.counts,"10,11",176,|d| x cos counts
+s8.orient.PRO2.counts,"10,12",225,|d| x cos counts
+s8.orient.PRO2.counts,"10,13",309,|d| x cos counts
+s8.orient.PRO2.counts,"10,14",364,|d| x cos counts
+s8.orient.PRO2.counts,"10,15",458,|d| x cos counts
+s8.orient.PRO2.counts,"10,16",565,|d| x cos counts
+s8.orient.PRO2.counts,"10,17",698,|d| x cos counts
+s8.orient.PRO2.counts,"10,18",845,|d| x cos counts
+s8.orient.PRO2.counts,"10,19",978,|d| x cos counts
+s8.orient.PRO2.counts,"11,0",7,|d| x cos counts
+s8.orient.PRO2.counts,"11,1",6,|d| x cos counts
+s8.orient.PRO2.counts,"11,2",21,|d| x cos counts
+s8.orient.PRO2.counts,"11,3",25,|d| x cos counts
+s8.orient.PRO2.counts,"11,4",40,|d| x cos counts
+s8.orient.PRO2.counts,"11,5",59,|d| x cos counts
+s8.orient.PRO2.counts,"11,6",48,|d| x cos counts
+s8.orient.PRO2.counts,"11,7",93,|d| x cos counts
+s8.orient.PRO2.counts,"11,8",104,|d| x cos counts
+s8.orient.PRO2.counts,"11,9",137,|d| x cos counts
+s8.orient.PRO2.counts,"11,10",166,|d| x cos counts
+s8.orient.PRO2.counts,"11,11",230,|d| x cos counts
+s8.orient.PRO2.counts,"11,12",304,|d| x cos counts
+s8.orient.PRO2.counts,"11,13",349,|d| x cos counts
+s8.orient.PRO2.counts,"11,14",417,|d| x cos counts
+s8.orient.PRO2.counts,"11,15",584,|d| x cos counts
+s8.orient.PRO2.counts,"11,16",732,|d| x cos counts
+s8.orient.PRO2.counts,"11,17",915,|d| x cos counts
+s8.orient.PRO2.counts,"11,18",976,|d| x cos counts
+s8.orient.PRO2.counts,"11,19",1198,|d| x cos counts
+s8.orient.PRO2.counts,"12,0",4,|d| x cos counts
+s8.orient.PRO2.counts,"12,1",8,|d| x cos counts
+s8.orient.PRO2.counts,"12,2",15,|d| x cos counts
+s8.orient.PRO2.counts,"12,3",40,|d| x cos counts
+s8.orient.PRO2.counts,"12,4",50,|d| x cos counts
+s8.orient.PRO2.counts,"12,5",59,|d| x cos counts
+s8.orient.PRO2.counts,"12,6",63,|d| x cos counts
+s8.orient.PRO2.counts,"12,7",79,|d| x cos counts
+s8.orient.PRO2.counts,"12,8",138,|d| x cos counts
+s8.orient.PRO2.counts,"12,9",171,|d| x cos counts
+s8.orient.PRO2.counts,"12,10",201,|d| x cos counts
+s8.orient.PRO2.counts,"12,11",246,|d| x cos counts
+s8.orient.PRO2.counts,"12,12",312,|d| x cos counts
+s8.orient.PRO2.counts,"12,13",396,|d| x cos counts
+s8.orient.PRO2.counts,"12,14",507,|d| x cos counts
+s8.orient.PRO2.counts,"12,15",575,|d| x cos counts
+s8.orient.PRO2.counts,"12,16",807,|d| x cos counts
+s8.orient.PRO2.counts,"12,17",903,|d| x cos counts
+s8.orient.PRO2.counts,"12,18",1111,|d| x cos counts
+s8.orient.PRO2.counts,"12,19",1325,|d| x cos counts
+s8.orient.PRO2.counts,"13,0",17,|d| x cos counts
+s8.orient.PRO2.counts,"13,1",17,|d| x cos counts
+s8.orient.PRO2.counts,"13,2",15,|d| x cos counts
+s8.orient.PRO2.counts,"13,3",35,|d| x cos counts
+s8.orient.PRO2.counts,"13,4",43,|d| x cos counts
+s8.orient.PRO2.counts,"13,5",58,|d| x cos counts
+s8.orient.PRO2.counts,"13,6",92,|d| x cos counts
+s8.orient.PRO2.counts,"13,7",104,|d| x cos counts
+s8.orient.PRO2.counts,"13,8",151,|d| x cos counts
+s8.orient.PRO2.counts,"13,9",180,|d| x cos counts
+s8.orient.PRO2.counts,"13,10",202,|d| x cos counts
+s8.orient.PRO2.counts,"13,11",274,|d| x cos counts
+s8.orient.PRO2.counts,"13,12",343,|d| x cos counts
+s8.orient.PRO2.counts,"13,13",415,|d| x cos counts
+s8.orient.PRO2.counts,"13,14",486,|d| x cos counts
+s8.orient.PRO2.counts,"13,15",618,|d| x cos counts
+s8.orient.PRO2.counts,"13,16",725,|d| x cos counts
+s8.orient.PRO2.counts,"13,17",865,|d| x cos counts
+s8.orient.PRO2.counts,"13,18",1130,|d| x cos counts
+s8.orient.PRO2.counts,"13,19",1293,|d| x cos counts
+s8.orient.PRO2.counts,"14,0",11,|d| x cos counts
+s8.orient.PRO2.counts,"14,1",19,|d| x cos counts
+s8.orient.PRO2.counts,"14,2",38,|d| x cos counts
+s8.orient.PRO2.counts,"14,3",38,|d| x cos counts
+s8.orient.PRO2.counts,"14,4",55,|d| x cos counts
+s8.orient.PRO2.counts,"14,5",62,|d| x cos counts
+s8.orient.PRO2.counts,"14,6",71,|d| x cos counts
+s8.orient.PRO2.counts,"14,7",96,|d| x cos counts
+s8.orient.PRO2.counts,"14,8",131,|d| x cos counts
+s8.orient.PRO2.counts,"14,9",175,|d| x cos counts
+s8.orient.PRO2.counts,"14,10",204,|d| x cos counts
+s8.orient.PRO2.counts,"14,11",268,|d| x cos counts
+s8.orient.PRO2.counts,"14,12",348,|d| x cos counts
+s8.orient.PRO2.counts,"14,13",411,|d| x cos counts
+s8.orient.PRO2.counts,"14,14",492,|d| x cos counts
+s8.orient.PRO2.counts,"14,15",563,|d| x cos counts
+s8.orient.PRO2.counts,"14,16",712,|d| x cos counts
+s8.orient.PRO2.counts,"14,17",831,|d| x cos counts
+s8.orient.PRO2.counts,"14,18",1004,|d| x cos counts
+s8.orient.PRO2.counts,"14,19",1160,|d| x cos counts
+s8.orient.PRO2.counts,"15,0",11,|d| x cos counts
+s8.orient.PRO2.counts,"15,1",21,|d| x cos counts
+s8.orient.PRO2.counts,"15,2",24,|d| x cos counts
+s8.orient.PRO2.counts,"15,3",46,|d| x cos counts
+s8.orient.PRO2.counts,"15,4",35,|d| x cos counts
+s8.orient.PRO2.counts,"15,5",62,|d| x cos counts
+s8.orient.PRO2.counts,"15,6",84,|d| x cos counts
+s8.orient.PRO2.counts,"15,7",92,|d| x cos counts
+s8.orient.PRO2.counts,"15,8",114,|d| x cos counts
+s8.orient.PRO2.counts,"15,9",172,|d| x cos counts
+s8.orient.PRO2.counts,"15,10",190,|d| x cos counts
+s8.orient.PRO2.counts,"15,11",228,|d| x cos counts
+s8.orient.PRO2.counts,"15,12",288,|d| x cos counts
+s8.orient.PRO2.counts,"15,13",337,|d| x cos counts
+s8.orient.PRO2.counts,"15,14",444,|d| x cos counts
+s8.orient.PRO2.counts,"15,15",488,|d| x cos counts
+s8.orient.PRO2.counts,"15,16",562,|d| x cos counts
+s8.orient.PRO2.counts,"15,17",680,|d| x cos counts
+s8.orient.PRO2.counts,"15,18",804,|d| x cos counts
+s8.orient.PRO2.counts,"15,19",974,|d| x cos counts
+s8.orient.PRO2.counts,"16,0",23,|d| x cos counts
+s8.orient.PRO2.counts,"16,1",28,|d| x cos counts
+s8.orient.PRO2.counts,"16,2",36,|d| x cos counts
+s8.orient.PRO2.counts,"16,3",39,|d| x cos counts
+s8.orient.PRO2.counts,"16,4",37,|d| x cos counts
+s8.orient.PRO2.counts,"16,5",64,|d| x cos counts
+s8.orient.PRO2.counts,"16,6",82,|d| x cos counts
+s8.orient.PRO2.counts,"16,7",94,|d| x cos counts
+s8.orient.PRO2.counts,"16,8",117,|d| x cos counts
+s8.orient.PRO2.counts,"16,9",126,|d| x cos counts
+s8.orient.PRO2.counts,"16,10",164,|d| x cos counts
+s8.orient.PRO2.counts,"16,11",177,|d| x cos counts
+s8.orient.PRO2.counts,"16,12",224,|d| x cos counts
+s8.orient.PRO2.counts,"16,13",249,|d| x cos counts
+s8.orient.PRO2.counts,"16,14",328,|d| x cos counts
+s8.orient.PRO2.counts,"16,15",360,|d| x cos counts
+s8.orient.PRO2.counts,"16,16",418,|d| x cos counts
+s8.orient.PRO2.counts,"16,17",496,|d| x cos counts
+s8.orient.PRO2.counts,"16,18",618,|d| x cos counts
+s8.orient.PRO2.counts,"16,19",789,|d| x cos counts
+s8.orient.PRO2.counts,"17,0",19,|d| x cos counts
+s8.orient.PRO2.counts,"17,1",20,|d| x cos counts
+s8.orient.PRO2.counts,"17,2",23,|d| x cos counts
+s8.orient.PRO2.counts,"17,3",34,|d| x cos counts
+s8.orient.PRO2.counts,"17,4",37,|d| x cos counts
+s8.orient.PRO2.counts,"17,5",47,|d| x cos counts
+s8.orient.PRO2.counts,"17,6",69,|d| x cos counts
+s8.orient.PRO2.counts,"17,7",66,|d| x cos counts
+s8.orient.PRO2.counts,"17,8",107,|d| x cos counts
+s8.orient.PRO2.counts,"17,9",110,|d| x cos counts
+s8.orient.PRO2.counts,"17,10",117,|d| x cos counts
+s8.orient.PRO2.counts,"17,11",148,|d| x cos counts
+s8.orient.PRO2.counts,"17,12",185,|d| x cos counts
+s8.orient.PRO2.counts,"17,13",219,|d| x cos counts
+s8.orient.PRO2.counts,"17,14",240,|d| x cos counts
+s8.orient.PRO2.counts,"17,15",282,|d| x cos counts
+s8.orient.PRO2.counts,"17,16",297,|d| x cos counts
+s8.orient.PRO2.counts,"17,17",366,|d| x cos counts
+s8.orient.PRO2.counts,"17,18",385,|d| x cos counts
+s8.orient.PRO2.counts,"17,19",513,|d| x cos counts
+s8.orient.PRO2.counts,"18,0",21,|d| x cos counts
+s8.orient.PRO2.counts,"18,1",23,|d| x cos counts
+s8.orient.PRO2.counts,"18,2",30,|d| x cos counts
+s8.orient.PRO2.counts,"18,3",34,|d| x cos counts
+s8.orient.PRO2.counts,"18,4",39,|d| x cos counts
+s8.orient.PRO2.counts,"18,5",49,|d| x cos counts
+s8.orient.PRO2.counts,"18,6",65,|d| x cos counts
+s8.orient.PRO2.counts,"18,7",66,|d| x cos counts
+s8.orient.PRO2.counts,"18,8",95,|d| x cos counts
+s8.orient.PRO2.counts,"18,9",86,|d| x cos counts
+s8.orient.PRO2.counts,"18,10",101,|d| x cos counts
+s8.orient.PRO2.counts,"18,11",124,|d| x cos counts
+s8.orient.PRO2.counts,"18,12",117,|d| x cos counts
+s8.orient.PRO2.counts,"18,13",157,|d| x cos counts
+s8.orient.PRO2.counts,"18,14",162,|d| x cos counts
+s8.orient.PRO2.counts,"18,15",186,|d| x cos counts
+s8.orient.PRO2.counts,"18,16",190,|d| x cos counts
+s8.orient.PRO2.counts,"18,17",232,|d| x cos counts
+s8.orient.PRO2.counts,"18,18",257,|d| x cos counts
+s8.orient.PRO2.counts,"18,19",356,|d| x cos counts
+s8.orient.PRO2.counts,"19,0",29,|d| x cos counts
+s8.orient.PRO2.counts,"19,1",35,|d| x cos counts
+s8.orient.PRO2.counts,"19,2",26,|d| x cos counts
+s8.orient.PRO2.counts,"19,3",31,|d| x cos counts
+s8.orient.PRO2.counts,"19,4",31,|d| x cos counts
+s8.orient.PRO2.counts,"19,5",42,|d| x cos counts
+s8.orient.PRO2.counts,"19,6",34,|d| x cos counts
+s8.orient.PRO2.counts,"19,7",66,|d| x cos counts
+s8.orient.PRO2.counts,"19,8",60,|d| x cos counts
+s8.orient.PRO2.counts,"19,9",74,|d| x cos counts
+s8.orient.PRO2.counts,"19,10",80,|d| x cos counts
+s8.orient.PRO2.counts,"19,11",82,|d| x cos counts
+s8.orient.PRO2.counts,"19,12",110,|d| x cos counts
+s8.orient.PRO2.counts,"19,13",118,|d| x cos counts
+s8.orient.PRO2.counts,"19,14",117,|d| x cos counts
+s8.orient.PRO2.counts,"19,15",127,|d| x cos counts
+s8.orient.PRO2.counts,"19,16",160,|d| x cos counts
+s8.orient.PRO2.counts,"19,17",150,|d| x cos counts
+s8.orient.PRO2.counts,"19,18",185,|d| x cos counts
+s8.orient.PRO2.counts,"19,19",213,|d| x cos counts
+s8.orient.PRO2.counts,"20,0",37,|d| x cos counts
+s8.orient.PRO2.counts,"20,1",29,|d| x cos counts
+s8.orient.PRO2.counts,"20,2",34,|d| x cos counts
+s8.orient.PRO2.counts,"20,3",40,|d| x cos counts
+s8.orient.PRO2.counts,"20,4",47,|d| x cos counts
+s8.orient.PRO2.counts,"20,5",47,|d| x cos counts
+s8.orient.PRO2.counts,"20,6",54,|d| x cos counts
+s8.orient.PRO2.counts,"20,7",39,|d| x cos counts
+s8.orient.PRO2.counts,"20,8",50,|d| x cos counts
+s8.orient.PRO2.counts,"20,9",70,|d| x cos counts
+s8.orient.PRO2.counts,"20,10",96,|d| x cos counts
+s8.orient.PRO2.counts,"20,11",73,|d| x cos counts
+s8.orient.PRO2.counts,"20,12",76,|d| x cos counts
+s8.orient.PRO2.counts,"20,13",75,|d| x cos counts
+s8.orient.PRO2.counts,"20,14",83,|d| x cos counts
+s8.orient.PRO2.counts,"20,15",91,|d| x cos counts
+s8.orient.PRO2.counts,"20,16",97,|d| x cos counts
+s8.orient.PRO2.counts,"20,17",106,|d| x cos counts
+s8.orient.PRO2.counts,"20,18",113,|d| x cos counts
+s8.orient.PRO2.counts,"20,19",138,|d| x cos counts
+s8.orient.PRO2.counts,"21,0",48,|d| x cos counts
+s8.orient.PRO2.counts,"21,1",52,|d| x cos counts
+s8.orient.PRO2.counts,"21,2",58,|d| x cos counts
+s8.orient.PRO2.counts,"21,3",47,|d| x cos counts
+s8.orient.PRO2.counts,"21,4",52,|d| x cos counts
+s8.orient.PRO2.counts,"21,5",53,|d| x cos counts
+s8.orient.PRO2.counts,"21,6",65,|d| x cos counts
+s8.orient.PRO2.counts,"21,7",48,|d| x cos counts
+s8.orient.PRO2.counts,"21,8",59,|d| x cos counts
+s8.orient.PRO2.counts,"21,9",53,|d| x cos counts
+s8.orient.PRO2.counts,"21,10",48,|d| x cos counts
+s8.orient.PRO2.counts,"21,11",42,|d| x cos counts
+s8.orient.PRO2.counts,"21,12",68,|d| x cos counts
+s8.orient.PRO2.counts,"21,13",59,|d| x cos counts
+s8.orient.PRO2.counts,"21,14",65,|d| x cos counts
+s8.orient.PRO2.counts,"21,15",74,|d| x cos counts
+s8.orient.PRO2.counts,"21,16",77,|d| x cos counts
+s8.orient.PRO2.counts,"21,17",59,|d| x cos counts
+s8.orient.PRO2.counts,"21,18",84,|d| x cos counts
+s8.orient.PRO2.counts,"21,19",81,|d| x cos counts
+s8.orient.PRO2.counts,"22,0",74,|d| x cos counts
+s8.orient.PRO2.counts,"22,1",71,|d| x cos counts
+s8.orient.PRO2.counts,"22,2",71,|d| x cos counts
+s8.orient.PRO2.counts,"22,3",53,|d| x cos counts
+s8.orient.PRO2.counts,"22,4",63,|d| x cos counts
+s8.orient.PRO2.counts,"22,5",82,|d| x cos counts
+s8.orient.PRO2.counts,"22,6",67,|d| x cos counts
+s8.orient.PRO2.counts,"22,7",62,|d| x cos counts
+s8.orient.PRO2.counts,"22,8",72,|d| x cos counts
+s8.orient.PRO2.counts,"22,9",58,|d| x cos counts
+s8.orient.PRO2.counts,"22,10",53,|d| x cos counts
+s8.orient.PRO2.counts,"22,11",58,|d| x cos counts
+s8.orient.PRO2.counts,"22,12",69,|d| x cos counts
+s8.orient.PRO2.counts,"22,13",75,|d| x cos counts
+s8.orient.PRO2.counts,"22,14",76,|d| x cos counts
+s8.orient.PRO2.counts,"22,15",61,|d| x cos counts
+s8.orient.PRO2.counts,"22,16",61,|d| x cos counts
+s8.orient.PRO2.counts,"22,17",61,|d| x cos counts
+s8.orient.PRO2.counts,"22,18",83,|d| x cos counts
+s8.orient.PRO2.counts,"22,19",64,|d| x cos counts
+s8.orient.PRO2.counts,"23,0",76,|d| x cos counts
+s8.orient.PRO2.counts,"23,1",88,|d| x cos counts
+s8.orient.PRO2.counts,"23,2",93,|d| x cos counts
+s8.orient.PRO2.counts,"23,3",90,|d| x cos counts
+s8.orient.PRO2.counts,"23,4",79,|d| x cos counts
+s8.orient.PRO2.counts,"23,5",88,|d| x cos counts
+s8.orient.PRO2.counts,"23,6",70,|d| x cos counts
+s8.orient.PRO2.counts,"23,7",91,|d| x cos counts
+s8.orient.PRO2.counts,"23,8",86,|d| x cos counts
+s8.orient.PRO2.counts,"23,9",67,|d| x cos counts
+s8.orient.PRO2.counts,"23,10",73,|d| x cos counts
+s8.orient.PRO2.counts,"23,11",57,|d| x cos counts
+s8.orient.PRO2.counts,"23,12",75,|d| x cos counts
+s8.orient.PRO2.counts,"23,13",63,|d| x cos counts
+s8.orient.PRO2.counts,"23,14",77,|d| x cos counts
+s8.orient.PRO2.counts,"23,15",60,|d| x cos counts
+s8.orient.PRO2.counts,"23,16",63,|d| x cos counts
+s8.orient.PRO2.counts,"23,17",69,|d| x cos counts
+s8.orient.PRO2.counts,"23,18",61,|d| x cos counts
+s8.orient.PRO2.counts,"23,19",57,|d| x cos counts
+s8.orient.PRO2.counts,"24,0",105,|d| x cos counts
+s8.orient.PRO2.counts,"24,1",121,|d| x cos counts
+s8.orient.PRO2.counts,"24,2",117,|d| x cos counts
+s8.orient.PRO2.counts,"24,3",102,|d| x cos counts
+s8.orient.PRO2.counts,"24,4",87,|d| x cos counts
+s8.orient.PRO2.counts,"24,5",112,|d| x cos counts
+s8.orient.PRO2.counts,"24,6",120,|d| x cos counts
+s8.orient.PRO2.counts,"24,7",86,|d| x cos counts
+s8.orient.PRO2.counts,"24,8",100,|d| x cos counts
+s8.orient.PRO2.counts,"24,9",98,|d| x cos counts
+s8.orient.PRO2.counts,"24,10",85,|d| x cos counts
+s8.orient.PRO2.counts,"24,11",88,|d| x cos counts
+s8.orient.PRO2.counts,"24,12",83,|d| x cos counts
+s8.orient.PRO2.counts,"24,13",62,|d| x cos counts
+s8.orient.PRO2.counts,"24,14",76,|d| x cos counts
+s8.orient.PRO2.counts,"24,15",67,|d| x cos counts
+s8.orient.PRO2.counts,"24,16",72,|d| x cos counts
+s8.orient.PRO2.counts,"24,17",82,|d| x cos counts
+s8.orient.PRO2.counts,"24,18",60,|d| x cos counts
+s8.orient.PRO2.counts,"24,19",77,|d| x cos counts
+s8.orient.PRO2.counts,"25,0",120,|d| x cos counts
+s8.orient.PRO2.counts,"25,1",129,|d| x cos counts
+s8.orient.PRO2.counts,"25,2",116,|d| x cos counts
+s8.orient.PRO2.counts,"25,3",135,|d| x cos counts
+s8.orient.PRO2.counts,"25,4",111,|d| x cos counts
+s8.orient.PRO2.counts,"25,5",108,|d| x cos counts
+s8.orient.PRO2.counts,"25,6",97,|d| x cos counts
+s8.orient.PRO2.counts,"25,7",102,|d| x cos counts
+s8.orient.PRO2.counts,"25,8",92,|d| x cos counts
+s8.orient.PRO2.counts,"25,9",103,|d| x cos counts
+s8.orient.PRO2.counts,"25,10",83,|d| x cos counts
+s8.orient.PRO2.counts,"25,11",84,|d| x cos counts
+s8.orient.PRO2.counts,"25,12",95,|d| x cos counts
+s8.orient.PRO2.counts,"25,13",79,|d| x cos counts
+s8.orient.PRO2.counts,"25,14",83,|d| x cos counts
+s8.orient.PRO2.counts,"25,15",86,|d| x cos counts
+s8.orient.PRO2.counts,"25,16",76,|d| x cos counts
+s8.orient.PRO2.counts,"25,17",98,|d| x cos counts
+s8.orient.PRO2.counts,"25,18",85,|d| x cos counts
+s8.orient.PRO2.counts,"25,19",91,|d| x cos counts
+s8.orient.PRO2.counts,"26,0",130,|d| x cos counts
+s8.orient.PRO2.counts,"26,1",131,|d| x cos counts
+s8.orient.PRO2.counts,"26,2",134,|d| x cos counts
+s8.orient.PRO2.counts,"26,3",137,|d| x cos counts
+s8.orient.PRO2.counts,"26,4",123,|d| x cos counts
+s8.orient.PRO2.counts,"26,5",139,|d| x cos counts
+s8.orient.PRO2.counts,"26,6",142,|d| x cos counts
+s8.orient.PRO2.counts,"26,7",109,|d| x cos counts
+s8.orient.PRO2.counts,"26,8",106,|d| x cos counts
+s8.orient.PRO2.counts,"26,9",126,|d| x cos counts
+s8.orient.PRO2.counts,"26,10",111,|d| x cos counts
+s8.orient.PRO2.counts,"26,11",111,|d| x cos counts
+s8.orient.PRO2.counts,"26,12",109,|d| x cos counts
+s8.orient.PRO2.counts,"26,13",99,|d| x cos counts
+s8.orient.PRO2.counts,"26,14",92,|d| x cos counts
+s8.orient.PRO2.counts,"26,15",94,|d| x cos counts
+s8.orient.PRO2.counts,"26,16",101,|d| x cos counts
+s8.orient.PRO2.counts,"26,17",92,|d| x cos counts
+s8.orient.PRO2.counts,"26,18",92,|d| x cos counts
+s8.orient.PRO2.counts,"26,19",114,|d| x cos counts
+s8.orient.PRO2.counts,"27,0",143,|d| x cos counts
+s8.orient.PRO2.counts,"27,1",152,|d| x cos counts
+s8.orient.PRO2.counts,"27,2",136,|d| x cos counts
+s8.orient.PRO2.counts,"27,3",124,|d| x cos counts
+s8.orient.PRO2.counts,"27,4",131,|d| x cos counts
+s8.orient.PRO2.counts,"27,5",136,|d| x cos counts
+s8.orient.PRO2.counts,"27,6",106,|d| x cos counts
+s8.orient.PRO2.counts,"27,7",136,|d| x cos counts
+s8.orient.PRO2.counts,"27,8",118,|d| x cos counts
+s8.orient.PRO2.counts,"27,9",103,|d| x cos counts
+s8.orient.PRO2.counts,"27,10",117,|d| x cos counts
+s8.orient.PRO2.counts,"27,11",126,|d| x cos counts
+s8.orient.PRO2.counts,"27,12",104,|d| x cos counts
+s8.orient.PRO2.counts,"27,13",115,|d| x cos counts
+s8.orient.PRO2.counts,"27,14",109,|d| x cos counts
+s8.orient.PRO2.counts,"27,15",105,|d| x cos counts
+s8.orient.PRO2.counts,"27,16",111,|d| x cos counts
+s8.orient.PRO2.counts,"27,17",102,|d| x cos counts
+s8.orient.PRO2.counts,"27,18",119,|d| x cos counts
+s8.orient.PRO2.counts,"27,19",108,|d| x cos counts
+s8.orient.PRO2.counts,"28,0",140,|d| x cos counts
+s8.orient.PRO2.counts,"28,1",137,|d| x cos counts
+s8.orient.PRO2.counts,"28,2",119,|d| x cos counts
+s8.orient.PRO2.counts,"28,3",137,|d| x cos counts
+s8.orient.PRO2.counts,"28,4",145,|d| x cos counts
+s8.orient.PRO2.counts,"28,5",129,|d| x cos counts
+s8.orient.PRO2.counts,"28,6",131,|d| x cos counts
+s8.orient.PRO2.counts,"28,7",114,|d| x cos counts
+s8.orient.PRO2.counts,"28,8",132,|d| x cos counts
+s8.orient.PRO2.counts,"28,9",130,|d| x cos counts
+s8.orient.PRO2.counts,"28,10",130,|d| x cos counts
+s8.orient.PRO2.counts,"28,11",126,|d| x cos counts
+s8.orient.PRO2.counts,"28,12",104,|d| x cos counts
+s8.orient.PRO2.counts,"28,13",117,|d| x cos counts
+s8.orient.PRO2.counts,"28,14",135,|d| x cos counts
+s8.orient.PRO2.counts,"28,15",107,|d| x cos counts
+s8.orient.PRO2.counts,"28,16",102,|d| x cos counts
+s8.orient.PRO2.counts,"28,17",117,|d| x cos counts
+s8.orient.PRO2.counts,"28,18",122,|d| x cos counts
+s8.orient.PRO2.counts,"28,19",103,|d| x cos counts
+s8.orient.PRO2.counts,"29,0",152,|d| x cos counts
+s8.orient.PRO2.counts,"29,1",120,|d| x cos counts
+s8.orient.PRO2.counts,"29,2",147,|d| x cos counts
+s8.orient.PRO2.counts,"29,3",133,|d| x cos counts
+s8.orient.PRO2.counts,"29,4",130,|d| x cos counts
+s8.orient.PRO2.counts,"29,5",107,|d| x cos counts
+s8.orient.PRO2.counts,"29,6",150,|d| x cos counts
+s8.orient.PRO2.counts,"29,7",134,|d| x cos counts
+s8.orient.PRO2.counts,"29,8",142,|d| x cos counts
+s8.orient.PRO2.counts,"29,9",144,|d| x cos counts
+s8.orient.PRO2.counts,"29,10",115,|d| x cos counts
+s8.orient.PRO2.counts,"29,11",137,|d| x cos counts
+s8.orient.PRO2.counts,"29,12",138,|d| x cos counts
+s8.orient.PRO2.counts,"29,13",117,|d| x cos counts
+s8.orient.PRO2.counts,"29,14",130,|d| x cos counts
+s8.orient.PRO2.counts,"29,15",109,|d| x cos counts
+s8.orient.PRO2.counts,"29,16",125,|d| x cos counts
+s8.orient.PRO2.counts,"29,17",116,|d| x cos counts
+s8.orient.PRO2.counts,"29,18",127,|d| x cos counts
+s8.orient.PRO2.counts,"29,19",120,|d| x cos counts
+s8.orient.PRO2.counts,"30,0",148,|d| x cos counts
+s8.orient.PRO2.counts,"30,1",136,|d| x cos counts
+s8.orient.PRO2.counts,"30,2",144,|d| x cos counts
+s8.orient.PRO2.counts,"30,3",146,|d| x cos counts
+s8.orient.PRO2.counts,"30,4",133,|d| x cos counts
+s8.orient.PRO2.counts,"30,5",140,|d| x cos counts
+s8.orient.PRO2.counts,"30,6",152,|d| x cos counts
+s8.orient.PRO2.counts,"30,7",126,|d| x cos counts
+s8.orient.PRO2.counts,"30,8",133,|d| x cos counts
+s8.orient.PRO2.counts,"30,9",139,|d| x cos counts
+s8.orient.PRO2.counts,"30,10",121,|d| x cos counts
+s8.orient.PRO2.counts,"30,11",129,|d| x cos counts
+s8.orient.PRO2.counts,"30,12",121,|d| x cos counts
+s8.orient.PRO2.counts,"30,13",136,|d| x cos counts
+s8.orient.PRO2.counts,"30,14",128,|d| x cos counts
+s8.orient.PRO2.counts,"30,15",137,|d| x cos counts
+s8.orient.PRO2.counts,"30,16",137,|d| x cos counts
+s8.orient.PRO2.counts,"30,17",135,|d| x cos counts
+s8.orient.PRO2.counts,"30,18",119,|d| x cos counts
+s8.orient.PRO2.counts,"30,19",148,|d| x cos counts
+s8.orient.PRO2.counts,"31,0",139,|d| x cos counts
+s8.orient.PRO2.counts,"31,1",145,|d| x cos counts
+s8.orient.PRO2.counts,"31,2",124,|d| x cos counts
+s8.orient.PRO2.counts,"31,3",118,|d| x cos counts
+s8.orient.PRO2.counts,"31,4",145,|d| x cos counts
+s8.orient.PRO2.counts,"31,5",151,|d| x cos counts
+s8.orient.PRO2.counts,"31,6",116,|d| x cos counts
+s8.orient.PRO2.counts,"31,7",144,|d| x cos counts
+s8.orient.PRO2.counts,"31,8",146,|d| x cos counts
+s8.orient.PRO2.counts,"31,9",123,|d| x cos counts
+s8.orient.PRO2.counts,"31,10",127,|d| x cos counts
+s8.orient.PRO2.counts,"31,11",142,|d| x cos counts
+s8.orient.PRO2.counts,"31,12",124,|d| x cos counts
+s8.orient.PRO2.counts,"31,13",140,|d| x cos counts
+s8.orient.PRO2.counts,"31,14",126,|d| x cos counts
+s8.orient.PRO2.counts,"31,15",123,|d| x cos counts
+s8.orient.PRO2.counts,"31,16",110,|d| x cos counts
+s8.orient.PRO2.counts,"31,17",118,|d| x cos counts
+s8.orient.PRO2.counts,"31,18",129,|d| x cos counts
+s8.orient.PRO2.counts,"31,19",138,|d| x cos counts
+s8.orient.PRO2.counts,"32,0",143,|d| x cos counts
+s8.orient.PRO2.counts,"32,1",123,|d| x cos counts
+s8.orient.PRO2.counts,"32,2",116,|d| x cos counts
+s8.orient.PRO2.counts,"32,3",127,|d| x cos counts
+s8.orient.PRO2.counts,"32,4",123,|d| x cos counts
+s8.orient.PRO2.counts,"32,5",148,|d| x cos counts
+s8.orient.PRO2.counts,"32,6",137,|d| x cos counts
+s8.orient.PRO2.counts,"32,7",140,|d| x cos counts
+s8.orient.PRO2.counts,"32,8",124,|d| x cos counts
+s8.orient.PRO2.counts,"32,9",123,|d| x cos counts
+s8.orient.PRO2.counts,"32,10",132,|d| x cos counts
+s8.orient.PRO2.counts,"32,11",154,|d| x cos counts
+s8.orient.PRO2.counts,"32,12",120,|d| x cos counts
+s8.orient.PRO2.counts,"32,13",137,|d| x cos counts
+s8.orient.PRO2.counts,"32,14",134,|d| x cos counts
+s8.orient.PRO2.counts,"32,15",145,|d| x cos counts
+s8.orient.PRO2.counts,"32,16",138,|d| x cos counts
+s8.orient.PRO2.counts,"32,17",152,|d| x cos counts
+s8.orient.PRO2.counts,"32,18",124,|d| x cos counts
+s8.orient.PRO2.counts,"32,19",138,|d| x cos counts
+s8.orient.PRO2.counts,"33,0",130,|d| x cos counts
+s8.orient.PRO2.counts,"33,1",146,|d| x cos counts
+s8.orient.PRO2.counts,"33,2",127,|d| x cos counts
+s8.orient.PRO2.counts,"33,3",133,|d| x cos counts
+s8.orient.PRO2.counts,"33,4",125,|d| x cos counts
+s8.orient.PRO2.counts,"33,5",136,|d| x cos counts
+s8.orient.PRO2.counts,"33,6",110,|d| x cos counts
+s8.orient.PRO2.counts,"33,7",135,|d| x cos counts
+s8.orient.PRO2.counts,"33,8",141,|d| x cos counts
+s8.orient.PRO2.counts,"33,9",158,|d| x cos counts
+s8.orient.PRO2.counts,"33,10",119,|d| x cos counts
+s8.orient.PRO2.counts,"33,11",147,|d| x cos counts
+s8.orient.PRO2.counts,"33,12",142,|d| x cos counts
+s8.orient.PRO2.counts,"33,13",132,|d| x cos counts
+s8.orient.PRO2.counts,"33,14",117,|d| x cos counts
+s8.orient.PRO2.counts,"33,15",116,|d| x cos counts
+s8.orient.PRO2.counts,"33,16",142,|d| x cos counts
+s8.orient.PRO2.counts,"33,17",144,|d| x cos counts
+s8.orient.PRO2.counts,"33,18",133,|d| x cos counts
+s8.orient.PRO2.counts,"33,19",132,|d| x cos counts
+s8.orient.PRO2.counts,"34,0",151,|d| x cos counts
+s8.orient.PRO2.counts,"34,1",116,|d| x cos counts
+s8.orient.PRO2.counts,"34,2",123,|d| x cos counts
+s8.orient.PRO2.counts,"34,3",121,|d| x cos counts
+s8.orient.PRO2.counts,"34,4",125,|d| x cos counts
+s8.orient.PRO2.counts,"34,5",124,|d| x cos counts
+s8.orient.PRO2.counts,"34,6",128,|d| x cos counts
+s8.orient.PRO2.counts,"34,7",136,|d| x cos counts
+s8.orient.PRO2.counts,"34,8",156,|d| x cos counts
+s8.orient.PRO2.counts,"34,9",140,|d| x cos counts
+s8.orient.PRO2.counts,"34,10",127,|d| x cos counts
+s8.orient.PRO2.counts,"34,11",139,|d| x cos counts
+s8.orient.PRO2.counts,"34,12",135,|d| x cos counts
+s8.orient.PRO2.counts,"34,13",131,|d| x cos counts
+s8.orient.PRO2.counts,"34,14",129,|d| x cos counts
+s8.orient.PRO2.counts,"34,15",142,|d| x cos counts
+s8.orient.PRO2.counts,"34,16",131,|d| x cos counts
+s8.orient.PRO2.counts,"34,17",120,|d| x cos counts
+s8.orient.PRO2.counts,"34,18",130,|d| x cos counts
+s8.orient.PRO2.counts,"34,19",120,|d| x cos counts
+s8.orient.PRO2.counts,"35,0",150,|d| x cos counts
+s8.orient.PRO2.counts,"35,1",132,|d| x cos counts
+s8.orient.PRO2.counts,"35,2",141,|d| x cos counts
+s8.orient.PRO2.counts,"35,3",141,|d| x cos counts
+s8.orient.PRO2.counts,"35,4",127,|d| x cos counts
+s8.orient.PRO2.counts,"35,5",118,|d| x cos counts
+s8.orient.PRO2.counts,"35,6",132,|d| x cos counts
+s8.orient.PRO2.counts,"35,7",143,|d| x cos counts
+s8.orient.PRO2.counts,"35,8",132,|d| x cos counts
+s8.orient.PRO2.counts,"35,9",123,|d| x cos counts
+s8.orient.PRO2.counts,"35,10",142,|d| x cos counts
+s8.orient.PRO2.counts,"35,11",147,|d| x cos counts
+s8.orient.PRO2.counts,"35,12",151,|d| x cos counts
+s8.orient.PRO2.counts,"35,13",119,|d| x cos counts
+s8.orient.PRO2.counts,"35,14",114,|d| x cos counts
+s8.orient.PRO2.counts,"35,15",118,|d| x cos counts
+s8.orient.PRO2.counts,"35,16",128,|d| x cos counts
+s8.orient.PRO2.counts,"35,17",144,|d| x cos counts
+s8.orient.PRO2.counts,"35,18",121,|d| x cos counts
+s8.orient.PRO2.counts,"35,19",128,|d| x cos counts
+s8.orient.PRO2.counts,"36,0",129,|d| x cos counts
+s8.orient.PRO2.counts,"36,1",158,|d| x cos counts
+s8.orient.PRO2.counts,"36,2",134,|d| x cos counts
+s8.orient.PRO2.counts,"36,3",129,|d| x cos counts
+s8.orient.PRO2.counts,"36,4",140,|d| x cos counts
+s8.orient.PRO2.counts,"36,5",136,|d| x cos counts
+s8.orient.PRO2.counts,"36,6",142,|d| x cos counts
+s8.orient.PRO2.counts,"36,7",114,|d| x cos counts
+s8.orient.PRO2.counts,"36,8",128,|d| x cos counts
+s8.orient.PRO2.counts,"36,9",123,|d| x cos counts
+s8.orient.PRO2.counts,"36,10",147,|d| x cos counts
+s8.orient.PRO2.counts,"36,11",113,|d| x cos counts
+s8.orient.PRO2.counts,"36,12",111,|d| x cos counts
+s8.orient.PRO2.counts,"36,13",149,|d| x cos counts
+s8.orient.PRO2.counts,"36,14",153,|d| x cos counts
+s8.orient.PRO2.counts,"36,15",127,|d| x cos counts
+s8.orient.PRO2.counts,"36,16",145,|d| x cos counts
+s8.orient.PRO2.counts,"36,17",146,|d| x cos counts
+s8.orient.PRO2.counts,"36,18",110,|d| x cos counts
+s8.orient.PRO2.counts,"36,19",130,|d| x cos counts
+s8.orient.PRO2.counts,"37,0",130,|d| x cos counts
+s8.orient.PRO2.counts,"37,1",135,|d| x cos counts
+s8.orient.PRO2.counts,"37,2",134,|d| x cos counts
+s8.orient.PRO2.counts,"37,3",127,|d| x cos counts
+s8.orient.PRO2.counts,"37,4",155,|d| x cos counts
+s8.orient.PRO2.counts,"37,5",126,|d| x cos counts
+s8.orient.PRO2.counts,"37,6",118,|d| x cos counts
+s8.orient.PRO2.counts,"37,7",131,|d| x cos counts
+s8.orient.PRO2.counts,"37,8",128,|d| x cos counts
+s8.orient.PRO2.counts,"37,9",128,|d| x cos counts
+s8.orient.PRO2.counts,"37,10",122,|d| x cos counts
+s8.orient.PRO2.counts,"37,11",115,|d| x cos counts
+s8.orient.PRO2.counts,"37,12",122,|d| x cos counts
+s8.orient.PRO2.counts,"37,13",133,|d| x cos counts
+s8.orient.PRO2.counts,"37,14",140,|d| x cos counts
+s8.orient.PRO2.counts,"37,15",127,|d| x cos counts
+s8.orient.PRO2.counts,"37,16",138,|d| x cos counts
+s8.orient.PRO2.counts,"37,17",132,|d| x cos counts
+s8.orient.PRO2.counts,"37,18",120,|d| x cos counts
+s8.orient.PRO2.counts,"37,19",120,|d| x cos counts
+s8.orient.PRO2.counts,"38,0",109,|d| x cos counts
+s8.orient.PRO2.counts,"38,1",154,|d| x cos counts
+s8.orient.PRO2.counts,"38,2",147,|d| x cos counts
+s8.orient.PRO2.counts,"38,3",133,|d| x cos counts
+s8.orient.PRO2.counts,"38,4",133,|d| x cos counts
+s8.orient.PRO2.counts,"38,5",108,|d| x cos counts
+s8.orient.PRO2.counts,"38,6",144,|d| x cos counts
+s8.orient.PRO2.counts,"38,7",146,|d| x cos counts
+s8.orient.PRO2.counts,"38,8",114,|d| x cos counts
+s8.orient.PRO2.counts,"38,9",124,|d| x cos counts
+s8.orient.PRO2.counts,"38,10",149,|d| x cos counts
+s8.orient.PRO2.counts,"38,11",125,|d| x cos counts
+s8.orient.PRO2.counts,"38,12",116,|d| x cos counts
+s8.orient.PRO2.counts,"38,13",121,|d| x cos counts
+s8.orient.PRO2.counts,"38,14",149,|d| x cos counts
+s8.orient.PRO2.counts,"38,15",132,|d| x cos counts
+s8.orient.PRO2.counts,"38,16",141,|d| x cos counts
+s8.orient.PRO2.counts,"38,17",148,|d| x cos counts
+s8.orient.PRO2.counts,"38,18",155,|d| x cos counts
+s8.orient.PRO2.counts,"38,19",142,|d| x cos counts
+s8.orient.PRO2.counts,"39,0",329,|d| x cos counts
+s8.orient.PRO2.counts,"39,1",325,|d| x cos counts
+s8.orient.PRO2.counts,"39,2",309,|d| x cos counts
+s8.orient.PRO2.counts,"39,3",335,|d| x cos counts
+s8.orient.PRO2.counts,"39,4",346,|d| x cos counts
+s8.orient.PRO2.counts,"39,5",340,|d| x cos counts
+s8.orient.PRO2.counts,"39,6",331,|d| x cos counts
+s8.orient.PRO2.counts,"39,7",339,|d| x cos counts
+s8.orient.PRO2.counts,"39,8",348,|d| x cos counts
+s8.orient.PRO2.counts,"39,9",297,|d| x cos counts
+s8.orient.PRO2.counts,"39,10",324,|d| x cos counts
+s8.orient.PRO2.counts,"39,11",307,|d| x cos counts
+s8.orient.PRO2.counts,"39,12",327,|d| x cos counts
+s8.orient.PRO2.counts,"39,13",317,|d| x cos counts
+s8.orient.PRO2.counts,"39,14",336,|d| x cos counts
+s8.orient.PRO2.counts,"39,15",347,|d| x cos counts
+s8.orient.PRO2.counts,"39,16",275,|d| x cos counts
+s8.orient.PRO2.counts,"39,17",324,|d| x cos counts
+s8.orient.PRO2.counts,"39,18",335,|d| x cos counts
+s8.orient.PRO2.counts,"39,19",323,|d| x cos counts
+s8.orient.PRO2.cos_edges,0,-1.0,cos edges
+s8.orient.PRO2.cos_edges,1,-0.9,cos edges
+s8.orient.PRO2.cos_edges,2,-0.8,cos edges
+s8.orient.PRO2.cos_edges,3,-0.7,cos edges
+s8.orient.PRO2.cos_edges,4,-0.6,cos edges
+s8.orient.PRO2.cos_edges,5,-0.5,cos edges
+s8.orient.PRO2.cos_edges,6,-0.3999999999999999,cos edges
+s8.orient.PRO2.cos_edges,7,-0.29999999999999993,cos edges
+s8.orient.PRO2.cos_edges,8,-0.19999999999999996,cos edges
+s8.orient.PRO2.cos_edges,9,-0.09999999999999998,cos edges
+s8.orient.PRO2.cos_edges,10,0.0,cos edges
+s8.orient.PRO2.cos_edges,11,0.10000000000000009,cos edges
+s8.orient.PRO2.cos_edges,12,0.20000000000000018,cos edges
+s8.orient.PRO2.cos_edges,13,0.30000000000000004,cos edges
+s8.orient.PRO2.cos_edges,14,0.40000000000000013,cos edges
+s8.orient.PRO2.cos_edges,15,0.5,cos edges
+s8.orient.PRO2.cos_edges,16,0.6000000000000001,cos edges
+s8.orient.PRO2.cos_edges,17,0.7000000000000002,cos edges
+s8.orient.PRO2.cos_edges,18,0.8,cos edges
+s8.orient.PRO2.cos_edges,19,0.9000000000000001,cos edges
+s8.orient.PRO2.cos_edges,20,1.0,cos edges
+s8.orient.PRO2.vector,,"C2->O2, signed outward",vector

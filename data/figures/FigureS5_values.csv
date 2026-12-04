@@ -1,0 +1,51 @@
+key,index,value,note
+s9.PHEN_w_only_water_ns_frames.1.time_ps,,206000.0,time (ps)
+s9.PHEN_w_only_water_ns_frames.1.depth_A,,23.889,depth (A)
+s9.PHEN_w_only_water_ns_frames.1.region_N,,between,N region
+s9.PHEN_w_only_water_ns_frames.1.region_W,,between,W region
+s9.PHEN_w_only_water_ns_frames.1.hbonds,0,donates to water,H-bonds (direction and partner atom)
+s9.PHEN_w_only_water_ns_frames.2.time_ps,,207000.0,time (ps)
+s9.PHEN_w_only_water_ns_frames.2.depth_A,,15.13,depth (A)
+s9.PHEN_w_only_water_ns_frames.2.region_N,,between,N region
+s9.PHEN_w_only_water_ns_frames.2.region_W,,between,W region
+s9.PHEN_w_only_water_ns_frames.2.hbonds,0,donates to water,H-bonds (direction and partner atom)
+s9.PHEN_w_only_water_ns_frames.3.time_ps,,208000.0,time (ps)
+s9.PHEN_w_only_water_ns_frames.3.depth_A,,11.987,depth (A)
+s9.PHEN_w_only_water_ns_frames.3.region_N,,between,N region
+s9.PHEN_w_only_water_ns_frames.3.region_W,,core,W region
+s9.PHEN_w_only_water_ns_frames.3.hbonds,0,donates to POPC O11,H-bonds (direction and partner atom)
+s9.PHEN_both_ns_frames.1.time_ps,,273000.0,time (ps)
+s9.PHEN_both_ns_frames.1.depth_A,,26.151,depth (A)
+s9.PHEN_both_ns_frames.1.region_N,,between,N region
+s9.PHEN_both_ns_frames.1.region_W,,water,W region
+s9.PHEN_both_ns_frames.1.hbonds,0,accepts from water,H-bonds (direction and partner atom)
+s9.PHEN_both_ns_frames.1.hbonds,1,donates to water,H-bonds (direction and partner atom)
+s9.PHEN_both_ns_frames.2.time_ps,,274000.0,time (ps)
+s9.PHEN_both_ns_frames.2.depth_A,,13.198,depth (A)
+s9.PHEN_both_ns_frames.2.region_N,,between,N region
+s9.PHEN_both_ns_frames.2.region_W,,core,W region
+s9.PHEN_both_ns_frames.2.hbonds,0,donates to POPC O11,H-bonds (direction and partner atom)
+s9.PHEN_both_ns_frames.3.time_ps,,275000.0,time (ps)
+s9.PHEN_both_ns_frames.3.depth_A,,13.723,depth (A)
+s9.PHEN_both_ns_frames.3.region_N,,between,N region
+s9.PHEN_both_ns_frames.3.region_W,,core,W region
+s9.PHEN_both_ns_frames.3.hbonds,0,donates to POPC O14,H-bonds (direction and partner atom)
+s9.PRO2_w_only_core_ns_frames.1.time_ps,,335000.0,time (ps)
+s9.PRO2_w_only_core_ns_frames.1.depth_A,,24.813,depth (A)
+s9.PRO2_w_only_core_ns_frames.1.region_N,,between,N region
+s9.PRO2_w_only_core_ns_frames.1.region_W,,between,W region
+s9.PRO2_w_only_core_ns_frames.1.hbonds,0,accepts from water,H-bonds (direction and partner atom)
+s9.PRO2_w_only_core_ns_frames.1.hbonds,1,donates to water,H-bonds (direction and partner atom)
+s9.PRO2_w_only_core_ns_frames.2.time_ps,,336000.0,time (ps)
+s9.PRO2_w_only_core_ns_frames.2.depth_A,,17.214,depth (A)
+s9.PRO2_w_only_core_ns_frames.2.region_N,,between,N region
+s9.PRO2_w_only_core_ns_frames.2.region_W,,between,W region
+s9.PRO2_w_only_core_ns_frames.2.hbonds,0,accepts from water,H-bonds (direction and partner atom)
+s9.PRO2_w_only_core_ns_frames.2.hbonds,1,accepts from water,H-bonds (direction and partner atom)
+s9.PRO2_w_only_core_ns_frames.2.hbonds,2,donates to water,H-bonds (direction and partner atom)
+s9.PRO2_w_only_core_ns_frames.3.time_ps,,337000.0,time (ps)
+s9.PRO2_w_only_core_ns_frames.3.depth_A,,28.698,depth (A)
+s9.PRO2_w_only_core_ns_frames.3.region_N,,between,N region
+s9.PRO2_w_only_core_ns_frames.3.region_W,,water,W region
+s9.PRO2_w_only_core_ns_frames.3.hbonds,0,accepts from water,H-bonds (direction and partner atom)
+s9.PRO2_w_only_core_ns_frames.3.hbonds,1,donates to water,H-bonds (direction and partner atom)

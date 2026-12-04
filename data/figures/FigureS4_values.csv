@@ -1,0 +1,86 @@
+key,index,value,note
+s7.BENZ.typ.values,0,0,n_W - n_N
+s7.BENZ.typ.values,1,1,n_W - n_N
+s7.BENZ.typ.values,2,2,n_W - n_N
+s7.BENZ.typ.counts,0,513,molecule-replicates
+s7.BENZ.typ.counts,1,30,molecule-replicates
+s7.BENZ.typ.counts,2,3,molecule-replicates
+s7.BENZ.typ.n_molecule_replicates,,546,total
+s7.BENZ.typ.share_positive,,0.06043956043956044,share with n_W > n_N
+s7.PHEN.typ.values,0,0,n_W - n_N
+s7.PHEN.typ.values,1,1,n_W - n_N
+s7.PHEN.typ.values,2,2,n_W - n_N
+s7.PHEN.typ.values,3,3,n_W - n_N
+s7.PHEN.typ.counts,0,379,molecule-replicates
+s7.PHEN.typ.counts,1,135,molecule-replicates
+s7.PHEN.typ.counts,2,29,molecule-replicates
+s7.PHEN.typ.counts,3,3,molecule-replicates
+s7.PHEN.typ.n_molecule_replicates,,546,total
+s7.PHEN.typ.share_positive,,0.3058608058608059,share with n_W > n_N
+s7.PHEN.typ.example,,2,example molecule's n_W - n_N
+s7.PRO2.typ.values,0,0,n_W - n_N
+s7.PRO2.typ.values,1,1,n_W - n_N
+s7.PRO2.typ.values,2,2,n_W - n_N
+s7.PRO2.typ.values,3,3,n_W - n_N
+s7.PRO2.typ.values,4,4,n_W - n_N
+s7.PRO2.typ.values,5,5,n_W - n_N
+s7.PRO2.typ.values,6,6,n_W - n_N
+s7.PRO2.typ.values,7,7,n_W - n_N
+s7.PRO2.typ.values,8,8,n_W - n_N
+s7.PRO2.typ.counts,0,96,molecule-replicates
+s7.PRO2.typ.counts,1,157,molecule-replicates
+s7.PRO2.typ.counts,2,142,molecule-replicates
+s7.PRO2.typ.counts,3,83,molecule-replicates
+s7.PRO2.typ.counts,4,38,molecule-replicates
+s7.PRO2.typ.counts,5,23,molecule-replicates
+s7.PRO2.typ.counts,6,5,molecule-replicates
+s7.PRO2.typ.counts,7,1,molecule-replicates
+s7.PRO2.typ.counts,8,1,molecule-replicates
+s7.PRO2.typ.n_molecule_replicates,,546,total
+s7.PRO2.typ.share_positive,,0.8241758241758241,share with n_W > n_N
+s7.PRO2.typ.example,,3,example molecule's n_W - n_N
+s7.PHEN.arr.W.1,0,206795.0,arrival times (ps)
+s7.PHEN.arr.W.1,1,273597.0,arrival times (ps)
+s7.PHEN.arr.W.1,2,353598.0,arrival times (ps)
+s7.PHEN.arr.N.1,0,274218.0,arrival times (ps)
+s7.PHEN.arr.W.10,0,206810.0,arrival times (ps)
+s7.PHEN.arr.W.10,1,273600.0,arrival times (ps)
+s7.PHEN.arr.W.10,2,353660.0,arrival times (ps)
+s7.PHEN.arr.N.10,0,274220.0,arrival times (ps)
+s7.PHEN.arr.W.100,0,273600.0,arrival times (ps)
+s7.PHEN.arr.N.100,0,274300.0,arrival times (ps)
+s7.PRO2.arr.W.1,0,222975.0,arrival times (ps)
+s7.PRO2.arr.W.1,1,239012.0,arrival times (ps)
+s7.PRO2.arr.W.1,2,293409.0,arrival times (ps)
+s7.PRO2.arr.W.1,3,336012.0,arrival times (ps)
+s7.PRO2.arr.W.1,4,362003.0,arrival times (ps)
+s7.PRO2.arr.W.1,5,367154.0,arrival times (ps)
+s7.PRO2.arr.W.1,6,376561.0,arrival times (ps)
+s7.PRO2.arr.W.1,7,380376.0,arrival times (ps)
+s7.PRO2.arr.N.1,0,223086.0,arrival times (ps)
+s7.PRO2.arr.N.1,1,293800.0,arrival times (ps)
+s7.PRO2.arr.N.1,2,367941.0,arrival times (ps)
+s7.PRO2.arr.N.1,3,377732.0,arrival times (ps)
+s7.PRO2.arr.N.1,4,383243.0,arrival times (ps)
+s7.PRO2.arr.W.10,0,222980.0,arrival times (ps)
+s7.PRO2.arr.W.10,1,239020.0,arrival times (ps)
+s7.PRO2.arr.W.10,2,293410.0,arrival times (ps)
+s7.PRO2.arr.W.10,3,362010.0,arrival times (ps)
+s7.PRO2.arr.W.10,4,367160.0,arrival times (ps)
+s7.PRO2.arr.W.10,5,376570.0,arrival times (ps)
+s7.PRO2.arr.W.10,6,380390.0,arrival times (ps)
+s7.PRO2.arr.N.10,0,223170.0,arrival times (ps)
+s7.PRO2.arr.N.10,1,293800.0,arrival times (ps)
+s7.PRO2.arr.N.10,2,367980.0,arrival times (ps)
+s7.PRO2.arr.N.10,3,377870.0,arrival times (ps)
+s7.PRO2.arr.N.10,4,383430.0,arrival times (ps)
+s7.PRO2.arr.W.100,0,223000.0,arrival times (ps)
+s7.PRO2.arr.W.100,1,293600.0,arrival times (ps)
+s7.PRO2.arr.W.100,2,362100.0,arrival times (ps)
+s7.PRO2.arr.W.100,3,367200.0,arrival times (ps)
+s7.PRO2.arr.W.100,4,376600.0,arrival times (ps)
+s7.PRO2.arr.W.100,5,381200.0,arrival times (ps)
+s7.PRO2.arr.N.100,0,223500.0,arrival times (ps)
+s7.PRO2.arr.N.100,1,293800.0,arrival times (ps)
+s7.PRO2.arr.N.100,2,368000.0,arrival times (ps)
+s7.PRO2.arr.N.100,3,377900.0,arrival times (ps)
